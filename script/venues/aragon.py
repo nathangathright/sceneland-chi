@@ -1,26 +1,47 @@
-import requests
-from bs4 import BeautifulSoup 
 import json
+import time
+from selenium import webdriver
+from selenium.webdriver import FirefoxOptions
+from bs4 import BeautifulSoup
 
-session = requests.Session()
-page = session.get('https://www.livenation.com/venue/KovZpZAFdJnA/byline-bank-aragon-ballroom-events', headers={'User-Agent': 'Mozilla/5.0'})
+URL = 'https://www.livenation.com/venue/KovZpZAFdJnA/byline-bank-aragon-ballroom-events'
+VENUE = 'Aragon Ballroom'
 
-soup = BeautifulSoup(page.content, 'html.parser')
-calendar = soup.find('ul', class_='css-p47pw5')
-shows = calendar.find_all('li', class_='css-re1cpl')
+options = FirefoxOptions()
+options.add_argument('--headless')
+browser = webdriver.Firefox(options=options)
+browser.implicitly_wait(10)
+browser.get(URL)
+time.sleep(6)
+
+soup = BeautifulSoup(browser.page_source, 'html.parser')
+browser.quit()
 
 all_shows_list = []
+seen = set()
 
-for show in shows:
-  all_shows_data = {} 
-  artist = show.find('h3', class_='css-1ptng6s')
-  link = show.find('a', class_='css-1yxfa6u')
-  date = show.find('time')
-  all_shows_data['artist'] = [artist.text.strip().replace(' - ', ': ')]
-  all_shows_data['link'] = link.get('href')
-  all_shows_data['date'] = date.get('datetime')
-  all_shows_data['venue'] = 'Aragon Ballroom'
-  all_shows_list.append(all_shows_data)
+for block in soup.find_all('div'):
+  date_tag = block.find('time', datetime=True)
+  artist_tag = block.find('h3')
+  link_tag = block.find('a', href=lambda href: href and 'ticketmaster.com' in href)
 
-all_shows_json = json.dumps(all_shows_list, indent=2) 
-print(all_shows_json)
+  if not date_tag or not artist_tag or not link_tag:
+    continue
+
+  artist = artist_tag.text.strip().replace(' - ', ': ')
+  link = link_tag.get('href')
+  date = date_tag.get('datetime')
+  key = (artist, link, date)
+
+  if key in seen:
+    continue
+  seen.add(key)
+
+  all_shows_list.append({
+    'artist': [artist],
+    'link': link,
+    'date': date,
+    'venue': VENUE,
+  })
+
+print(json.dumps(all_shows_list, indent=2))

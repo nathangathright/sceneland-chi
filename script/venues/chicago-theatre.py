@@ -1,53 +1,57 @@
-from selenium import webdriver
-from selenium.webdriver import FirefoxOptions
-from bs4 import BeautifulSoup 
+import requests
+from bs4 import BeautifulSoup
 import json
-import time
+import re
 from datetime import datetime
 
-url = 'https://www.msg.com/calendar?category=music,comedy&location=Chicago'
-options = FirefoxOptions()
-options.add_argument('--headless')
-browser = webdriver.Firefox(options=options)
-browser.implicitly_wait(10)
-browser.get(url)
-time.sleep(5)
+session = requests.Session()
+page = session.get('https://www.msg.com/the-chicago-theatre', headers={'User-Agent': 'Mozilla/5.0'})
+soup = BeautifulSoup(page.content, 'html.parser')
 
-soup = BeautifulSoup(browser.page_source, 'html.parser')
-calendar = soup.find('ul', class_='rQ0EB')
-shows = calendar.find_all('div', class_='_1dsyj')
+shows = soup.find_all('div', class_=lambda c: c and 'VenueEventList_venue-event-item' in c)
 
 all_shows_list = []
+seen = set()
 
 for show in shows:
-  all_shows_data = {} 
+  title_tag = show.find('h3')
+  date_tag = show.find('h4')
+  if not title_tag or not date_tag:
+    continue
 
-  artist = show.find('h4', class_='_15kgw').text.strip()
-  all_shows_data['artist'] = [artist]
+  artist = title_tag.text.strip()
 
-  link = show.find_all('a')[1]
-  all_shows_data['link'] = 'https://www.msg.com' + link.get('href')
-
-  time = show.find('div', class_='_13Gu3').text.strip()
-  if ',' in time:
-    time_parts = time.split(', ')
-    time_to_parse = time_parts[0]
+  link_tag = show.find('a', href=lambda href: href and 'ticketmaster.com' in href)
+  if link_tag:
+    link = link_tag.get('href')
   else:
-    time_to_parse = time
-  time = datetime.strptime(time_to_parse, '%I:%M %p').time()
+    detail_tag = show.find('a', href=lambda href: href and '/events-tickets/' in href)
+    if not detail_tag:
+      continue
+    link = detail_tag.get('href')
+    if link.startswith('/'):
+      link = f'https://www.msg.com{link}'
 
-  day = show.find('span', class_='_39Av2').text.strip()
-  monthyear = show.find_all('span', class_='If5NT')[1].text.strip().replace("'", '')  
-  day = datetime.strptime(day, '%d').day
-  month, year = monthyear.split()
-  month_number = datetime.strptime(month, '%b').month
-  year = datetime.strptime(year, '%y').year
-  date = f"{year:02d}-{month_number:02d}-{day:02d}"
+  date_text = date_tag.text.strip().replace('\n', ' ')
+  match = re.search(r'([A-Za-z]{3},\s+[A-Za-z]{3}\s+\d{1,2},\s+\d{4})\s*-\s*([0-9:]+\s*[AP]M)', date_text)
+  if not match:
+    continue
 
-  all_shows_data['date'] = date + 'T' + str(time)
+  parsed_date = datetime.strptime(match.group(1), '%a, %b %d, %Y')
+  parsed_time = datetime.strptime(match.group(2).replace(' ', ''), '%I:%M%p').time()
 
-  all_shows_data['venue'] = 'Chicago Theatre'
-  all_shows_list.append(all_shows_data)
+  iso_date = f"{parsed_date.strftime('%Y-%m-%d')}T{parsed_time}"
+  key = (artist, link, iso_date)
+  if key in seen:
+    continue
+  seen.add(key)
 
-all_shows_json = json.dumps(all_shows_list, indent=2) 
+  all_shows_list.append({
+    'artist': [artist],
+    'link': link,
+    'date': iso_date,
+    'venue': 'Chicago Theatre',
+  })
+
+all_shows_json = json.dumps(all_shows_list, indent=2)
 print(all_shows_json)

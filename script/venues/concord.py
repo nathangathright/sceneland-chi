@@ -45,8 +45,16 @@ for show in shows:
 
   date = date + ' ' + str(year)
   date = datetime.strptime(date, '%b %d %Y')
-  time = datetime.strptime(time, '%I:%M %p').time()
-  all_shows_data['date'] = str(date).split(' ', 1)[0] + 'T' + str(time)
+  time = time.replace(' ', '').upper()
+  for fmt in ('%I:%M%p', '%I%p'):
+    try:
+      parsed_time = datetime.strptime(time, fmt).time()
+      break
+    except ValueError:
+      parsed_time = None
+  if not parsed_time:
+    continue
+  all_shows_data['date'] = str(date).split(' ', 1)[0] + 'T' + str(parsed_time)
 
   all_shows_data['venue'] = 'Concord Music Hall'
   all_shows_list.append(all_shows_data)

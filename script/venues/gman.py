@@ -7,8 +7,13 @@ session = requests.Session()
 page = session.get('https://gmantavern.com/events', headers={'User-Agent': 'Mozilla/5.0'})
 
 soup = BeautifulSoup(page.content, 'html.parser')
-calendar = soup.find('div', class_='generalView')
-shows = calendar.find_all('div', class_='eventMainWrapper')
+calendars = soup.find_all('div', class_='generalView')
+shows = []
+for calendar in calendars:
+  events = calendar.find_all('div', class_='eventMainWrapper')
+  if events:
+    shows = events
+    break
 
 all_shows_list = []
 
@@ -51,14 +56,17 @@ for show in shows:
     time = extract_time(time)
 
     def parse_time(input_string):
+      normalized = input_string.replace(' ', '').upper()
       formats_to_try = ['%I:%M%p', '%I%p']
       for time_format in formats_to_try:
         try:
-          return datetime.strptime(input_string, time_format).time()
+          return datetime.strptime(normalized, time_format).time()
         except ValueError:
           pass
 
     parsed_time = parse_time(time)
+    if not parsed_time:
+      continue
     
     all_shows_data['date'] = str(date).split(' ', 1)[0] + 'T' + str(parsed_time)
 

@@ -1,35 +1,58 @@
 import requests
-from bs4 import BeautifulSoup
 import json
 
-headers = {
-  'Accept-Encoding': 'gzip, deflate, sdch',
-  'Accept-Language': 'en-US,en;q=0.8',
-  'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.95 Safari/537.36',
-  'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
-  'Referer': 'http://www.wikipedia.org/',
-  'Connection': 'keep-alive',
-}
+def get_events_from_sections(sections):
+  events = []
+  for section in sections or []:
+    section_events = section.get('events')
+    if isinstance(section_events, list):
+      events.extend(section_events)
 
-params = (
-  ('all_events', 'true'),
+    items = section.get('items')
+    if isinstance(items, list):
+      for item in items:
+        if isinstance(item, dict) and item.get('type') == 'event' and isinstance(item.get('event'), dict):
+          events.append(item['event'])
+  return events
+
+response = requests.get(
+  'https://api.dice.fm/venue_profiles/6663',
+  headers={'User-Agent': 'Mozilla/5.0'},
+  params={'all_events': 'true'},
 )
-
-response = requests.get('https://api.dice.fm/venue_profiles/6663', headers=headers, params=params)
+response.raise_for_status()
 data = response.json()
 
-all_shows_list = []
+raw_events = get_events_from_sections(data.get('sections'))
 
-for show in data['sections'][0]['events']:
-  all_shows_data = {} 
-  all_shows_data['artist'] = [show['name'].replace(' / ', ', ').replace(' w/ ', ', ')]
-  all_shows_data['link'] = show['social_links']['event_share']
-  if show['status'] == "sold-out":
+all_shows_list = []
+seen_ids = set()
+
+for show in raw_events:
+  event_id = show.get('id')
+  if event_id and event_id in seen_ids:
+    continue
+  if event_id:
+    seen_ids.add(event_id)
+
+  name = show.get('name')
+  date = show.get('dates', {}).get('event_start_date')
+  link = show.get('social_links', {}).get('event_share')
+  venues = show.get('venues') or []
+
+  if not name or not date or not link or not venues:
+    continue
+
+  all_shows_data = {
+    'artist': [name.replace(' / ', ', ').replace(' w/ ', ', ')],
+    'link': link,
+    'date': date.split('-05:00', 1)[0].split('-06:00', 1)[0],
+    'venue': venues[0].get('name', 'Cobra Lounge'),
+  }
+
+  if show.get('status') == 'sold-out':
     all_shows_data['sold_out'] = True
-  date = show['dates']['event_start_date']
-  all_shows_data['date'] = date.split("-05:00", 1)[0].split("-06:00", 1)[0]
-  all_shows_data['venue'] = show['venues'][0]['name']
+
   all_shows_list.append(all_shows_data)
 
-all_shows_json = json.dumps(all_shows_list, indent=2) 
-print(all_shows_json)
+print(json.dumps(all_shows_list, indent=2))

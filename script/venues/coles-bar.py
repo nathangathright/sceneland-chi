@@ -9,8 +9,13 @@ page = session.get('https://colesbarchicago.com/', headers={'User-Agent': 'Mozil
 
 # Grab the container elements in the DOM
 soup = BeautifulSoup(page.content, 'html.parser')
-calendar = soup.find('div', class_='upcomingWidget')
-shows = calendar.find_all('div', class_='eventMainWrapper')
+calendars = soup.find_all('div', class_='upcomingWidget')
+shows = []
+for calendar in calendars:
+  events = calendar.find_all('div', class_='eventMainWrapper')
+  if events:
+    shows = events
+    break
 
 all_shows_list = []
 
@@ -32,8 +37,18 @@ for show in shows:
       if section.startswith("Show: "):
         return section[len("Show: "):].strip()
 
-  time = extract_time(time)
-  time = datetime.strptime(time, '%I%p').time()
+  parsed_time = None
+  raw_time = extract_time(time)
+  if raw_time:
+    normalized_time = raw_time.replace(' ', '').upper()
+    for time_format in ('%I:%M%p', '%I%p'):
+      try:
+        parsed_time = datetime.strptime(normalized_time, time_format).time()
+        break
+      except ValueError:
+        pass
+  if not parsed_time:
+    continue
 
   date = show.find(id='eventDate').text.strip().replace('Sept', 'Sep')
 
@@ -51,7 +66,7 @@ for show in shows:
   date = date + ' ' + str(year)
   date = datetime.strptime(date, '%a, %b %d %Y')
 
-  all_shows_data['date'] = str(date).split(' ', 1)[0] + 'T' + str(time)
+  all_shows_data['date'] = str(date).split(' ', 1)[0] + 'T' + str(parsed_time)
 
   all_shows_data['venue'] = 'Cole’s Bar'
   all_shows_list.append(all_shows_data)

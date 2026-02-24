@@ -154,5 +154,23 @@
       "geo": "westside",
       "capacity": "huge"
     }
+  ],
+  "Wrigley Field": [
+    {
+      "geo": "northside",
+      "capacity": "huge"
+    }
+  ],
+  "Allstate Arena": [
+    {
+      "geo": "suburbs",
+      "capacity": "huge"
+    }
+  ],
+  "Rosemont Theatre": [
+    {
+      "geo": "suburbs",
+      "capacity": "large"
+    }
   ]
 }

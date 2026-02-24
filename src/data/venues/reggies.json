@@ -1,41 +1,34 @@
 [
   {
-    "artist": ["SOUTH LOOP STANDUP"],
-    "date": "2026-02-23",
-    "link": "https://www.reggieslive.com/show/south-loop-stand-up-6/",
-    "venue": "Reggie\u2019s"
-  },
-  {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
-    "date": "2026-02-23",
-    "link": "https://www.reggieslive.com/show/zacks-open-mic-7/",
-    "venue": "Reggie\u2019s"
-  },
-  {
-    "date": "2026-02-23",
-    "link": "https://www.reggieslive.com/show/bingo-with-tyler-195/",
-    "venue": "Reggie\u2019s"
-  },
-  {
-    "artist": ["SCHOOL OF ROCK CHICAGO", "SCHOOL OF ROCK LEMONT"],
+    "artist": [
+      "School Of Rock Chicago",
+      "School Of Rock Lemont"
+    ],
     "date": "2026-02-24",
     "link": "https://www.reggieslive.com/show/school-of-rock-chicago-21/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-02-24",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-188/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["PRIMEVAL WELL", "BEASTLURKER", "NIVEOUS"],
+    "artist": [
+      "Primeval Well",
+      "Beastlurker",
+      "Niveous"
+    ],
     "date": "2026-02-25",
     "link": "https://www.reggieslive.com/show/primeval-well/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "PETE TOWNSHEND \u201cEMPTY GLASS\u201d (performed by Charlie Short & Friends)",
+      "\u201cJIM RYAN\u2019S CLASSIC ALBUMS NIGHT\u201d",
       "TRAFFIC \u201cTHE LOW SPARK OF HIGH HEELED BOYS\u201d (performed by Jim Barclay & Friends)"
     ],
     "date": "2026-02-26",
@@ -43,178 +36,265 @@
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ALEX SAMPSON", "MARYJO", "RIKKI LUMI"],
+    "artist": [
+      "Alex Sampson",
+      "Maryjo",
+      "Rikki Lumi"
+    ],
     "date": "2026-02-27",
     "link": "https://www.reggieslive.com/show/alex-sampson/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MJT THE BAND", "FREE JOEL", "SEPPUKU SURVIVOR"],
+    "artist": [
+      "MJT the Band",
+      "Free Joel",
+      "Seppuku Survivor"
+    ],
     "date": "2026-02-27",
     "link": "https://www.reggieslive.com/show/mjt-the-band/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CRYPTS OF GOLGOTHA", "CAVERNOUS", "AUDIOCIDE", "FRIGID"],
+    "artist": [
+      "Crypts of Golgotha",
+      "Cavernous",
+      "Audiocide",
+      "Frigid"
+    ],
     "date": "2026-02-28",
     "link": "https://www.reggieslive.com/show/crypts-of-golgotha/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Pancakes and Booze Art Show"
+    ],
     "date": "2026-02-28",
     "link": "https://www.reggieslive.com/show/pancakes-and-booze-art-show-45/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Pancakes and Booze Art Show"
+    ],
     "date": "2026-02-28",
     "link": "https://www.reggieslive.com/show/pancakes-and-booze-art-show-46/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Marc LeValle"],
+    "artist": [
+      "Open Mic Comedy"
+    ],
     "date": "2026-02-28",
     "link": "https://www.reggieslive.com/show/open-mic-comedy-209/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["HENDRIX EFFECT (tribute to Jimi Hendrix)", "GERHART"],
+    "artist": [
+      "Hendrix Effect",
+      "Gerhart"
+    ],
     "date": "2026-03-01",
     "link": "https://www.reggieslive.com/show/hendrix-effect/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-03-02",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-7/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-03-02",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-8/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-03-02",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-196/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-03-03",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-189/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["NICK BROWER", "CAM MARTIN", "TBA"],
+    "artist": [
+      "Nick Brower",
+      "Cam Martin",
+      "Tba"
+    ],
     "date": "2026-03-04",
     "link": "https://www.reggieslive.com/show/nick-brower/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CANDID ANTICS (Grand Rapids, MI)", "SPOCKET", "SUN.DYLE"],
+    "artist": [
+      "Candid Antics",
+      "Spocket",
+      "Sun.Dyle"
+    ],
     "date": "2026-03-05",
     "link": "https://www.reggieslive.com/show/candid-antics/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ERIC JOHANSON", "DARK TRILOGY"],
+    "artist": [
+      "Eric Johanson",
+      "Dark Trilogy"
+    ],
     "date": "2026-03-05",
     "link": "https://www.reggieslive.com/show/eric-johanson/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "JARHEAD FERTILIZER",
-      "BLOOD MONOLITH",
-      "MELTING ROT",
-      "HELL IS REAL"
+      "Jarhead Fertilizer",
+      "Blood Monolith",
+      "Melting Rot",
+      "Hell Is Real"
     ],
     "date": "2026-03-05",
     "link": "https://www.reggieslive.com/show/jarhead-fertilizer-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["BLACK DENIM BLUES", "50K CHECK", "MICROCOSMS"],
+    "artist": [
+      "Black Denim Blues",
+      "50K Check",
+      "Microcosms"
+    ],
     "date": "2026-03-06",
     "link": "https://www.reggieslive.com/show/black-denim-blues-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["RICKY CHILTON"],
+    "artist": [
+      "Ricky Chilton"
+    ],
     "date": "2026-03-07",
     "link": "https://www.reggieslive.com/show/ricky-chilton/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["KINGS OF MOTOWN: A SOULFUL TRIBUTE"],
+    "artist": [
+      "Kings of Motown"
+    ],
     "date": "2026-03-07",
     "link": "https://www.reggieslive.com/show/kings-of-motown/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Marc LeValle"],
+    "artist": [
+      "Open Mic Comedy"
+    ],
     "date": "2026-03-07",
     "link": "https://www.reggieslive.com/show/open-mic-comedy-210/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-03-09",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-8/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-03-09",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-9/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-03-09",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-197/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-03-10",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-190/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SEVEN TELLER", "CASA"],
+    "artist": [
+      "Seven Teller",
+      "Casa"
+    ],
     "date": "2026-03-12",
     "link": "https://www.reggieslive.com/show/seven-teller/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ANGRY SAMOANS", "PURE INTENTION", "SNAKE WINE", "VANG!"],
+    "artist": [
+      "Angry Samoans",
+      "Pure Intention",
+      "Snake Wine",
+      "Vang!"
+    ],
     "date": "2026-03-12",
     "link": "https://www.reggieslive.com/show/angry-samoans-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SARMAT", "SUNLESS", "NEQUIENT"],
+    "artist": [
+      "Sarmat",
+      "Sunless",
+      "Nequient"
+    ],
     "date": "2026-03-13",
     "link": "https://www.reggieslive.com/show/sarmat/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OFF SEASON", "RAIN GARDEN", "TOSS!", "WIDE ORBIT"],
+    "artist": [
+      "Off Season",
+      "Rain Garden",
+      "Toss!",
+      "Wide Orbit"
+    ],
     "date": "2026-03-13",
     "link": "https://www.reggieslive.com/show/off-season-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["DOUGLAS", "YIN WASTER", "FRIENDLY FACES", "PERSIAN COWBOY"],
+    "artist": [
+      "Douglas",
+      "Yin Waster",
+      "Friendly Faces",
+      "Persian Cowboy"
+    ],
     "date": "2026-03-14",
     "link": "https://www.reggieslive.com/show/douglas/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "THE DOLLYROTS",
-      "KEEP FLYING",
-      "THE REAGANOMICS",
-      "THE RUN AROUND"
+      "The Dollyrots",
+      "Keep Flying",
+      "The Reaganomics",
+      "The Run Around"
     ],
     "date": "2026-03-14",
     "link": "https://www.reggieslive.com/show/the-dollyrots-7/",
@@ -222,29 +302,31 @@
   },
   {
     "artist": [
-      "FLATFOOT 56",
-      "THE DOWNTOWN STRUTS",
-      "LIBERTY AND JUSTICE",
-      "WON\u2019T STAY DEAD"
+      "Flatfoot 56",
+      "The Downtown Struts",
+      "Liberty And Justice",
+      "Won\u2019T Stay Dead"
     ],
     "date": "2026-03-14",
     "link": "https://www.reggieslive.com/show/flatfoot-56-12/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Marc LeValle"],
+    "artist": [
+      "Open Mic Comedy"
+    ],
     "date": "2026-03-14",
     "link": "https://www.reggieslive.com/show/open-mic-comedy-211/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "TINA YOUKHANA",
-      "NINA KERN",
-      "JOSH BLACK",
-      "ED TOWNS",
-      "DYLAN MAHLER",
-      "JASON MELTON"
+      "HA/HA To Hell \u2013 The Hottest Dark Comedy Show",
+      "Nina Kern",
+      "Josh Black",
+      "Ed Towns",
+      "Dylan Mahler",
+      "Jason Melton"
     ],
     "date": "2026-03-14",
     "link": "https://www.reggieslive.com/show/ha-ha-to-hell-the-hottest-dark-comedy-show-4/",
@@ -252,88 +334,123 @@
   },
   {
     "artist": [
-      "TERMANOLOGY",
-      "AZTHMATIX",
-      "CHRIS RUBEN",
-      "MIC LOGIK",
-      "KASTAWAY",
-      "WILL IS CHILLIN\u2019",
-      "DJ DECEPT"
+      "Termanology",
+      "Azthmatix",
+      "Chris Ruben",
+      "Mic Logik",
+      "Kastaway",
+      "Will Is Chillin\u2019",
+      "Dj Decept"
     ],
     "date": "2026-03-15",
     "link": "https://www.reggieslive.com/show/termanology/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-03-16",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-9/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-03-16",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-10/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-03-16",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-198/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["THE BANSHEES (Ft. The Tossers)"],
+    "artist": [
+      "The Banshees (Ft. Tossers)"
+    ],
     "date": "2026-03-17",
     "link": "https://www.reggieslive.com/show/the-banshees-ft-tossers/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SCHOOL OF ROCK CHICAGO", "SCHOOL OF ROCK LIBERTYVILLE"],
+    "artist": [
+      "School Of Rock Chicago",
+      "School Of Rock Libertyville"
+    ],
     "date": "2026-03-17",
     "link": "https://www.reggieslive.com/show/school-of-rock-chicago-23/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-03-17",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-191/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["KING GARBAGE", "C.SHREVE THE PROFESSOR", "SAM THOUSAND"],
+    "artist": [
+      "King Garbage",
+      "C.Shreve The Professor",
+      "Sam Thousand"
+    ],
     "date": "2026-03-18",
     "link": "https://www.reggieslive.com/show/king-garbage/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["GOKUMON", "TBA"],
+    "artist": [
+      "GOKUMON",
+      "Tba"
+    ],
     "date": "2026-03-18",
     "link": "https://www.reggieslive.com/show/gokumon/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["VICIOUS RUMORS", "HAUNT", "INTRANCED", "SACRED LEATHER"],
+    "artist": [
+      "Vicious Rumors + Haunt",
+      "Haunt",
+      "Intranced",
+      "Sacred Leather"
+    ],
     "date": "2026-03-19",
     "link": "https://www.reggieslive.com/show/vicious-rumors-and-haunt/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SUSAN CAROL", "TBA"],
+    "artist": [
+      "Susan Carol",
+      "Tba"
+    ],
     "date": "2026-03-20",
     "link": "https://www.reggieslive.com/show/susan-carol/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MICHAEL MANRING", "JOHN FERRARA", "TIM SEISSER", "VINNY KABAT"],
+    "artist": [
+      "Chicago Solo Bass Night 2026",
+      "John Ferrara",
+      "Tim Seisser",
+      "Vinny Kabat"
+    ],
     "date": "2026-03-20",
     "link": "https://www.reggieslive.com/show/chicago-solo-bass-night-2026/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "BEN QUAD",
-      "RILEY!",
-      "FOOTBALLHEAD",
-      "AREN\u2019T WE AMPHIBIANS"
+      "Ben Quad",
+      "Riley!",
+      "Footballhead",
+      "Aren\u2019T We Amphibians"
     ],
     "date": "2026-03-21",
     "link": "https://www.reggieslive.com/show/ben-quad/",
@@ -341,10 +458,10 @@
   },
   {
     "artist": [
-      "INSPECTER 7",
+      "Inspecter 7",
       "THE CROMBIES ( members of Lord Mikes Dirty Calypsonians, Deals Gone Bad, The Stranger, The Sonnets, The Civilized Age)",
-      "WHISKEY BRISKET",
-      "MEL TEPID & THEM SOUL-SKA FARMERS",
+      "Whiskey Brisket",
+      "Mel Tepid & Them Soul-Ska Farmers",
       "DJ CHUCK WREN (Jump Up Records)"
     ],
     "date": "2026-03-21",
@@ -352,72 +469,97 @@
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Marc LeValle"],
+    "artist": [
+      "Open Mic Comedy"
+    ],
     "date": "2026-03-21",
     "link": "https://www.reggieslive.com/show/open-mic-comedy-212/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "SHARMON JARMON",
-      "CHAI TULANI",
-      "ENAMA",
-      "JAZ STARR",
-      "THE STARSHIP COLLECTIVE"
+      "Sunday Night Live:",
+      "Chai Tulani",
+      "Enama",
+      "Jaz Starr",
+      "The Starship Collective"
     ],
     "date": "2026-03-22",
     "link": "https://www.reggieslive.com/show/sunday-night-live-5/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ATTACK THE SOUND", "AMYNA LOVE", "J REMY"],
+    "artist": [
+      "Attack The Sound",
+      "Amyna Love",
+      "J Remy"
+    ],
     "date": "2026-03-22",
     "link": "https://www.reggieslive.com/show/attack-the-sound/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-03-23",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-10/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-03-23",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-11/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-03-23",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-199/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SCHOOL OF ROCK SCHAUMBURG"],
+    "artist": [
+      "School Of Rock Schaumburg"
+    ],
     "date": "2026-03-24",
     "link": "https://www.reggieslive.com/show/school-of-rock-schaumburg/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["VOIVOD", "BAT", "WITHOUT WAVES"],
+    "artist": [
+      "Voivod",
+      "Bat",
+      "Without Waves"
+    ],
     "date": "2026-03-24",
     "link": "https://www.reggieslive.com/show/voivod-3/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-03-24",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-192/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["JOSHUA QUIMBY", "MATT PLESS"],
+    "artist": [
+      "Joshua Quimby",
+      "Matt Pless"
+    ],
     "date": "2026-03-25",
     "link": "https://www.reggieslive.com/show/joshua-quimby/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "BILLY JOEL \u201cTHE STRANGER\u201d (performed by Greg Jacks & Brother Help)",
+      "\u201cJIM RYAN\u2019S CLASSIC ALBUMS NIGHT\u201d",
       "JAMES TAYLOR \u201cGREATEST HITS\u201d (performed by the Steve Ramone Band)"
     ],
     "date": "2026-03-26",
@@ -425,430 +567,636 @@
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MOONTOWER", "JIWON"],
+    "artist": [
+      "Moontower",
+      "Jiwon"
+    ],
     "date": "2026-03-27",
     "link": "https://www.reggieslive.com/show/moontower/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["WEIRD PALS (tribute to \u201cWeird Al\u201d Yankovic)", "TBA"],
+    "artist": [
+      "Weird Pals",
+      "Tba"
+    ],
     "date": "2026-03-27",
     "link": "https://www.reggieslive.com/show/weird-pals/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["YOUNG DUBLINERS", "ONE FOR THE DITCH", "THE JOYCE BOYS"],
+    "artist": [
+      "The Young Dubliners",
+      "One For The Ditch",
+      "The Joyce Boys"
+    ],
     "date": "2026-03-28",
     "link": "https://www.reggieslive.com/show/the-young-dubliners/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SPIRIT BOMB", "GLOTAKU"],
+    "artist": [
+      "Spirit Bomb",
+      "Glotaku"
+    ],
     "date": "2026-03-28",
     "link": "https://www.reggieslive.com/show/spirit-bomb-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["THE CYNZ", "VINTO VAN GO"],
+    "artist": [
+      "The Cynz",
+      "Vinto Van Go"
+    ],
     "date": "2026-03-28",
     "link": "https://www.reggieslive.com/show/the-cynz/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Marc LeValle"],
+    "artist": [
+      "Open Mic Comedy"
+    ],
     "date": "2026-03-28",
     "link": "https://www.reggieslive.com/show/open-mic-comedy-213/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "IMPERFECTIONS",
+      "Imperfections",
       "H\u00e4xa",
-      "DARK MACHINE NATION",
-      "CREEPY LITTLE THINGS"
+      "Dark Machine Nation",
+      "Creepy Little Things"
     ],
     "date": "2026-03-29",
     "link": "https://www.reggieslive.com/show/imperfections/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-03-30",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-11/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-03-30",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-12/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-03-30",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-200/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-03-31",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-193/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["WHITE SOX OPENING DAY BASH"],
+    "artist": [
+      "White Sox Opening Day Bash"
+    ],
     "date": "2026-04-02",
     "link": "https://www.reggieslive.com/show/white-sox-opening-day-bash-13/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["TEENAGE BOTTLEROCKET", "THE DOPAMINES", "SAM RUSSO"],
+    "artist": [
+      "Teenage Bottlerocket",
+      "The Dopamines",
+      "Sam Russo"
+    ],
     "date": "2026-04-02",
     "link": "https://www.reggieslive.com/show/teenage-bottlerocket-4/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["VANDA", "SECOND SHOT", "RIPCORD"],
+    "artist": [
+      "Vanda",
+      "Second Shot",
+      "Ripcord"
+    ],
     "date": "2026-04-02",
     "link": "https://www.reggieslive.com/show/vanda/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ZAKHOURY", "IREPONSIBLE", "CHANDELIER", "THRILLING BRILLIANCE"],
+    "artist": [
+      "Zakhoury",
+      "Ireponsible",
+      "Chandelier",
+      "Thrilling Brilliance"
+    ],
     "date": "2026-04-03",
     "link": "https://www.reggieslive.com/show/zakhoury/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["HIRAX", "SAVAGE MASTER", "DESOLUS", "GRAVERIPPER"],
+    "artist": [
+      "Hirax",
+      "Savage Master",
+      "Desolus",
+      "Graveripper"
+    ],
     "date": "2026-04-03",
     "link": "https://www.reggieslive.com/show/hirax-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ZACH MAMA", "JAMES FISHER JR.", "TINA YOUKHANA"],
+    "artist": [
+      "Zach Mama",
+      "James Fisher Jr.",
+      "Tina Youkhana"
+    ],
     "date": "2026-04-04",
     "link": "https://www.reggieslive.com/show/zach-mama/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["FLUFFY (tribute to Ween)", "TBA"],
+    "artist": [
+      "Fluffy",
+      "Tba"
+    ],
     "date": "2026-04-04",
     "link": "https://www.reggieslive.com/show/fluffy-5/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["DIE KRUPPS", "GHOSTBELLS", "GRAVE GNAW", "MARTIAL FIELDS"],
+    "artist": [
+      "Die Krupps",
+      "Ghostbells",
+      "Grave Gnaw",
+      "Martial Fields"
+    ],
     "date": "2026-04-05",
     "link": "https://www.reggieslive.com/show/die-krupps/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-04-06",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-12/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-04-06",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-13/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SUBHUMANS", "LA POBRESKA"],
+    "artist": [
+      "Subhumans",
+      "La Pobreska"
+    ],
     "date": "2026-04-06",
     "link": "https://www.reggieslive.com/show/subhumans-4/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-04-06",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-201/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SHEER TERROR", "SCHOOL DRUGS", "TBA"],
+    "artist": [
+      "Sheer Terror",
+      "School Drugs",
+      "Tba"
+    ],
     "date": "2026-04-07",
     "link": "https://www.reggieslive.com/show/sheer-terror-2/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-04-07",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-194/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["THEKIDSZN", "TBA"],
+    "artist": [
+      "Thekidszn",
+      "Tba"
+    ],
     "date": "2026-04-08",
     "link": "https://www.reggieslive.com/show/thekidszn/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["TEJON STREET CORNER THIEVES", "YES MA\u2019AM", "LITTLE FOOT"],
+    "artist": [
+      "Tejon Street Corner Thieves",
+      "Yes Ma\u2019Am",
+      "Little Foot"
+    ],
     "date": "2026-04-08",
     "link": "https://www.reggieslive.com/show/tejon-street-corner-thieves/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["RAVEN", "SLACKJAW", "CRUSADER", "NATION OF PAIN"],
+    "artist": [
+      "Raven",
+      "Slackjaw",
+      "Crusader",
+      "Nation Of Pain"
+    ],
     "date": "2026-04-09",
     "link": "https://www.reggieslive.com/show/raven-6/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MCLUHAN", "THE 321\u2019S"],
+    "artist": [
+      "McLuhan",
+      "The 321\u2019S"
+    ],
     "date": "2026-04-09",
     "link": "https://www.reggieslive.com/show/mcluhan-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CARLY COSGROVE", "LEISURE HOUR", "SUMMERBRUISE"],
+    "artist": [
+      "Carly Cosgrove",
+      "Leisure Hour",
+      "Summerbruise"
+    ],
     "date": "2026-04-10",
     "link": "https://www.reggieslive.com/show/carly-cosgrove/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["FRIENDSHIP COMMANDERS", "PSYONIC PARK", "SONNY VENEER"],
+    "artist": [
+      "Friendship Commanders",
+      "Psyonic Park",
+      "Sonny Veneer"
+    ],
     "date": "2026-04-10",
     "link": "https://www.reggieslive.com/show/friendship-commanders-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MARTIN ATKINS", "CHRIS CONNELLY"],
+    "artist": [
+      "The Flowers of Romance Revisited",
+      "Chris Connelly"
+    ],
     "date": "2026-04-11",
     "link": "https://www.reggieslive.com/show/the-flowers-of-romance-revisited/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["REFLEXICON", "THE MIDNIGHT CALLS", "VICEROY"],
+    "artist": [
+      "Reflexicon",
+      "The Midnight Calls",
+      "Viceroy"
+    ],
     "date": "2026-04-11",
     "link": "https://www.reggieslive.com/show/reflexicon/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "HIGH DESERT QUEEN",
-      "GRAN MORENO",
-      "SHADOW OF JUPITER",
-      "EROSIONS"
+      "High Desert Queen",
+      "Gran Moreno",
+      "Shadow Of Jupiter",
+      "Erosions"
     ],
     "date": "2026-04-12",
     "link": "https://www.reggieslive.com/show/high-desert-queen/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MATT MILLER", "MANUEL", "RENE BENTON"],
+    "artist": [
+      "Matt Miller",
+      "Manuel",
+      "Rene Benton"
+    ],
     "date": "2026-04-13",
     "link": "https://www.reggieslive.com/show/matt-miller/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-04-13",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-13/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-04-13",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-14/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-04-13",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-202/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-04-14",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-195/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUL BLIND", "SPLIT CHAIN", "DOWNWARD", "DREAM FATIGUE"],
+    "artist": [
+      "Soul Blind",
+      "Split Chain",
+      "Downward",
+      "Dream Fatigue"
+    ],
     "date": "2026-04-16",
     "link": "https://www.reggieslive.com/show/soul-blind/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "SNUFFED ON SIGHT",
-      "BAYWAY",
-      "HOLD MY OWN",
-      "SPENT CASE",
-      "KARTIKA 55"
+      "Snuffed on Sight",
+      "Bayway",
+      "Hold My Own",
+      "Spent Case",
+      "Kartika 55"
     ],
     "date": "2026-04-17",
     "link": "https://www.reggieslive.com/show/snuffed-on-sight/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["JERM THEORY", "VIANO AND THE WAVE"],
+    "artist": [
+      "Jerm Theory",
+      "Viano And The Wave"
+    ],
     "date": "2026-04-17",
     "link": "https://www.reggieslive.com/show/jerm-theory-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ECHO PILOT", "SILVERTONE", "RICKY LIONTONES"],
+    "artist": [
+      "Echo Pilot",
+      "Silvertone",
+      "Ricky Liontones"
+    ],
     "date": "2026-04-17",
     "link": "https://www.reggieslive.com/show/echo-pilot-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SEAN CHAMBERS & SAVOY BROWN RHYTHM SECTION", "THE FUN PARENT"],
+    "artist": [
+      "Sean Chambers",
+      "The Fun Parent"
+    ],
     "date": "2026-04-18",
     "link": "https://www.reggieslive.com/show/sean-chambers/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["TEMPTRESS", "FER DE LANCE", "STILL MACHINE"],
+    "artist": [
+      "Temptress",
+      "Fer De Lance",
+      "Still Machine"
+    ],
     "date": "2026-04-18",
     "link": "https://www.reggieslive.com/show/temptress/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["EXHORDER", "SKINLAB", "NEW FOUND POWER", "SALIVUS"],
+    "artist": [
+      "Exhorder",
+      "Skinlab",
+      "New Found Power",
+      "Salivus"
+    ],
     "date": "2026-04-18",
     "link": "https://www.reggieslive.com/show/exhorder-3/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["LUZMA", "SOMETHING EASY", "HOVERBOARD", "WOONDS"],
+    "artist": [
+      "Luzma",
+      "Something Easy",
+      "Hoverboard",
+      "Woonds"
+    ],
     "date": "2026-04-19",
     "link": "https://www.reggieslive.com/show/luzma/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["UADA", "MORTIIS", "ROME", "WRAITH KNIGHT"],
+    "artist": [
+      "UADA",
+      "Mortiis",
+      "Rome",
+      "Wraith Knight"
+    ],
     "date": "2026-04-19",
     "link": "https://www.reggieslive.com/show/uada-3/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-04-20",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-15/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-04-20",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-15/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["DOPETHRONE", "YEAR OF THE COBRA", "HUNTSMEN", "LAVISHER"],
+    "artist": [
+      "Dopethrone",
+      "Year Of The Cobra",
+      "Huntsmen",
+      "Lavisher"
+    ],
     "date": "2026-04-20",
     "link": "https://www.reggieslive.com/show/dopethrone-2/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-04-20",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-203/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-04-21",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-196/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["STICK MEN", "TBA"],
+    "artist": [
+      "Stick Men",
+      "Tba"
+    ],
     "date": "2026-04-22",
     "link": "https://www.reggieslive.com/show/stick-men-6/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "NICK KARCHER",
-      "D\u00d8UBLE IDENTITY",
-      "MEL SENESE",
-      "HOT MESS"
+      "Nick Karcher",
+      "D\u00f8uble Identity",
+      "Mel Senese",
+      "Hot Mess"
     ],
     "date": "2026-04-23",
     "link": "https://www.reggieslive.com/show/nick-karcher/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["JUNO", "CYBERTRASH", "4CF"],
+    "artist": [
+      "juno + Cybertrash + 4cf",
+      "Cybertrash",
+      "4Cf"
+    ],
     "date": "2026-04-23",
     "link": "https://www.reggieslive.com/show/juno-cybertrash-4cf/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["DEAD MEADOW", "HEAVY TEMPLE", "WAXED", "CORY SHANE"],
+    "artist": [
+      "Dead Meadow",
+      "Heavy Temple",
+      "Waxed",
+      "Cory Shane"
+    ],
     "date": "2026-04-24",
     "link": "https://www.reggieslive.com/show/dead-meadow-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["KEN DAVIS PROJECT"],
+    "artist": [
+      "Ken Davis Project"
+    ],
     "date": "2026-04-25",
     "link": "https://www.reggieslive.com/show/ken-davis-project-5/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "THE HANDSOME DEVILZ (Tribute to the Cure)",
+      "The Handsome Devilz (tribute to The Cure)",
       "FAKE PLASTIC TREES (tribute to Radiohead)",
-      "STRANGE LOUNGE",
-      "DJ DIAMOND BOY DITO"
+      "Strange Lounge",
+      "Dj Diamond Boy Dito"
     ],
     "date": "2026-04-25",
     "link": "https://www.reggieslive.com/show/the-handsome-devilz-tribute-to-the-cure/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SLOMOSA", "THE MAINLINERS"],
+    "artist": [
+      "Slomosa",
+      "The Mainliners"
+    ],
     "date": "2026-04-25",
     "link": "https://www.reggieslive.com/show/slomosa/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SILK & NIGHTWIND"],
+    "artist": [
+      "Silk & Nightwind"
+    ],
     "date": "2026-04-26",
     "link": "https://www.reggieslive.com/show/silk-nightwind/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MR. UNDERHILL", "SLUG NUDGER", "THE HOMICIDOLS", "SQUIGGLE"],
+    "artist": [
+      "Mr. Underhill",
+      "Slug Nudger",
+      "The Homicidols",
+      "Squiggle"
+    ],
     "date": "2026-04-26",
     "link": "https://www.reggieslive.com/show/mr-underhill/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MARBIN"],
+    "artist": [
+      "Marbin"
+    ],
     "date": "2026-04-26",
     "link": "https://www.reggieslive.com/show/marbin-7/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SOUTH LOOP STANDUP"],
+    "artist": [
+      "South Loop Stand Up"
+    ],
     "date": "2026-04-27",
     "link": "https://www.reggieslive.com/show/south-loop-stand-up-14/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OPEN MIC W/ ZACK FEDOR"],
+    "artist": [
+      "Zack\u2019s Open Mic"
+    ],
     "date": "2026-04-27",
     "link": "https://www.reggieslive.com/show/zacks-open-mic-16/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Bingo with Tyler"
+    ],
     "date": "2026-04-27",
     "link": "https://www.reggieslive.com/show/bingo-with-tyler-204/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-04-28",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-197/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "NECROTICGOREBEAST",
-      "ATOLL",
-      "CARRION VAEL",
-      "ORBITAL GATE",
-      "VIOLENT TESTIMONY"
+      "Necroticgorebeast",
+      "Atoll",
+      "Carrion Vael",
+      "Orbital Gate",
+      "Violent Testimony"
     ],
     "date": "2026-04-29",
     "link": "https://www.reggieslive.com/show/necroticgorebeast/",
@@ -856,7 +1204,7 @@
   },
   {
     "artist": [
-      "IRON MAIDEN \u201cIRON MAIDEN\u201d (performed by Maiden '81)",
+      "\u201cJIM RYAN\u2019S CLASSIC ALBUMS NIGHT\u201d",
       "SAVATAGE \u201cHALL OF THE MOUNTAIN KING\u201d (performed by Edge Of Thorns)",
       "DEF LEPPARD \u201cPYROMANIA\u201d (performed by Jim Barclay & Friends)"
     ],
@@ -865,17 +1213,20 @@
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["MASTER BOOT RECORD", "BLIND EQUATION"],
+    "artist": [
+      "Master Boot Record",
+      "Blind Equation"
+    ],
     "date": "2026-04-30",
     "link": "https://www.reggieslive.com/show/master-boot-record-3/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "BLACK SITES",
-      "EXTINCTION EARTH",
-      "HIGH CASTLE",
-      "HEROINE SENTINEL"
+      "Legions of Metal Fest 2026",
+      "Extinction Earth",
+      "High Castle",
+      "Heroine Sentinel"
     ],
     "date": "2026-05-01",
     "link": "https://www.reggieslive.com/show/legions-of-metal-fest-2026/",
@@ -883,12 +1234,12 @@
   },
   {
     "artist": [
-      "RHAPSODY OF FIRE",
-      "OMEN (L.A.)",
-      "GLYPH",
-      "NITE",
-      "LUMINATOR",
-      "REGIMENT"
+      "Legions of Metal Fest 2026",
+      "Omen (L.A.)",
+      "Glyph",
+      "Nite",
+      "Luminator",
+      "Regiment"
     ],
     "date": "2026-05-01",
     "link": "https://www.reggieslive.com/show/legions-of-metal-fest-2026-3/",
@@ -896,11 +1247,11 @@
   },
   {
     "artist": [
-      "KILLER HEARTS",
-      "BLIND OATH",
-      "BREAKKER",
-      "GREENBRIAR",
-      "PROFESSOR EMERITUS"
+      "Legions of Metal Fest 2026",
+      "Blind Oath",
+      "Breakker",
+      "Greenbriar",
+      "Professor Emeritus"
     ],
     "date": "2026-05-02",
     "link": "https://www.reggieslive.com/show/legions-of-metal-fest-2026-2/",
@@ -908,101 +1259,142 @@
   },
   {
     "artist": [
-      "TROUBLE",
-      "HEATHEN",
-      "LORDS OF THE TRIDENT",
-      "VOID",
-      "FIRES IN THE DISTANCE",
-      "WANTED",
-      "THUNDERFORGE",
-      "BATTLE CHAPEL"
+      "Legions of Metal Fest 2026",
+      "Heathen",
+      "Lords Of The Trident",
+      "Void",
+      "Fires In The Distance",
+      "Wanted",
+      "Thunderforge",
+      "Battle Chapel"
     ],
     "date": "2026-05-02",
     "link": "https://www.reggieslive.com/show/legions-of-metal-fest-2026-4/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-05-05",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-198/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["BOOGARINS", "TBA"],
+    "artist": [
+      "Boogarins",
+      "Tba"
+    ],
     "date": "2026-05-06",
     "link": "https://www.reggieslive.com/show/boogarins/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CHRIS DUARTE", "CRYOFLOVE"],
+    "artist": [
+      "Chris Duarte",
+      "Cryoflove"
+    ],
     "date": "2026-05-07",
     "link": "https://www.reggieslive.com/show/chris-duarte-7/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["EMELINE", "TBA"],
+    "artist": [
+      "EMELINE",
+      "Tba"
+    ],
     "date": "2026-05-07",
     "link": "https://www.reggieslive.com/show/emeline/",
     "venue": "Reggie\u2019s"
   },
   {
     "artist": [
-      "TO VIOLENTLY VOMIT (members of Disgorge)",
-      "VULNIFICUS",
-      "DEGENERATE SYNAPSE",
-      "CARRION FEEDER"
+      "To Violently Vomit",
+      "Vulnificus",
+      "Degenerate Synapse",
+      "Carrion Feeder"
     ],
     "date": "2026-05-10",
     "link": "https://www.reggieslive.com/show/to-violently-vomit/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-05-12",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-199/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["THE CASUALTIES", "THE DROWNS", "TBA"],
+    "artist": [
+      "The Casualties",
+      "The Drowns",
+      "Tba"
+    ],
     "date": "2026-05-15",
     "link": "https://www.reggieslive.com/show/the-casualties-3/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Dark Lord Day Bus Shuttle"],
+    "artist": [
+      "Dark Lord Day Bus Shuttle"
+    ],
     "date": "2026-05-16",
     "link": "https://www.reggieslive.com/show/dark-lord-day-bus-shuttle-9/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OSSUARY", "DEAD VOID", "TEMPLE OF VOID", "DIABOLIC OATH"],
+    "artist": [
+      "Ossuary",
+      "Dead Void",
+      "Temple Of Void",
+      "Diabolic Oath"
+    ],
     "date": "2026-05-16",
     "link": "https://www.reggieslive.com/show/ossuary/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["ORANSSI PAZUZU", "WAYFARER"],
+    "artist": [
+      "Oranssi Pazuzu",
+      "Wayfarer"
+    ],
     "date": "2026-05-17",
     "link": "https://www.reggieslive.com/show/oranssi-pazuzu-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["WITCH VOMIT", "TORTURE RACK", "ORGAN FAILURE", "MORBIDITY"],
+    "artist": [
+      "Witch Vomit",
+      "Torture Rack",
+      "Organ Failure",
+      "Morbidity"
+    ],
     "date": "2026-05-19",
     "link": "https://www.reggieslive.com/show/witch-vomit/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-05-19",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-200/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["THE BROKES (\"the Strokes Experience\")"],
+    "artist": [
+      "The Brokes"
+    ],
     "date": "2026-05-22",
     "link": "https://www.reggieslive.com/show/the-brokes-3/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["INDISCIPLINE"],
+    "artist": [
+      "Indiscipline"
+    ],
     "date": "2026-05-22",
     "link": "https://www.reggieslive.com/show/indiscipline-2/",
     "venue": "Reggie\u2019s"
@@ -1010,10 +1402,10 @@
   {
     "artist": [
       "D.R.I.",
-      "DEATHWISH",
-      "SUPREME MYSTIC",
-      "FASTPLANTS",
-      "BRAINBLEED"
+      "Deathwish",
+      "Supreme Mystic",
+      "Fastplants",
+      "Brainbleed"
     ],
     "date": "2026-05-23",
     "link": "https://www.reggieslive.com/show/d-r-i-6/",
@@ -1021,7 +1413,7 @@
   },
   {
     "artist": [
-      "LAND OF LINKIN",
+      "Land Of Linkin",
       "SUGAR, WE\u2019RE A FALL OUT BOY TRIBUTE (tribute to Fall Out Boy)",
       "SAVIOR (tribute to Rise Against)"
     ],
@@ -1030,170 +1422,268 @@
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["LEO MIDDEA", "TBA"],
+    "artist": [
+      "Leo Middea",
+      "Tba"
+    ],
     "date": "2026-06-03",
     "link": "https://www.reggieslive.com/show/leo-middea/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["WITCH CLUB SATAN", "PATRIARCHY", "TBA"],
+    "artist": [
+      "Witch Club Satan",
+      "Patriarchy",
+      "Tba"
+    ],
     "date": "2026-06-07",
     "link": "https://www.reggieslive.com/show/witch-club-satan/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["APE VERMIN", "MEAN GREEN", "TBA"],
+    "artist": [
+      "Ape Vermin",
+      "Mean Green",
+      "Tba"
+    ],
     "date": "2026-06-09",
     "link": "https://www.reggieslive.com/show/ape-vermin/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["WRAITH", "WITCHTRAP", "THE BLACK MORIAH", "BURIAL OATH"],
+    "artist": [
+      "Wraith",
+      "Witchtrap",
+      "The Black Moriah",
+      "Burial Oath"
+    ],
     "date": "2026-06-13",
     "link": "https://www.reggieslive.com/show/wraith-4/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CHIDDY BANG", "TBA"],
+    "artist": [
+      "Chiddy Bang",
+      "Tba"
+    ],
     "date": "2026-06-18",
     "link": "https://www.reggieslive.com/show/chiddy-bang/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["CHICAGO AIR GUITAR COMPETITION"],
+    "artist": [
+      "CHICAGO AIR GUITAR COMPETITION"
+    ],
     "date": "2026-06-20",
     "link": "https://www.reggieslive.com/show/chicago-air-guitar-competition-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["Horace Grant and Urban Grind TV Birthday Bash"],
+    "artist": [
+      "Horace Grant and Urban Grind TV Birthday Bash"
+    ],
     "date": "2026-06-25",
     "link": "https://www.reggieslive.com/show/horace-grant-and-urban-grind-tv-birthday-bash/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["BABA FATS", "MID-AIR"],
+    "artist": [
+      "Baba Fats",
+      "Mid-Air"
+    ],
     "date": "2026-06-25",
     "link": "https://www.reggieslive.com/show/baba-fats/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["SHADOW OF JUPITER", "WOLFTOOTH", "STONE NOMADS"],
+    "artist": [
+      "Shadow Of Jupiter",
+      "Wolftooth",
+      "Stone Nomads"
+    ],
     "date": "2026-06-27",
     "link": "https://www.reggieslive.com/show/shadow-of-jupiter/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["TOTAL CHAOS", "NOOGY", "TBA"],
+    "artist": [
+      "Total Chaos",
+      "Noogy",
+      "Tba"
+    ],
     "date": "2026-07-03",
     "link": "https://www.reggieslive.com/show/total-chaos-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["BUG HUNTER", "THE NARCISSIST COOKBOOK", "JAM MECHANICS"],
+    "artist": [
+      "Bug Hunter + The Narcissist Cookbook (co-headline)",
+      "The Narcissist Cookbook",
+      "Jam Mechanics"
+    ],
     "date": "2026-08-06",
     "link": "https://www.reggieslive.com/show/bug-hunter-the-narcissist-cookbook-co-headline-2/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["3 INCHES OF BLOOD", "WRAITH", "FER DE LANCE"],
+    "artist": [
+      "3 Inches of Blood",
+      "Wraith",
+      "Fer De Lance"
+    ],
     "date": "2026-08-29",
     "link": "https://www.reggieslive.com/show/3-inches-of-blood/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-09-08",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-201/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-09-15",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-202/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-09-22",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-203/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-09-29",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-204/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-10-06",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-205/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-10-13",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-206/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["OZ NOY TRIO (featuring Dave Weckl and Brian Charette)", "TBA"],
+    "artist": [
+      "Oz Noy Trio",
+      "Tba"
+    ],
     "date": "2026-10-17",
     "link": "https://www.reggieslive.com/show/oz-noy-trio/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-10-20",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-207/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-10-27",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-208/",
     "venue": "Reggie\u2019s"
   },
   {
-    "artist": ["PAUL BIELATOWICZ"],
+    "artist": [
+      "Nosferatu LIVE (Undead)"
+    ],
     "date": "2026-10-29",
     "link": "https://www.reggieslive.com/show/nosferatu-live-undead-2/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-11-03",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-209/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-11-10",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-210/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-11-17",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-211/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-11-24",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-212/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-12-01",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-213/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-12-08",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-214/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-12-15",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-215/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-12-22",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-216/",
     "venue": "Reggie\u2019s"
   },
   {
+    "artist": [
+      "Tipsy Tuesday w/ Mr. Blotto"
+    ],
     "date": "2026-12-29",
     "link": "https://www.reggieslive.com/show/tipsy-tuesday-w-mr-blotto-217/",
     "venue": "Reggie\u2019s"
