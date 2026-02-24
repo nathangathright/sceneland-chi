@@ -19,7 +19,7 @@
   ],
   "Chicago Theatre": [
     {
-      "geo": "downtown",
+      "geo": "loop",
       "capacity": "large"
     }
   ],
@@ -55,7 +55,7 @@
   ],
   "House of Blues": [
     {
-      "geo": "downtown",
+      "geo": "loop",
       "capacity": "large"
     }
   ],
@@ -73,7 +73,7 @@
   ],
   "Northerly Island": [
     {
-      "geo": "downtown",
+      "geo": "loop",
       "capacity": "large"
     }
   ],
@@ -121,7 +121,7 @@
   ],
   "Soldier Field": [
     {
-      "geo": "downtown",
+      "geo": "loop",
       "capacity": "huge"
     }
   ],

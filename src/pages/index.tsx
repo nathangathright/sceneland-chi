@@ -81,7 +81,7 @@ export default function Page({ shows }: PageProps) {
     ]),
   )
 
-  // Initialize state for selected venues (excluding youngstown and akron)
+  // Initialize state for selected venues (excluding suburbs)
   const [selectedVenues, setSelectedVenues] = useState<string[]>(
     allVenues.filter((venue) => shouldInitiallySelectVenue(venue)),
   )

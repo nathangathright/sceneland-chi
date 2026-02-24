@@ -101,7 +101,7 @@ export function VenueSidebar({
 
       <DisclosureGroup
         allowsMultipleExpanded
-        defaultExpandedKeys={['downtown']}
+        defaultExpandedKeys={['loop']}
         className='grid gap-2'
       >
         {sortedTags.map((tag) => (

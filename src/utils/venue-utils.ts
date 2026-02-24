@@ -17,12 +17,13 @@ export const VENUE_MAPPINGS: { [key: string]: string } = {
   'Rockefeller Chapel at University of Chicago': 'Empty Bottle',
   'Co-Prosperity Sphere': 'Empty Bottle',
   "Bohemian Nat'l Cemetery Cathedral": 'Empty Bottle',
+  'Schubas (Upstairs)': 'Schubas',
   Schubas: 'Lincoln Hall',
 }
 
 // Geographic tag order for consistent sorting
 export const TAG_ORDER = [
-  'downtown',
+  'loop',
   'northside',
   'westside',
   'southside',
@@ -74,10 +75,10 @@ export function getVenueTag(venueName: string): GeographicTag {
 // Helper function to format geographic tag for display
 export function formatTag(tag: GeographicTag): string {
   const tagFormats: { [key in GeographicTag]: string } = {
+    loop: 'The Loop',
     northside: 'North Side',
     westside: 'West Side',
     southside: 'South Side',
-    downtown: 'Downtown',
     suburbs: 'Suburbs',
     other: 'Other',
   }
