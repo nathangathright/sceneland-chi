@@ -13,22 +13,20 @@ export { venueMetadata }
 
 // Venue name mappings to group related venues together
 export const VENUE_MAPPINGS: { [key: string]: string } = {
-  'Beachland Ballroom': 'Beachland',
-  'Beachland Tavern': 'Beachland',
-  "Mahall’s Apartment": "Mahall’s",
-  "The Roxy at Mahall’s": "Mahall’s",
-  'Jacobs Pavilion at Nautica': 'Jacobs Pavilion',
-  'Mercury Music Lounge': 'Mercury Lounge',
-  'TempleLive Cleveland Masonic': 'Masonic Temple',
+  'Garfield Park Conservatory': 'Empty Bottle',
+  'Rockefeller Chapel at University of Chicago': 'Empty Bottle',
+  'Co-Prosperity Sphere': 'Empty Bottle',
+  "Bohemian Nat'l Cemetery Cathedral": 'Empty Bottle',
+  Schubas: 'Lincoln Hall',
 }
 
 // Geographic tag order for consistent sorting
 export const TAG_ORDER = [
   'downtown',
-  'eastside',
+  'northside',
   'westside',
-  'akron',
-  'youngstown',
+  'southside',
+  'suburbs',
   'other',
 ] as const
 
@@ -76,11 +74,11 @@ export function getVenueTag(venueName: string): GeographicTag {
 // Helper function to format geographic tag for display
 export function formatTag(tag: GeographicTag): string {
   const tagFormats: { [key in GeographicTag]: string } = {
-    eastside: 'East Side',
+    northside: 'North Side',
     westside: 'West Side',
+    southside: 'South Side',
     downtown: 'Downtown',
-    akron: 'Akron',
-    youngstown: 'Youngstown',
+    suburbs: 'Suburbs',
     other: 'Other',
   }
 
@@ -110,7 +108,7 @@ export function groupVenuesByTag(venues: string[]) {
 
 // Helper function to check if a venue should be initially selected
 export function shouldInitiallySelectVenue(venueName: string): boolean {
-  // Check if the venue is tagged with youngstown or akron
+  // Check if the venue is tagged as a suburb
   // Note: venueName should be the mapped venue name
   for (const [venue, tags] of Object.entries(venueMetadata)) {
     if (
@@ -123,8 +121,8 @@ export function shouldInitiallySelectVenue(venueName: string): boolean {
       'geo' in tags[0]
     ) {
       const tag = tags[0].geo
-      if (tag === 'youngstown' || tag === 'akron') {
-        return false // Don't select venues from these areas by default
+      if (tag === 'suburbs') {
+        return false // Don't select suburban venues by default
       }
     }
   }

@@ -1,49 +1,55 @@
 {
-  "Agora": [
+  "Aragon Ballroom": [
     {
-      "geo": "eastside",
+      "geo": "northside",
       "capacity": "large"
     }
   ],
-  "Beachland": [
+  "Beat Kitchen": [
     {
-      "geo": "eastside",
+      "geo": "northside",
+      "capacity": "small"
+    }
+  ],
+  "Bottom Lounge": [
+    {
+      "geo": "westside",
       "capacity": "medium"
     }
   ],
-  "Beachland Ballroom": [
+  "Chicago Theatre": [
     {
-      "geo": "eastside",
-      "capacity": "medium"
+      "geo": "downtown",
+      "capacity": "large"
     }
   ],
-  "Beachland Tavern": [
+  "Cobra Lounge": [
     {
-      "geo": "eastside",
+      "geo": "westside",
+      "capacity": "small"
+    }
+  ],
+  "Cole’s Bar": [
+    {
+      "geo": "northside",
       "capacity": "tiny"
     }
   ],
-  "Blossom": [
+  "Concord Music Hall": [
     {
-      "geo": "akron",
-      "capacity": "huge"
+      "geo": "northside",
+      "capacity": "medium"
     }
   ],
-  "Foundry": [
+  "Empty Bottle": [
     {
       "geo": "westside",
       "capacity": "small"
     }
   ],
-  "Grog Shop": [
+  "Hideout": [
     {
-      "geo": "eastside",
-      "capacity": "small"
-    }
-  ],
-  "Happy Dog": [
-    {
-      "geo": "westside",
+      "geo": "northside",
       "capacity": "tiny"
     }
   ],
@@ -53,123 +59,99 @@
       "capacity": "large"
     }
   ],
-  "Jacobs Pavilion at Nautica": [
+  "Lincoln Hall": [
     {
-      "geo": "downtown",
-      "capacity": "large"
-    }
-  ],
-  "Jacobs Pavilion": [
-    {
-      "geo": "downtown",
-      "capacity": "large"
-    }
-  ],
-  "Little Rose Tavern": [
-    {
-      "geo": "westside",
-      "capacity": "tiny"
-    }
-  ],
-  "Mahall’s Apartment": [
-    {
-      "geo": "westside",
-      "capacity": "tiny"
-    }
-  ],
-  "Mahall’s": [
-    {
-      "geo": "westside",
+      "geo": "northside",
       "capacity": "medium"
     }
   ],
-  "TempleLive Cleveland Masonic": [
+  "Metro": [
     {
-      "geo": "eastside",
+      "geo": "northside",
+      "capacity": "medium"
+    }
+  ],
+  "Northerly Island": [
+    {
+      "geo": "downtown",
       "capacity": "large"
     }
   ],
-  "Masonic Temple": [
+  "Park West": [
     {
-      "geo": "eastside",
+      "geo": "northside",
+      "capacity": "medium"
+    }
+  ],
+  "Radius": [
+    {
+      "geo": "southside",
       "capacity": "large"
     }
   ],
-  "No Class": [
+  "Reggie’s": [
+    {
+      "geo": "southside",
+      "capacity": "medium"
+    }
+  ],
+  "Riviera Theatre": [
+    {
+      "geo": "northside",
+      "capacity": "large"
+    }
+  ],
+  "Salt Shed": [
     {
       "geo": "westside",
+      "capacity": "large"
+    }
+  ],
+  "Schubas": [
+    {
+      "geo": "northside",
       "capacity": "small"
     }
   ],
-  "Playhouse Square": [
+  "Sleeping Village": [
+    {
+      "geo": "northside",
+      "capacity": "small"
+    }
+  ],
+  "Soldier Field": [
     {
       "geo": "downtown",
       "capacity": "huge"
     }
   ],
-  "Rocket Arena": [
+  "Subterranean": [
     {
-      "geo": "downtown",
-      "capacity": "huge"
+      "geo": "northside",
+      "capacity": "small"
     }
   ],
-  "The Roxy at Mahall’s": [
-    {
-      "geo": "westside",
-      "capacity": "large"
-    }
-  ],
-  "Winchester Tavern": [
+  "Thalia Hall": [
     {
       "geo": "westside",
       "capacity": "medium"
     }
   ],
-  "Covelli Centre": [
+  "The Vic Theatre": [
     {
-      "geo": "youngstown",
-      "capacity": "huge"
-    }
-  ],
-  "Crobar": [
-    {
-      "geo": "eastside",
-      "capacity": "tiny"
-    }
-  ],
-  "Dunlap’s Corner Bar": [
-    {
-      "geo": "westside",
-      "capacity": "tiny"
-    }
-  ],
-  "Globe Iron": [
-    {
-      "geo": "downtown",
-      "capacity": "large"
-    }
-  ],
-  "Mercury Music Lounge": [
-    {
-      "geo": "westside",
-      "capacity": "tiny"
-    }
-  ],
-  "Mercury Lounge": [
-    {
-      "geo": "westside",
-      "capacity": "tiny"
-    }
-  ],
-  "Westside Bowl": [
-    {
-      "geo": "youngstown",
+      "geo": "northside",
       "capacity": "medium"
     }
   ],
-  "Wolstein Center": [
+  "Tinley Park Amphitheatre": [
     {
-      "geo": "downtown",
+      "geo": "suburbs",
+      "capacity": "huge"
+    }
+  ],
+  "United Center": [
+    {
+      "geo": "westside",
       "capacity": "huge"
     }
   ]
