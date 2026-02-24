@@ -267,7 +267,7 @@ export default function Page({ shows }: PageProps) {
                 : 'mt-0.5 opacity-100 md:mt-1'
             }`}
         >
-          <h1>Upcoming live music in Cleveland, OH</h1>
+          <h1>Upcoming live music in Chicago, IL</h1>
         </div>
       </header>
 
@@ -329,7 +329,7 @@ export default function Page({ shows }: PageProps) {
                     : 'mt-0.5 opacity-100 md:mt-1'
                 }`}
             >
-              <h1>Upcoming live music in Cleveland, OH</h1>
+              <h1>Upcoming live music in Chicago, IL</h1>
             </div>
           </header>
           <main className='mx-6 py-6'>

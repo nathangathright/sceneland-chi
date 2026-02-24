@@ -18,10 +18,6 @@ const nextConfig = {
   env: {
     NEXT_PUBLIC_LAST_UPDATED_AT: lastUpdatedAt,
   },
-  // Enable static generation
-  experimental: {
-    optimizePackageImports: ['@radix-ui/react-dropdown-menu'],
-  },
 }
 
 module.exports = nextConfig

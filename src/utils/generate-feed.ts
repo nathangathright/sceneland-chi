@@ -4,14 +4,14 @@ import { ShowProps } from '~/utils/types'
 import { getVenueFiles, getVenueData } from './get-venues'
 
 export default async function generateRssFeed() {
-  const site_url = 'https://216.show'
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://chi.show'
 
   const feedOptions = {
-    title: '216.show | Upcoming shows in Cleveland, OH',
+    title: 'chi.show | Upcoming shows in Chicago, IL',
     description:
-      'Aggregated concerts and events coming up at your fav local CLE venues.',
-    site_url: site_url,
-    feed_url: `${site_url}/rss.xml`,
+      'Aggregated concerts and events coming up at local Chicago venues.',
+    site_url: siteUrl,
+    feed_url: `${siteUrl}/feed.xml`,
   }
 
   const feed = new RSS(feedOptions)

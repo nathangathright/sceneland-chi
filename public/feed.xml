@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[216.show | Upcoming shows in Cleveland, OH]]></title>
-        <description><![CDATA[Aggregated concerts and events coming up at your fav local CLE venues.]]></description>
-        <link>https://216.show</link>
+        <title><![CDATA[chi.show | Upcoming shows in Chicago, IL]]></title>
+        <description><![CDATA[Aggregated concerts and events coming up at local Chicago venues.]]></description>
+        <link>https://chi.show</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 24 Feb 2026 04:42:16 GMT</lastBuildDate>
-        <atom:link href="https://216.show/rss.xml" rel="self" type="application/rss+xml"/>
+        <lastBuildDate>Tue, 24 Feb 2026 04:44:05 GMT</lastBuildDate>
+        <atom:link href="https://chi.show/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[Sexyy Red: Hood Hottest Princess Tour at Aragon Ballroom]]></title>
             <description><![CDATA[Get tickets to Sexyy Red: Hood Hottest Princess Tour at Aragon Ballroom on Tuesday, October 31, 2023, 07:00 PM: https://concerts.livenation.com/sexyy-red-hood-hottest-princess-tour-chicago-illinois-10-31-2023/event/04005F1CFF093667]]></description>
