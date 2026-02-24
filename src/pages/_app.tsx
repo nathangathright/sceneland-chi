@@ -1,28 +1,28 @@
 import { type AppType } from 'next/dist/shared/lib/utils'
-import '~/styles/globals.css'
 import { useEffect } from 'react'
-import { useRouter } from 'next/router'
-import * as Fathom from 'fathom-client'
+import '~/styles/globals.css'
 
 const MyApp: AppType = ({ Component, pageProps }) => {
-  const router = useRouter()
-
   useEffect(() => {
-    Fathom.load('VUYLHUEU', {
-      includedDomains: ['312.show'],
-    })
+    // Listen for system theme changes
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)')
 
-    function onRouteChangeComplete() {
-      Fathom.trackPageview()
+    const handleChange = (e: MediaQueryListEvent) => {
+      if (!localStorage.getItem('darkMode')) {
+        if (e.matches) {
+          document.documentElement.classList.add('dark')
+        } else {
+          document.documentElement.classList.remove('dark')
+        }
+      }
     }
-    // Record a pageview when route changes
-    router.events.on('routeChangeComplete', onRouteChangeComplete)
 
-    // Unassign event listener
-    return () => {
-      router.events.off('routeChangeComplete', onRouteChangeComplete)
-    }
-  }, [router.events])
+    // Add listener
+    mediaQuery.addEventListener('change', handleChange)
+
+    // Cleanup
+    return () => mediaQuery.removeEventListener('change', handleChange)
+  }, [])
 
   return <Component {...pageProps} />
 }
