@@ -1,369 +1,378 @@
 [
   {
     "artist": [
-      "Nai Palm"
+      "Bryce Vine - Let\u2019s Do Something Stupid Tour",
+      "Out In Front",
+      "brake"
     ],
-    "date": "2023-10-26T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13426348/nai-palm",
+    "date": "2026-02-26T18:40:00",
+    "link": "https://bottomlounge.com/13709-2/14708713/bryce-vine-let-s-do-something-stupid-tour",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "IDK",
-      "Lute",
-      "Luna Elle"
+      "I See Stars Spin The Wheel Tour",
+      "Mothica",
+      "Until I Wake",
+      "Diamante"
     ],
-    "date": "2023-10-27T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13169498/idk-lute-luna-elle",
+    "date": "2026-02-27T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14553383/i-see-stars-spin-the-wheel-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["All Your Friends"],
+    "date": "2026-02-28T20:30:00",
+    "link": "https://bottomlounge.com/13709-2/14073054/all-your-friends",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Mike Dimes",
-      "Dro Kenji",
-      "Sid Shyne",
-      "Metro Marrs"
+      "Illinois Bar Foundation Lawyers Rock",
+      "Illinois Bar Foundation - Lawyers Rock"
     ],
-    "date": "2023-10-29T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13473868/mike-dimes-dro-kenji-sid-shyne-metro-marrs",
+    "date": "2026-03-04T18:30:00",
+    "link": "https://bottomlounge.com/13709-2/14114584/illinois-bar-foundation-lawyers-rock",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Stick To Your Guns \u2013 Diamond Anniversary Tour",
-      "Comeback Kid",
-      "SpiritWorld",
-      "Orthodox"
+      "Capstan Cultural Divide 10 Year Anniversary Tour",
+      "In Her Own Words",
+      "Dreamwake",
+      "Isles"
     ],
-    "date": "2023-11-03T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13419878/stick-to-your-guns-diamond-anniversary-tour",
+    "date": "2026-03-07T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14651873/capstan-cultural-divide-10-year-anniversary-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Angel Du$t", "Big Boy", "Bad Beat"],
+    "date": "2026-03-08T18:00:00",
+    "link": "https://bottomlounge.com/13709-2/14691993/angel-du-t-big-boy-bad-beat",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "My Life With The Thrill Kill Kult \"Evil Eye Tour 87-97\" Plus Guests ADULT. & Kanga",
-      "My Life the Thrill Kill Kult"
+      "Timecop1983 \u2013 In the Rearview Mirror Tour",
+      "The Bad Dreamers",
+      "Brent Michael Wood"
     ],
-    "date": "2023-11-04T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13007435/my-life-with-the-thrill-kill-kult-evil-eye-tour-87-97-plus-guests-adult-kanga",
+    "date": "2026-03-11T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14683433/timecop1983-in-the-rearview-mirror-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Fia \"The Love Me Tour\"", "Johnny Suite"],
+    "date": "2026-03-12T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14651863/fia-the-love-me-tour-",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Action/Adventure", "Meet Me @ The Altar", "Rarity", "Rematch"],
+    "date": "2026-03-13T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14073284/action-adventure-meet-me-the-altar-rarity-rematch",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Varials", "Barrier", "UnityTX", "Heavy//Hitter", "Boltcutter"],
+    "date": "2026-03-14T18:45:00",
+    "link": "https://bottomlounge.com/13709-2/13974144/varials-barrier-unitytx-heavy-hitter-boltcutter",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "The Hives",
-      "Olivia Jean"
+      "Dark Divine - The Shallow Graves Tour",
+      "Not Enough Space",
+      "Set For Tomorrow",
+      "Wolf Rd"
     ],
-    "date": "2023-11-05T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13197198/the-hives-olivia-jean",
+    "date": "2026-03-15T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14692173/dark-divine-the-shallow-graves-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Secondhand Serenade", "Every Avenue", "Tom Ritchie"],
+    "date": "2026-03-20T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14718683/secondhand-serenade-every-avenue-tom-ritchie",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Eidola \"The Eviscerate // Mend Tour\"", "Nerv", "Astronoid"],
+    "date": "2026-03-21T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14634243/eidola-the-eviscerate-mend-tour-",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "PUSSY RIOT: RIOT DAYS \"An Activist Multimedia Experience\""
+      "Eidola \"The Eviscerate // Mend Tour\" - Two Day Pass",
+      "Nerv",
+      "Astronoid"
     ],
-    "date": "2023-11-06T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13572848/pussy-riot-riot-days-an-activist-multimedia-experience-",
+    "date": "2026-03-21T19:31:00",
+    "link": "https://bottomlounge.com/13709-2/14634263/eidola-the-eviscerate-mend-tour-two-day-pass",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Eidola \"The Eviscerate // Mend Tour\"", "Nerv", "Astronoid"],
+    "date": "2026-03-22T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14634253/eidola-the-eviscerate-mend-tour-",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Ne Obliviscaris",
-      "Beyond Creation",
-      "The Omnific"
+      "Aaron Gillespie & Friends",
+      "Toby Morrell",
+      "Rowdy",
+      "Tory Grace"
     ],
-    "date": "2023-11-07T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/12743595/ne-obliviscaris-beyond-creation-the-omnific",
+    "date": "2026-03-25T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/13998624/aaron-gillespie-friends",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Gimme Gimme Disco"],
+    "date": "2026-03-27T20:30:00",
+    "link": "https://bottomlounge.com/13709-2/14134974/gimme-gimme-disco",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Mosh Eisley"],
+    "date": "2026-03-28T21:00:00",
+    "link": "https://bottomlounge.com/13709-2/14666303/mosh-eisley",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["CatchLight Live: Seeing What Matters"],
+    "date": "2026-03-31T18:30:00",
+    "link": "https://bottomlounge.com/13709-2/14169164/catchlight-live-seeing-what-matters",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Failboat and JayMoji Present The Stupid Simple Gameshow"],
+    "date": "2026-04-02T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14114414/failboat-and-jaymoji-present-the-stupid-simple-gameshow",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Na\u00efka - Eclesia Tour"],
+    "date": "2026-04-03T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14660483/na-ka-eclesia-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Ryan Caraveo: Forever Foggy Tour", "TRAVIS THOMPSON"],
+    "date": "2026-04-08T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/13986094/ryan-caraveo-forever-foggy-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Together Pangea + The Red Pears", "The High Curbs"],
+    "date": "2026-04-10T20:30:00",
+    "link": "https://bottomlounge.com/13709-2/14060864/together-pangea-the-red-pears",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["yung kai: stay with the ocean", "i'll find you tour"],
+    "date": "2026-04-11T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14621193/yung-kai-stay-with-the-ocean-i-ll-find-you-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Des Rocs", "ROMES", "King Falcon"],
+    "date": "2026-04-14T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/13971114/des-rocs-romes-king-falcon",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["NateWantsToBattle", "Cam Steady", "Genwunner"],
+    "date": "2026-04-15T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14648643/natewantstobattle-cam-steady-genwunner",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Cold", "University Drive"],
+    "date": "2026-04-16T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14651793/cold-university-drive",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Ragana", "Eudaemon", "Genital Shame"],
+    "date": "2026-04-17T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14161944/ragana-eudaemon-genital-shame",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "The Last Dinner Party",
-      "Brigitte Calls Me Baby"
+      "Dance With The Dead + Magic Sword: The Face Off Tour 2026  With Special Guest Megan McDuffee"
     ],
-    "date": "2023-11-09T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13594718/the-last-dinner-party-brigitte-calls-me-baby",
+    "date": "2026-04-18T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14651833/dance-with-the-dead-magic-sword-the-face-off-tour-2026-with-special-guest-megan-mcduffee",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Little Miss Nasty", "GG Magree", "Mimi Barks"],
+    "date": "2026-04-19T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14660513/little-miss-nasty-gg-magree-mimi-barks",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Powfu Presents: The Lofi Library Tour w/ Jomie"],
+    "date": "2026-04-24T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14064964/powfu-presents-the-lofi-library-tour-w-jomie",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Free Kino 2026 World Tour"],
+    "date": "2026-04-25T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14701083/free-kino-2026-world-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Arkells", "Bino Bames"],
+    "date": "2026-04-26T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14651733/arkells-bino-bames",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Unprocessed", "Allt", "Midwinter"],
+    "date": "2026-04-27T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14665693/unprocessed-allt-midwinter",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["trauma ray + Glixen", "KEEP", "Knifeplay"],
+    "date": "2026-04-28T18:00:00",
+    "link": "https://bottomlounge.com/13709-2/14094964/trauma-ray-glixen",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Bumpin Uglies", "Ballyhoo!", "The Quasi Kings", "Ballyhoo!"],
+    "date": "2026-04-30T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/13981584/bumpin-uglies-ballyhoo-the-quasi-kings",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Driveways",
-      "Eternal Boy",
-      "Guardrail",
-      "Good Hangs"
+      "Vana: The Lady In Red Tour",
+      "Cloudyfield",
+      "Deadlands",
+      "RedHook"
     ],
-    "date": "2023-11-10T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13216788/driveways-eternal-boy-guardrail-good-hangs",
+    "date": "2026-05-01T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14732883/vana-the-lady-in-red-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Melrose Avenue", "Autumn Kings", "Stray View"],
+    "date": "2026-05-02T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14597713/melrose-avenue",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Into It Over It",
-      "Owen (Mike Kinsella)",
-      "Queen of Jeans",
-      "Owen (Mike Kinsella)"
+      "Lords of Acid",
+      "Dead on a Sunday",
+      "Princess Superstar",
+      "MZ Neon",
+      "Tony and The Kiki"
     ],
-    "date": "2023-11-11T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13397518/into-it-over-it-owen-mike-kinsella-queen-of-jeans",
+    "date": "2026-05-06T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14668453/lords-of-acid-dead-on-a-sunday-princess-superstar-mz-neon-tony-and-the-kiki",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Nonpoint", "SOiL", "Sumo Cyco"],
+    "date": "2026-05-14T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14159944/nonpoint-soil-sumo-cyco",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Teen Suicide", "Cloud Nothings", "Liquid Mike"],
+    "date": "2026-05-15T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14135164/teen-suicide-cloud-nothings-liquid-mike",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Fireworks plays Gospel", "Into It. Over It", "Spaced"],
+    "date": "2026-05-16T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14670303/fireworks-plays-gospel",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Jiluka", "VCTMS", "TSS"],
+    "date": "2026-05-17T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14107554/jiluka-vctms-tss",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["Cradle of Filth", "Suffocation", "Ghost Bath", "Cultus Black"],
+    "date": "2026-05-19T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14673823/cradle-of-filth-suffocation-ghost-bath-cultus-black",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Periphery",
-      "Mike Dawes"
+      "The Decibel Magazine Tour 2026",
+      "Cryptopsy",
+      "Necrot",
+      "Fulci",
+      "Blood Monolith"
     ],
-    "date": "2023-11-12T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13397398/periphery-mike-dawes",
+    "date": "2026-05-23T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14676843/the-decibel-magazine-tour-2026",
     "venue": "Bottom Lounge"
   },
   {
-    "date": "2023-11-12T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13411878/periphery-two-day-ticket",
+    "artist": ["Troy Doherty"],
+    "date": "2026-05-28T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14716873/troy-doherty",
     "venue": "Bottom Lounge"
   },
   {
-    "artist": [
-      "Periphery",
-      "Mike Dawes"
-    ],
-    "date": "2023-11-13T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13397408/periphery-mike-dawes",
+    "artist": ["The Black Queen"],
+    "date": "2026-05-30T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14168994/the-black-queen",
     "venue": "Bottom Lounge"
   },
   {
-    "artist": [
-      "Scene Queen",
-      "Ellise",
-      "Rivals"
-    ],
-    "date": "2023-11-14T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13556428/scene-queen-ellise-rivals",
+    "artist": ["Citizen Soldier: Secret Songs Tour II"],
+    "date": "2026-06-03T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14097254/citizen-soldier-secret-songs-tour-ii",
     "venue": "Bottom Lounge"
   },
   {
-    "artist": [
-      "The Elovaters - Endless Summer Tour",
-      "Shwayze",
-      "Surfer Girl"
-    ],
-    "date": "2023-11-16T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13216678/the-elovaters-endless-summer-tour",
+    "artist": ["Kings Kaleidoscope \u2013 Credo Spirit Tour", "Hollyn"],
+    "date": "2026-06-05T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14390893/kings-kaleidoscope-credo-spirit-tour",
     "venue": "Bottom Lounge"
   },
   {
-    "artist": [
-      "This Wild Life",
-      "Broadside",
-      "Worry Club",
-      "Not My Weekend"
-    ],
-    "date": "2023-11-17T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13534968/this-wild-life-broadside-worry-club-not-my-weekend",
+    "artist": ["Spite", "Emmure", "PSYCHO-FRAME", "Rev3rent"],
+    "date": "2026-06-06T19:00:00",
+    "link": "https://bottomlounge.com/13709-2/14626483/spite-emmure-psycho-frame-rev3rent",
     "venue": "Bottom Lounge"
   },
   {
-    "artist": [
-      "Dessa",
-      "Lady Midnight"
-    ],
-    "date": "2023-11-18T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13347458/dessa-lady-midnight",
+    "artist": ["PawPaw Rod - Picture Day Tour"],
+    "date": "2026-06-26T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14160134/pawpaw-rod-picture-day-tour",
+    "venue": "Bottom Lounge"
+  },
+  {
+    "artist": ["La Texana", "Blood Club", "Future Nobodies"],
+    "date": "2026-07-03T20:00:00",
+    "link": "https://bottomlounge.com/13709-2/14156454/la-texana-blood-club-future-nobodies",
     "venue": "Bottom Lounge"
   },
   {
     "artist": [
-      "Lucifer & Coven - The Satanic Panic Tour",
-      "Early Moods"
+      "Diggy Graves \u2013 The No Vacancy Tour",
+      "Resentvul",
+      "Ryan Oakes"
     ],
-    "date": "2023-11-22T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13556278/lucifer-coven-the-satanic-panic-tour",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Smoking Popes",
-      "Sludgeworth",
-      "Teenage Halloween",
-      "Devon Kay & The Solutions"
-    ],
-    "date": "2023-12-01T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13708258/smoking-popes-sludgeworth-teenage-halloween-devon-kay-the-solutions",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Mae",
-      "Tedious and Brief",
-      "Hembree"
-    ],
-    "date": "2023-12-02T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13357918/mae-tedious-and-brief-hembree",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Barrett Martin"
-    ],
-    "date": "2023-12-03T13:00:00",
-    "link": "https://bottomlounge.com/13709-2/13648618/barrett-martin",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "THE SUICIDE MACHINES Celebrating 20 Years of \u2018A Match and Some Gasoline' with Against All Authority and Kill Lincoln"
-    ],
-    "date": "2023-12-03T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13421808/the-suicide-machines-celebrating-20-years-of-a-match-and-some-gasoline-with-against-all-authority-and-kill-lincoln",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Aterciopelados"
-    ],
-    "date": "2023-12-06T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13484008/aterciopelados",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "James Smith",
-      "Chris Williamson"
-    ],
-    "date": "2023-12-07T20:30:00",
-    "link": "https://bottomlounge.com/13709-2/13109585/james-smith-chris-williamson",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "bea miller \u2013 gauche tour"
-    ],
-    "date": "2023-12-08T21:00:00",
-    "link": "https://bottomlounge.com/13709-2/13186498/bea-miller-gauche-tour",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "bea miller \u2013 gauche tour"
-    ],
-    "date": "2023-12-09T21:00:00",
-    "link": "https://bottomlounge.com/13709-2/13690378/bea-miller-gauche-tour",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Nonpoint",
-      "Hed PE",
-      "Sumo Cyco",
-      "VRSTY"
-    ],
-    "date": "2023-12-10T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13673038/nonpoint-hed-pe-sumo-cyco-vrsty",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Craig Owens",
-      "Voila",
-      "Andres",
-      "The Seafloor Cinema"
-    ],
-    "date": "2023-12-13T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13186528/craig-owens-voila-andres-the-seafloor-cinema",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "The Flatlinters Present The Holiday Melee",
-      "The Flatliners",
-      "Pet Symmetry",
-      "Kali Masi"
-    ],
-    "date": "2023-12-16T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13506458/the-flatlinters-present-the-holiday-melee",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "I Fight Dragons"
-    ],
-    "date": "2023-12-30T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13718778/i-fight-dragons",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Amber Liu"
-    ],
-    "date": "2024-01-23T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13526708/amber-liu",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Mickey Darling"
-    ],
-    "date": "2024-01-25T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13732138/mickey-darling",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Holding Absence",
-      "Casey",
-      "Capstan",
-      "Acres"
-    ],
-    "date": "2024-02-07T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13708468/holding-absence-casey-capstan-acres",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Living Colour"
-    ],
-    "date": "2024-02-08T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13762038/living-colour",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "ericdoa \u2013 Deadon Arrival Tour",
-      "Bixby"
-    ],
-    "date": "2024-02-24T18:30:00",
-    "link": "https://bottomlounge.com/13709-2/13109975/ericdoa-deadon-arrival-tour",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Kid Bloom: Inner Light Tour 2024"
-    ],
-    "date": "2024-03-12T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13761878/kid-bloom-inner-light-tour-2024",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "Maoli",
-      "Mishka"
-    ],
-    "date": "2024-03-21T19:00:00",
-    "link": "https://bottomlounge.com/13709-2/13673048/maoli",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "CMAT"
-    ],
-    "date": "2024-03-31T20:00:00",
-    "link": "https://bottomlounge.com/13709-2/13748298/cmat",
-    "venue": "Bottom Lounge"
-  },
-  {
-    "artist": [
-      "SOEN"
-    ],
-    "date": "2024-05-07T19:30:00",
-    "link": "https://bottomlounge.com/13709-2/13522468/soen",
+    "date": "2026-08-15T19:30:00",
+    "link": "https://bottomlounge.com/13709-2/14058344/diggy-graves-the-no-vacancy-tour",
     "venue": "Bottom Lounge"
   }
 ]

@@ -1,282 +1,216 @@
 [
   {
-    "artist": [
-      "Russell Dickerson, Restless Road"
-    ],
-    "link": "https://www.jamusa.com/events/detail/russell-dickerson-485369",
-    "date": "2023-10-27T19:30:00",
+    "artist": ["An Evening with Cat Power"],
+    "link": "https://www.jamusa.com/events/detail/cat-power-1206216",
+    "date": "2026-02-27T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Nothing More, with Catch Your Breath, Archers, Doobie"],
+    "link": "https://www.jamusa.com/events/detail/nothing-more-972535",
+    "date": "2026-02-28T18:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["dodie, with special guest Andy Louis"],
+    "link": "https://www.jamusa.com/events/detail/dodie-1093739",
+    "date": "2026-03-04T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Darcy & Jer: Average At Best Tour"],
+    "link": "https://www.jamusa.com/events/detail/darcy-jer-736914",
+    "date": "2026-03-05T20:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Bridget Everett"],
+    "link": "https://www.jamusa.com/events/detail/bridget-everett-1222822",
+    "date": "2026-03-06T19:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Bridget Everett"],
+    "link": "https://www.jamusa.com/events/detail/bridget-everett-1222823",
+    "date": "2026-03-07T19:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["All Gas No Brakes x Channel 5 \u201cCarnival\u201d, NEW DATE"],
+    "link": "https://www.jamusa.com/events/detail/all-gas-no-brakes-x-channel-5-carnival-971763",
+    "date": "2026-03-13T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Dark Star Orchestra"],
+    "link": "https://www.jamusa.com/events/detail/dark-star-orchestra-1281861",
+    "date": "2026-03-14T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Zara Larsson, with Amelia Moore"],
+    "link": "https://www.jamusa.com/events/detail/zara-larsson-1115269",
+    "date": "2026-03-15T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Mae Martin: The Possum"],
+    "link": "https://www.jamusa.com/events/detail/mae-martin-the-possum-1162404",
+    "date": "2026-03-20T19:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["BRYCE CRAWFORD"],
+    "link": "https://www.jamusa.com/events/detail/bryce-crawford-1142671",
+    "date": "2026-03-21T19:30:00",
     "venue": "Riviera Theatre"
   },
   {
     "artist": [
-      "Faye Webster, Upchuck"
+      "kwn: tour 2026, Moved from the Vic Theatre to the Riviera Theatre"
     ],
-    "link": "https://www.jamusa.com/events/detail/faye-webster-490367",
-    "date": "2023-10-29T19:30:00",
+    "link": "https://www.jamusa.com/events/detail/kwn-1210706",
+    "date": "2026-03-23T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Sticky Fingers, with Ruby Waters"],
+    "link": "https://www.jamusa.com/events/detail/sticky-fingers-1175520",
+    "date": "2026-03-27T20:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["The Wonder Years / Knuckle Puck, with Weakened Friends"],
+    "link": "https://www.jamusa.com/events/detail/the-wonder-years-1133232",
+    "date": "2026-04-02T19:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Snail Mail, with Avalon Emerson & the Charm, Sharp Pins"],
+    "link": "https://www.jamusa.com/events/detail/snail-mail-1273351",
+    "date": "2026-04-11T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["An Evening With John Butler With Band"],
+    "link": "https://www.jamusa.com/events/detail/an-evening-with-john-butler-with-band-1283576",
+    "date": "2026-04-15T20:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["HANDYMAN HAL COMES TO TOWN"],
+    "link": "https://www.jamusa.com/events/detail/handyman-hal-comes-to-town-1180712",
+    "date": "2026-04-17T18:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["OH WONDER, With Wrabel"],
+    "link": "https://www.jamusa.com/events/detail/oh-wonder-1285550",
+    "date": "2026-04-21T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Zarna Garg"],
+    "link": "https://www.jamusa.com/events/detail/zarna-garg-1214090",
+    "date": "2026-04-25T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["COBRAH - TORN TOUR"],
+    "link": "https://www.jamusa.com/events/detail/cobrah-torn-tour-1317906",
+    "date": "2026-04-30T20:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Hippie Sabotage"],
+    "link": "https://www.jamusa.com/events/detail/hippie-sabotage-1305220",
+    "date": "2026-05-01T20:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Calum Scott, with BL\u00dc EYES"],
+    "link": "https://www.jamusa.com/events/detail/calum-scott-921750",
+    "date": "2026-05-02T20:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Caifanes"],
+    "link": "https://www.jamusa.com/events/detail/caifanes-1187681",
+    "date": "2026-05-03T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["MIKA"],
+    "link": "https://www.jamusa.com/events/detail/mika-1223646",
+    "date": "2026-05-07T19:30:00",
     "venue": "Riviera Theatre"
   },
   {
     "artist": [
-      "Ben Howard"
+      "The Amity Affliction / August Burns Red, with Boundaries, Heavensgate"
     ],
-    "link": "https://www.jamusa.com/events/detail/ben-howard-486572",
-    "date": "2023-11-01T20:00:00",
+    "link": "https://www.jamusa.com/events/detail/the-amity-affliction-august-burns-red-1234286",
+    "date": "2026-05-08T18:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Andr\u00e9s Cepeda, NEW DATE"],
+    "link": "https://www.jamusa.com/events/detail/andres-cepeda-1011808",
+    "date": "2026-05-10T19:30:00",
     "venue": "Riviera Theatre"
   },
   {
     "artist": [
-      "Sampha"
+      "Dance Gavin Dance with Special Guests, The Fall of Troy / Wolf & Bear / Novelists"
     ],
-    "link": "https://www.jamusa.com/events/detail/sampha-501156",
-    "date": "2023-11-01T20:00:00",
+    "link": "https://www.jamusa.com/events/detail/dance-gavin-dance-with-special-guests-1329878",
+    "date": "2026-05-15T18:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Matt McCusker"],
+    "link": "https://www.jamusa.com/events/detail/matt-mccusker-1225871",
+    "date": "2026-05-16T19:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Good Kid, with INOHA"],
+    "link": "https://www.jamusa.com/events/detail/good-kid-1241102",
+    "date": "2026-05-17T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Iration, with TRIBAL SEEDS"],
+    "link": "https://www.jamusa.com/events/detail/iration-tribal-seeds-1262809",
+    "date": "2026-06-06T18:00:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["CONNOR PRICE & NIC D"],
+    "link": "https://www.jamusa.com/events/detail/connor-price-nic-d-1335725",
+    "date": "2026-06-19T19:30:00",
     "venue": "Riviera Theatre"
   },
   {
     "artist": [
-      "Nicole Byer"
+      "Poppy - Constantly Nowhere Tour, with Landmvrks and Thousand Below"
     ],
-    "link": "https://www.jamusa.com/events/detail/nicole-byer-492929",
-    "date": "2023-11-03T19:00:00",
+    "link": "https://www.jamusa.com/events/detail/poppy-constantly-nowhere-tour-1335625",
+    "date": "2026-07-24T19:30:00",
+    "venue": "Riviera Theatre"
+  },
+  {
+    "artist": ["Tomahawk, with Melvins"],
+    "link": "https://www.jamusa.com/events/detail/tomahawk-1338367",
+    "date": "2026-08-04T19:30:00",
     "venue": "Riviera Theatre"
   },
   {
     "artist": [
-      "Michael Che"
+      "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Lifes Rich Pageant"
     ],
-    "link": "https://www.jamusa.com/events/detail/michael-che-497498",
-    "date": "2023-11-04T19:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "The Wait Wait Stand Up Tour"
-    ],
-    "link": "https://www.jamusa.com/events/detail/wait-wait-don-t-tell-me-497483",
-    "date": "2023-11-05T19:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "How Did This Get Made? - Live!"
-    ],
-    "link": "https://www.jamusa.com/events/detail/how-did-this-get-madey-live-503807",
-    "date": "2023-11-08T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "How Did This Get Made? - Live!"
-    ],
-    "link": "https://www.jamusa.com/events/detail/how-did-this-get-madey-live-503808",
-    "date": "2023-11-09T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Manic Focus  & Boogie T.rio"
-    ],
-    "link": "https://www.jamusa.com/events/detail/manic-focus-boogie-t-rio-498636",
-    "date": "2023-11-10T21:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Hannah Berner"
-    ],
-    "link": "https://www.jamusa.com/events/detail/hannah-berner-483433",
-    "date": "2023-11-11T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Jeremy Zucker, Tiffany Day, Kevin Atwater"
-    ],
-    "link": "https://www.jamusa.com/events/detail/jeremy-zucker-487594",
-    "date": "2023-11-14T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Lil Darkie and the Collapse of Modern Society, JASIAH"
-    ],
-    "link": "https://www.jamusa.com/events/detail/lil-darkie-and-the-collapse-of-modern-society-489439",
-    "date": "2023-11-15T19:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Carly Pearce, Adam Doleac"
-    ],
-    "link": "https://www.jamusa.com/events/detail/carly-pearce-500733",
-    "date": "2023-11-16T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Dark Star Orchestra"
-    ],
-    "link": "https://www.jamusa.com/events/detail/dark-star-orchestra-492424",
-    "date": "2023-11-18T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "The State"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-state-504865",
-    "date": "2023-11-25T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "The State"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-state-507131",
-    "date": "2023-11-26T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Joe Russo's Almost Dead"
-    ],
-    "link": "https://www.jamusa.com/events/detail/joe-russo-s-almost-dead-502128",
-    "date": "2023-12-01T20:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Joe Russo's Almost Dead"
-    ],
-    "link": "https://www.jamusa.com/events/detail/joe-russo-s-almost-dead-502129",
-    "date": "2023-12-02T20:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Majid Jordan, Alex Lustig"
-    ],
-    "link": "https://www.jamusa.com/events/detail/majid-jordan-504891",
-    "date": "2023-12-05T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Andrew McMahon in the Wilderness, Michigander, Wildermiss"
-    ],
-    "link": "https://www.jamusa.com/events/detail/andrew-mcmahon-in-the-wilderness-490213",
-    "date": "2023-12-08T18:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Pete Davidson Live"
-    ],
-    "link": "https://www.jamusa.com/events/detail/pete-davidson-live-505631",
-    "date": "2023-12-09T19:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "G Jones, Mala, Sayer"
-    ],
-    "link": "https://www.jamusa.com/events/detail/g-jones-494376",
-    "date": "2024-01-13T21:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Big Head Todd and the Monsters, with special guest Cracker"
-    ],
-    "link": "https://www.jamusa.com/events/detail/big-head-todd-and-the-monsters-505153",
-    "date": "2024-01-20T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "The Kills"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-kills-509427",
-    "date": "2024-02-14T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Ricky Montgomery, Noah Floersch"
-    ],
-    "link": "https://www.jamusa.com/events/detail/ricky-montgomery-502655",
-    "date": "2024-03-05T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Two Door Cinema Club, Joywave"
-    ],
-    "link": "https://www.jamusa.com/events/detail/two-door-cinema-club-503556",
-    "date": "2024-03-07T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Beartooth, The Plot In You, Invent Animate, Sleep Theory"
-    ],
-    "link": "https://www.jamusa.com/events/detail/beartooth-507155",
-    "date": "2024-03-08T18:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "The Kooks, With Very Special Guest: The Vaccines, Daisy the Great"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-kooks-the-vaccines-506827",
-    "date": "2024-03-15T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "GROUPLOVE, Bully"
-    ],
-    "link": "https://www.jamusa.com/events/detail/grouplove-507040",
-    "date": "2024-03-16T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Sleater\u2010Kinney"
-    ],
-    "link": "https://www.jamusa.com/events/detail/sleaterykinney-505481",
-    "date": "2024-03-21T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Gilberto Santa Rosa"
-    ],
-    "link": "https://www.jamusa.com/events/detail/gilberto-santa-rosa-498703",
-    "date": "2024-03-23T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Andres Cepeda, Alejandro Santamaria"
-    ],
-    "link": "https://www.jamusa.com/events/detail/andres-cepeda-507057",
-    "date": "2024-04-13T19:30:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Madison Beer, Charlotte Lawrence"
-    ],
-    "link": "https://www.jamusa.com/events/detail/madison-beer-505113",
-    "date": "2024-04-26T20:00:00",
-    "venue": "Riviera Theatre"
-  },
-  {
-    "artist": [
-      "Our Last Night, Broadside, Sam Tinnesz"
-    ],
-    "link": "https://www.jamusa.com/events/detail/our-last-night-507499",
-    "date": "2024-05-04T19:30:00",
+    "link": "https://www.jamusa.com/events/detail/michael-shannon-jason-narducy-and-friends-play-rem-1256828",
+    "date": "2026-09-25T19:30:00",
     "venue": "Riviera Theatre"
   }
 ]

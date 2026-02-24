@@ -1,248 +1,254 @@
 [
   {
     "artist": [
-      "Nightly: Wear Your Heart Out Tour, Knox, Nightbreakers"
+      "Monster Energy Outbreak Presents: Joey Valence & Brae, chase usa"
     ],
-    "link": "https://metrochicago.com/event/nightly-wear-your-heart-out-tour/metro-chicago/chicago-illinois/",
-    "date": "2023-10-25T19:00:00",
+    "link": "https://metrochicago.com/event/monster-energy-outbreak-presents-joey-valence-brae/metro-chicago/chicago-illinois/",
+    "date": "2026-02-26TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Clown Core"
+      "Monster Energy Outbreak Presents: Joey Valence & Brae, chase usa"
     ],
-    "link": "https://metrochicago.com/event/clown-core/metro-chicago/chicago-illinois/",
-    "date": "2023-10-26T20:00:00",
+    "link": "https://metrochicago.com/event/monster-energy-outbreak-presents-joey-valence-brae-2/metro-chicago/chicago-illinois/",
+    "date": "2026-02-27TNone",
+    "sold_out": true,
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Margo Price: Wild At Heart Tour, Logan Ledger"],
+    "link": "https://metrochicago.com/event/margo-price-wild-at-heart-tour/metro-chicago/chicago-illinois/",
+    "date": "2026-02-28TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["redveil, Chenayder, Kaicrewsade"],
+    "link": "https://metrochicago.com/event/redveil/metro-chicago/chicago-illinois/",
+    "date": "2026-03-05TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Neil Frances, Wolfgang Amadidas"
+      "The Floozies + Too Many Zooz: Too Many Flooz Tour, Bray Radbury"
     ],
-    "link": "https://metrochicago.com/event/neil-frances/metro-chicago/chicago-illinois/",
-    "date": "2023-10-27T21:00:00",
+    "link": "https://metrochicago.com/event/the-floozies-too-many-zooz-too-many-flooz-tour/metro-chicago/chicago-illinois/",
+    "date": "2026-03-06TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["The Dead Bolts, Good Looks"],
+    "link": "https://metrochicago.com/event/the-dead-bolts-good-looks/metro-chicago/chicago-illinois/",
+    "date": "2026-03-07TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["YCA Rooted & Radical Youth Poetry Festival"],
+    "link": "https://metrochicago.com/event/yca-rooted-radical-youth-poetry-festival/metro-chicago/chicago-illinois/",
+    "date": "2026-03-08TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["BENEE, Bayli"],
+    "link": "https://metrochicago.com/event/benee/metro-chicago/chicago-illinois/",
+    "date": "2026-03-10TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Nocturna All Hallows\u2019 Eve Ball"
+      "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Lifes Rich Pageant, with special guest Bobcat Goldthwait"
     ],
-    "link": "https://metrochicago.com/event/nocturna-all-hallows-eve-ball-2/",
-    "date": "2023-10-28T22:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "All Building Hallo-Queen! feat., Derrick Carter, DJ Holographic, Mark Grusane, Justin Cudmore, Michael Serafini, Garrett David, Sorrbet // Hosted by Lucy Stoole, Nico // Guest hosts Christi Davinci, Olaysia, Synthetic"
-    ],
-    "link": "https://metrochicago.com/event/all-building-hallo-queen-feat/all-building-event/chicago-illinois/",
-    "date": "2023-10-29T21:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Wilco"
-    ],
-    "link": "https://metrochicago.com/event/wilco/",
-    "date": "2023-10-30T20:00:00",
+    "link": "https://metrochicago.com/event/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-lifes-rich-pageant-2/metro-chicago/chicago-illinois/",
+    "date": "2026-03-12TNone",
     "sold_out": true,
     "venue": "Metro"
   },
   {
     "artist": [
-      "Del Water Gap, Kristiane"
+      "Michael Shannon & Jason Narducy and Friends play R.E.M.\u2019s Lifes Rich Pageant, with special guest Bobcat Goldthwait"
     ],
-    "link": "https://metrochicago.com/event/del-water-gap/metro-chicago/chicago-illinois/",
-    "date": "2023-10-31T19:30:00",
+    "link": "https://metrochicago.com/event/michael-shannon-jason-narducy-and-friends-play-r-e-m-s-lifes-rich-pageant/metro-chicago/chicago-illinois/",
+    "date": "2026-03-13TNone",
+    "sold_out": true,
+    "venue": "Metro"
+  },
+  {
+    "artist": ["The Tossers, The Effigies, Space Age Zeros, The Banshees"],
+    "link": "https://metrochicago.com/event/the-tossers/metro-chicago/chicago-illinois/",
+    "date": "2026-03-14TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": [
+      "Chicago Drag Melts Ice, Benefiting ICIRR, Midwest Immigration Bond Fund, Stand With Minnesota and National Immigrant Justice Center"
+    ],
+    "link": "https://metrochicago.com/event/chicago-drag-melts-ice/metro-chicago/chicago-illinois/",
+    "date": "2026-03-20TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Nothing, Full Body 2, Cryogeyser, Violent Magic Orchestra"],
+    "link": "https://metrochicago.com/event/nothing/metro-chicago/chicago-illinois/",
+    "date": "2026-03-27TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Geordie Greep"],
+    "link": "https://metrochicago.com/event/geordie-greep-2/metro-chicago/chicago-illinois/",
+    "date": "2026-03-28TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Afrobeats to the World!"],
+    "link": "https://metrochicago.com/event/afrobeats-to-the-world-2/metro-chicago/chicago-illinois/",
+    "date": "2026-04-03TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["mclusky, Pile"],
+    "link": "https://metrochicago.com/event/mclusky/metro-chicago/chicago-illinois/",
+    "date": "2026-04-04TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Lee Fields & Monophonics"],
+    "link": "https://metrochicago.com/event/lee-fields-monophonics/metro-chicago/chicago-illinois/",
+    "date": "2026-04-10TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": [
+      "Thursday presents\u2026Full City Devoluci\u00f3n, with special guest Chris Conley"
+    ],
+    "link": "https://metrochicago.com/event/thursday-presents-full-city-devolucion/metro-chicago/chicago-illinois/",
+    "date": "2026-04-23TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Tourist"],
+    "link": "https://metrochicago.com/event/tourist/metro-chicago/chicago-illinois/",
+    "date": "2026-04-24TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": [
+      "Friko: Something Worth Waiting For, with special guest Chaepter"
+    ],
+    "link": "https://metrochicago.com/event/friko-something-worth-waiting-for/metro-chicago/chicago-illinois/",
+    "date": "2026-04-25TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": [
+      "Clan of Xymox & Cold Cave, Buzz Kull, Rosa Ansch\u00fctz, DJ Scary Lady Sarah"
+    ],
+    "link": "https://metrochicago.com/event/clan-of-xymox-cold-cave/metro-chicago/chicago-illinois/",
+    "date": "2026-04-29TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Lambrini Girls, Big Special, Big Girl"],
+    "link": "https://metrochicago.com/event/lambrini-girls/metro-chicago/chicago-illinois/",
+    "date": "2026-04-30TNone",
     "sold_out": true,
     "venue": "Metro"
   },
   {
     "artist": [
-      "Barns Courtney, Yonaka, James Bruner"
+      "The Reverend Horton Heat, Black Joe Lewis, Pi\u00f1ata Protest"
     ],
-    "link": "https://metrochicago.com/event/barns-courtney/metro-chicago/chicago-illinois/",
-    "date": "2023-11-01T19:30:00",
+    "link": "https://metrochicago.com/event/the-reverend-horton-heat/metro-chicago/chicago-illinois/",
+    "date": "2026-05-01TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["The Lemon Twigs"],
+    "link": "https://metrochicago.com/event/the-lemon-twigs/metro-chicago/chicago-illinois/",
+    "date": "2026-05-02TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["The New Pornographers, Will Sheff (of Okkervil River)"],
+    "link": "https://metrochicago.com/event/the-new-pornographers/metro-chicago/chicago-illinois/",
+    "date": "2026-05-03TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["NewDad, Freak Slug"],
+    "link": "https://metrochicago.com/event/newdad-freak-slug/metro-chicago/chicago-illinois/",
+    "date": "2026-05-06TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["VNV Nation, DJ Scary Lady Sarah"],
+    "link": "https://metrochicago.com/event/vnv-nation/metro-chicago/chicago-illinois/",
+    "date": "2026-05-07TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Alan Palomo (fka Neon Indian) \u2013 Tours A World Of Hassle, Glove"
+      "Elio Mei Presents: Tomato! Tomato! Tomato! The Tour, Madds Buckley"
     ],
-    "link": "https://metrochicago.com/event/alan-palomo-tours-a-world-of-hassle/metro-chicago/chicago-illinois/",
-    "date": "2023-11-02T21:00:00",
+    "link": "https://metrochicago.com/event/elio-mei-presents-tomato-tomato-tomato-the-tour/metro-chicago/chicago-illinois/",
+    "date": "2026-05-08TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["The Afghan Whigs 40th Anniversary Tour with Mercury Rev"],
+    "link": "https://metrochicago.com/event/the-afghan-whigs-40th-anniversary-tour/metro-chicago/chicago-illinois/",
+    "date": "2026-05-09TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Inner Wave & Los Mesoneros"],
+    "link": "https://metrochicago.com/event/inner-wave-los-mesoneros/metro-chicago/chicago-illinois/",
+    "date": "2026-05-14TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Searows: Death in the Business of Whaling, Jordan Patterson"],
+    "link": "https://metrochicago.com/event/searows-death-in-the-business-of-whaling/metro-chicago/chicago-illinois/",
+    "date": "2026-05-15TNone",
+    "venue": "Metro"
+  },
+  {
+    "artist": ["Kevin Morby, Liam Kazar"],
+    "link": "https://metrochicago.com/event/kevin-morby/metro-chicago/chicago-illinois/",
+    "date": "2026-06-02TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Hiss Golden Messenger, with special guest Sylvie"
+      "Peter Hook & The Light \u2013 North American Tour 2026, Performing \u2018Get Ready\u2019 live and in full plus a selection of Joy Division and New Order\u2019s Greatest Hits"
     ],
-    "link": "https://metrochicago.com/event/hiss-golden-messenger/metro-chicago/chicago-illinois/",
-    "date": "2023-11-04T19:30:00",
+    "link": "https://metrochicago.com/event/peter-hook-the-light-north-american-tour-2026/metro-chicago/chicago-illinois/",
+    "date": "2026-08-28TNone",
     "venue": "Metro"
   },
   {
     "artist": [
-      "Paul Cauthen \u2013 This Road I\u2019m On Tour, with Special Guest: Tanner Usrey"
+      "Peter Hook & The Light \u2013 North American Tour 2026, Performing \u2018Get Ready\u2019 live and in full plus a selection of Joy Division and New Order\u2019s Greatest Hits"
     ],
-    "link": "https://metrochicago.com/event/paul-cauthen-this-road-im-on-tour/metro-chicago/chicago-illinois/",
-    "date": "2023-11-05T20:00:00",
+    "link": "https://metrochicago.com/event/peter-hook-the-light-north-american-tour-2026-2/metro-chicago/chicago-illinois/",
+    "date": "2026-08-29TNone",
     "venue": "Metro"
   },
   {
-    "artist": [
-      "Zack Fox, Sky Jetta"
-    ],
-    "link": "https://metrochicago.com/event/zack-fox/metro-chicago/chicago-illinois/",
-    "date": "2023-11-08T20:00:00",
+    "artist": ["Cabaret Voltaire, I Speak Machine"],
+    "link": "https://metrochicago.com/event/cabaret-voltaire/metro-chicago/chicago-illinois/",
+    "date": "2026-09-15TNone",
     "venue": "Metro"
   },
   {
-    "artist": [
-      "Angel Du$t, Candy, BIB, 9Million"
-    ],
-    "link": "https://metrochicago.com/event/angel-dut/metro-chicago/chicago-illinois/",
-    "date": "2023-11-09T19:00:00",
+    "artist": ["Cabaret Voltaire, I Speak Machine"],
+    "link": "https://metrochicago.com/event/cabaret-voltaire-2/metro-chicago/chicago-illinois/",
+    "date": "2026-09-16TNone",
     "venue": "Metro"
   },
   {
-    "artist": [
-      "Half Moon Run, Billie Marten"
-    ],
-    "link": "https://metrochicago.com/event/half-moon-run/metro-chicago/chicago-illinois/",
-    "date": "2023-11-11T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Beach Fossils \u2013 The Bunny Tour, Turnover, Sword II"
-    ],
-    "link": "https://metrochicago.com/event/beach-fossils-the-bunny-tour/metro-chicago/chicago-illinois/",
-    "date": "2023-11-15T19:30:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Lucero and Jason Boland & The Stragglers"
-    ],
-    "link": "https://metrochicago.com/event/lucero-and-jason-boland-the-stragglers/metro-chicago/chicago-illinois/",
-    "date": "2023-11-17T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Harms Way, Weekend Nachos, All Out War, Fleshwater, Ingrown"
-    ],
-    "link": "https://metrochicago.com/event/harms-way/metro-chicago/chicago-illinois/",
-    "date": "2023-11-18T19:00:00",
-    "sold_out": true,
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "MUSIC FOR MARS: Liquid Soul featuring Mars Williams, with\u00a0The Joe Marcinek Band\u00a0and\u00a0Jesse De La Pena // Special Guests:\u00a0Richard Butler, Zachary Alford and Rich Good of The Psychedelic Furs, Jeff Coffin of Dave Matthews Band, Richard Fortus of Guns N' Roses, Ike Reilly"
-    ],
-    "link": "https://metrochicago.com/event/music-for-mars-liquid-soul-featuring-mars-williams/metro-chicago/chicago-illinois/",
-    "date": "2023-11-25T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Imminence"
-    ],
-    "link": "https://metrochicago.com/event/imminence/metro-chicago/chicago-illinois/",
-    "date": "2023-11-28T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "The Japanese House, quinnie, Ally Evenson"
-    ],
-    "link": "https://metrochicago.com/event/the-japanese-house/metro-chicago/chicago-illinois/",
-    "date": "2023-12-03T20:00:00",
-    "sold_out": true,
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Sky Ferreira"
-    ],
-    "link": "https://metrochicago.com/event/sky-ferreira/metro-chicago/chicago-illinois/",
-    "date": "2023-12-06T19:30:00",
-    "sold_out": true,
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "The 9th Annual War on Xmas: The Lawrence Arms, We Are The Union, Pkew Pkew Pkew"
-    ],
-    "link": "https://metrochicago.com/event/the-9th-annual-war-on-xmas-2/metro-chicago/chicago-illinois/",
-    "date": "2023-12-08T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "The 9th Annual War on Xmas: The Lawrence Arms, Restorations, Sweetie"
-    ],
-    "link": "https://metrochicago.com/event/the-9th-annual-war-on-xmas/metro-chicago/chicago-illinois/",
-    "date": "2023-12-09T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Ginger Root \u2013 Playing City Slicker & Nisemono Cover to Cover"
-    ],
-    "link": "https://metrochicago.com/event/ginger-root-playing-city-slicker-nisemono-cover-to-cover/metro-chicago/chicago-illinois/",
-    "date": "2023-12-10T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "The Armed, Model/Actriz"
-    ],
-    "link": "https://metrochicago.com/event/the-armed/metro-chicago/chicago-illinois/",
-    "date": "2023-12-16T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Sincere Engineer, The Brokedowns, Canadian Rifle"
-    ],
-    "link": "https://metrochicago.com/event/sincere-engineer/metro-chicago/chicago-illinois/",
-    "date": "2023-12-23T20:00:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Poison The Well \u2013 Performing The Album \u201cYou Come Before You\u201d, SeeYouSpaceCowboy..., Volcano"
-    ],
-    "link": "https://metrochicago.com/event/poison-the-well-performing-the-album-you-come-before-you/metro-chicago/chicago-illinois/",
-    "date": "2024-01-12T19:30:00",
-    "sold_out": true,
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Code Orange, Teenage Wrist, Soul Blind"
-    ],
-    "link": "https://metrochicago.com/event/code-orange/metro-chicago/chicago-illinois/",
-    "date": "2024-03-02T19:30:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "Claire Rosinkranz: A Live Experience"
-    ],
-    "link": "https://metrochicago.com/event/claire-rosinkranz-a-live-experience/metro-chicago/chicago-illinois/",
-    "date": "2024-03-22T19:30:00",
-    "venue": "Metro"
-  },
-  {
-    "artist": [
-      "MIKE: Somebody Fine Me Trouble Tour, with Special Guests"
-    ],
-    "link": "https://metrochicago.com/event/mike-somebody-fine-me-trouble-tour/",
-    "date": "2024-04-25T20:00:00",
+    "artist": ["deca joins"],
+    "link": "https://metrochicago.com/event/deca-joins/metro-chicago/chicago-illinois/",
+    "date": "2026-09-28TNone",
     "venue": "Metro"
   }
 ]

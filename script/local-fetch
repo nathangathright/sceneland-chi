@@ -2,15 +2,24 @@
 
 input_directory="script/venues"
 output_directory="src/data/venues"
+python_bin="${PYTHON:-python3}"
+success_count=0
+failure_count=0
 
 for input_file in ${input_directory}/*.py; do
   venue_name=$(basename "$input_file" .py)
   output_file="${output_directory}/${venue_name}.json"
-  
-  python3 "$input_file" > "$output_file"
-  echo "✅ ${venue_name}.json"
+
+  if "$python_bin" "$input_file" > "$output_file" 2>/tmp/sceneland-fetch.err; then
+    echo "✅ ${venue_name}.json"
+    success_count=$((success_count + 1))
+  else
+    echo "❌ ${venue_name}.json (error - skipped)"
+    head -n 1 /tmp/sceneland-fetch.err
+    failure_count=$((failure_count + 1))
+  fi
 done
 
 npm run format:data
 echo "----------------------------"
-echo "⬆️ All venue files updated ✅"
+echo "⬆️ Updated ${success_count} venues (${failure_count} failed)"

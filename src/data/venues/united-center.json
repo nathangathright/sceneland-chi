@@ -1,178 +1,176 @@
 [
   {
-    "artist": [
-      "Gabriel Iglesias"
-    ],
-    "date": "2023-10-26T20:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/10/26/gabriel-iglesias-dont-worry-be-fluffy/",
+    "artist": ["Andrea Bocelli"],
+    "date": "2026-02-25T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/02/25/andrea-bocelli-romanza-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Ms. Lauryn Hill & Fugees"
-    ],
-    "date": "2023-10-28T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/10/18/ms-lauryn-hill-the-miseducation-of-lauryn-hill-25th-anniversary-tour/",
+    "artist": ["WWE"],
+    "date": "2026-02-28T17:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/02/28/WWE-Elimination-Chamber/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Queen + Adam Lambert"
-    ],
-    "date": "2023-10-30T20:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/10/30/queen-adam-lambert/",
+    "artist": ["Konstantinos Argiros"],
+    "date": "2026-03-07T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/03/07/konstantinos-argiros/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Enrique Iglesias, Pitbull, Ricky Martin"
-    ],
-    "date": "2023-11-01T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/11/01/enrique-iglesias-ricky-martin-pitbull-trilogy-tour/",
+    "artist": ["Cardi B"],
+    "date": "2026-03-21T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/03/21/cardi-b-little-miss-drama-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Jerry Seinfeld & Jim Gaffigan"
-    ],
-    "date": "2023-11-09T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/11/10/jerry-seinfeld-jim-gaffigan-tour/",
+    "artist": ["Shane Gillis"],
+    "date": "2026-04-03T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/04/04/shane-gillis-live/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Depeche Mode"
-    ],
-    "date": "2023-11-13T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/11/13/depeche-mode-memento-mori-tour/",
+    "artist": ["TWICE"],
+    "date": "2026-04-06T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/04/06/twice-this-is-for-world-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "State Farm Champions Classic"
-    ],
-    "date": "2023-11-14T18:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/11/14/state-farm-champions-classic/",
+    "artist": ["The Millennium Tour Presents: The Boys 4 Life Tour"],
+    "date": "2026-04-23T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/04/23/boys-4-life-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Rod Wave"
-    ],
-    "date": "2023-11-22T20:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/11/22/rod-wave-nostalgia-tour/",
+    "artist": ["Lewis Capaldi"],
+    "date": "2026-04-25T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/04/25/lewis-capaldi/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Mariah Carey"
-    ],
-    "date": "2023-12-03T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/12/03/mariah-carey-merry-christmas-one-and-all/",
+    "artist": ["Springsteen and the E Street Band"],
+    "date": "2026-04-29T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/04/29/bruce-springsteen-e-street-band-the-land-of-hope-dreams-american-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Doja Cat"
-    ],
-    "date": "2023-12-13T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/12/13/Doja-Cat-The-Scarlet-Tour/",
+    "artist": ["Demi Lovato: It's Not That Deep Tour"],
+    "date": "2026-05-01T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/05/01/demi-lovato/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Travis Scott"
-    ],
-    "date": "2023-12-15T20:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/12/15/travis-scott-utopia-tour/",
+    "artist": ["Katt Williams"],
+    "date": "2026-05-02T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/05/02/the-golden-age-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Juice WRLD Day"
-    ],
-    "date": "2023-12-16T18:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/12/16/juiceWRLD/",
+    "artist": ["Peso Pluma"],
+    "date": "2026-05-07T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/05/07/peso-pluma-dinastia/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Madonna"
-    ],
-    "date": "2024-02-01T20:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/08/09/madonna-celebration-tour/",
+    "artist": ["A$AP Rocky"],
+    "date": "2026-05-27T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/05/27/asap-rocky-dont-be-dumb-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Playboi Carti - RESCHEDULED"
-    ],
-    "date": "2024-02-12T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2023/10/02/playboi-carti-the-antagonist-tour/",
+    "artist": ["Summer Walker"],
+    "date": "2026-05-29T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/05/29/Summer-Walker-Still-Finally-Over-It-Tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Aerosmith - POSTPONED"
-    ],
-    "date": "2024-02-14T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2023/09/15/aerosmith-peace-out-the-farewell-tour/",
+    "artist": ["Megan Moroney"],
+    "date": "2026-06-02T19:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/02/megan-moroney-the-cloud-9-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Zach Bryan"
-    ],
-    "date": "2024-03-05T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2024/03/06/zach-bryan-the-quittin-time-tour/",
+    "artist": ["Don Toliver"],
+    "date": "2026-06-11T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/11/don-toliver-octane-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Olivia Rodrigo"
-    ],
-    "date": "2024-03-19T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2024/03/19/Olivia-Rodrigo-Guts-World-Tour/",
+    "artist": ["Rosal\u00eda"],
+    "date": "2026-06-20T20:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/20/Rosalia-lux-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Dan + Shay"
-    ],
-    "date": "2024-03-22T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2024/03/22/dan-and-shay-the-heartbreak-on-the-map-tour/",
+    "artist": ["Lionel Richie with Earth, Wind & Fire"],
+    "date": "2026-06-26T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/26/lionel-richie-earth-wind-fire-sing-a-song/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Bad Bunny"
-    ],
-    "date": "2024-03-28T20:00:00",
-    "link": "https://www.unitedcenter.com/events/2024/03/28/bad-bunny-most-wanted-tour/",
+    "artist": ["\"Weird Al' Yankovic"],
+    "date": "2026-06-27T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/27/weird-al-yankovic-the-bigger-and-weirder-2026-tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Bert Kreischer"
-    ],
-    "date": "2024-04-04T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2024/04/04/bert-kreischer-tops-off-world-tour/",
+    "artist": ["Alex Warren"],
+    "date": "2026-06-29T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/06/29/alex-warren-little-orphan-alex-live/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Tim McGraw"
-    ],
-    "date": "2024-05-31T19:00:00",
-    "link": "https://www.unitedcenter.com/events/2024/05/31/tim-mcgraw-standing-room-only-tour/",
+    "artist": ["Meghan Trainor"],
+    "date": "2026-07-15T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/07/15/Meghan-Trainor-Get-In-Girl-Tour/",
     "venue": "United Center"
   },
   {
-    "artist": [
-      "Tyler Childers"
-    ],
-    "date": "2024-06-13T19:30:00",
-    "link": "https://www.unitedcenter.com/events/2024/06/13/tyler-childers-mule-pull-tour/",
+    "artist": ["RUSH"],
+    "date": "2026-07-16T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/07/16/rush-fifty-something-tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["Zayn"],
+    "date": "2026-07-27T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/07/27/zayn-the-konnakol-tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["Ariana Grande"],
+    "date": "2026-08-03T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/08/03/ariana-grande-the-eternal-sunshine-tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["J. Cole"],
+    "date": "2026-08-11T20:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/08/11/j-cole-the-fall-off-tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["Robyn"],
+    "date": "2026-09-12T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/09/12/Robyn-The-Sexistential-Tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["Doja Cat"],
+    "date": "2026-10-03T19:30:00",
+    "link": "https://www.unitedcenter.com/events/2026/10/03/Doja-Cat-Tour-Ma-Vie-World-Tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["Matt Rife"],
+    "date": "2026-10-25T19:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/10/25/matt-rife-stay-golden-world-tour/",
+    "venue": "United Center"
+  },
+  {
+    "artist": ["State Farm Champions Classic"],
+    "date": "2026-11-10T18:00:00",
+    "link": "https://www.unitedcenter.com/events/2026/11/10/state-farm-champions-classic/",
     "venue": "United Center"
   }
 ]

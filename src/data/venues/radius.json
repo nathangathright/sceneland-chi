@@ -1,171 +1,143 @@
 [
   {
-    "artist": [
-      "deadmau5",
-      "Spencer Brown, Volaris"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/489988",
-    "date": "2023-10-27T22:00:00",
+    "artist": ["Layton Giordani", "Westend, Ugo Banchi"],
+    "link": "https://www.radius-chicago.com/events/detail/1143358",
+    "date": "2026-02-28T22:00:00",
     "venue": "Radius"
   },
   {
     "artist": [
-      "deadmau5",
-      "Ben Hemsley, Volaris"
+      "Max Dean b2b Luke Dean",
+      "Archie Hamilton, Josh Butler b2b George Smeddles, JJ IIlgen"
     ],
-    "link": "https://www.radius-chicago.com/events/detail/489989",
-    "date": "2023-10-28T22:00:00",
+    "link": "https://www.radius-chicago.com/events/detail/1241130",
+    "date": "2026-03-06T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Max Styler \u2013 2026 TOUR"],
+    "link": "https://www.radius-chicago.com/events/detail/1228323",
+    "date": "2026-03-07T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Lady Starlight + Sterac, David Castellani, Maedon"],
+    "link": "https://www.radius-chicago.com/events/detail/1300758",
+    "date": "2026-03-07T22:00:00",
     "venue": "Radius"
   },
   {
     "artist": [
-      "ANOTR",
-      "Desiree, Monty Kiddo"
+      "INZO",
+      "Special Guest, TRUTH, Late Night Radio, Blookah, Lhasa Petik"
     ],
-    "link": "https://www.radius-chicago.com/events/detail/501911",
-    "date": "2023-10-28T22:00:00",
+    "link": "https://www.radius-chicago.com/events/detail/1147897",
+    "date": "2026-03-13T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["\u00d8TTA, PRADA2000, DIRTYMONEY, CHIPPY NONSTOP"],
+    "link": "https://www.radius-chicago.com/events/detail/1273572",
+    "date": "2026-03-13T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["KETTAMA"],
+    "link": "https://www.radius-chicago.com/events/detail/1222549",
+    "date": "2026-03-14T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Mathame"],
+    "link": "https://www.radius-chicago.com/events/detail/1300755",
+    "date": "2026-03-14T22:00:00",
     "venue": "Radius"
   },
   {
     "artist": [
-      "RL Grime",
-      "JAWNS, 33 Below"
+      "Teletech Chicago",
+      "AZYR, Fantasm, Hannah Laing, Nikolina, Restricted"
     ],
-    "link": "https://www.radius-chicago.com/events/detail/497054",
-    "date": "2023-11-03T21:00:00",
+    "link": "https://www.radius-chicago.com/events/detail/1219961",
+    "date": "2026-03-20T21:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Oppidan"],
+    "link": "https://www.radius-chicago.com/events/detail/1235660",
+    "date": "2026-03-20T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Ben Sterling", "Brunello, Locky, Mai Iachetti"],
+    "link": "https://www.radius-chicago.com/events/detail/1257032",
+    "date": "2026-03-21T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["INTERPLANETARY CRIMINAL x NOTION"],
+    "link": "https://www.radius-chicago.com/events/detail/1264167",
+    "date": "2026-03-21T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Anetha, Bad Boombox, Kirk, Ollie Lishman"],
+    "link": "https://www.radius-chicago.com/events/detail/1273576",
+    "date": "2026-03-27T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Anfisa Letyago", "Beste Hira, Dunes of Dawn"],
+    "link": "https://www.radius-chicago.com/events/detail/1328289",
+    "date": "2026-04-03T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Seven Lions", "Jason Ross b2b Kill the Noise, NURKO, MashBit"],
+    "link": "https://www.radius-chicago.com/events/detail/1241065",
+    "date": "2026-04-04T22:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Steve Aoki", "Elephante b2b Riot Ten"],
+    "link": "https://www.radius-chicago.com/events/detail/1332671",
+    "date": "2026-04-24T21:00:00",
+    "venue": "Radius"
+  },
+  {
+    "artist": ["Noizu"],
+    "link": "https://www.radius-chicago.com/events/detail/1343776",
+    "date": "2026-05-01T22:00:00",
     "venue": "Radius"
   },
   {
     "artist": [
-      "Apashe",
-      "Wasiu, Ymir"
+      "Failure",
+      "Baroness \u2022 ...And You Will Know Us By The Trail Of Dead \u2022 Torche \u2022 Shiner \u2022 Ringo Deathstarr \u2022 Spotlights \u2022 Bleary Eyed \u2022 Slow Mass"
     ],
-    "link": "https://www.radius-chicago.com/events/detail/491294",
-    "date": "2023-11-04T22:00:00",
+    "link": "https://www.radius-chicago.com/events/detail/1219962",
+    "date": "2026-05-02T17:00:00",
     "venue": "Radius"
   },
   {
     "artist": [
-      "Armin van Buuren",
-      "MARLO, Mario Florek b2b Sander Ferrar"
+      "The Martinez Brothers Present \u00d3rbita",
+      "Ahmed Spins, Tommaso"
     ],
-    "link": "https://www.radius-chicago.com/events/detail/495584",
-    "date": "2023-11-10T22:00:00",
+    "link": "https://www.radius-chicago.com/events/detail/1227859",
+    "date": "2026-05-15T22:00:00",
     "venue": "Radius"
   },
   {
-    "artist": [
-      "MK b2b Sonny Fodera"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/504167",
-    "date": "2023-11-11T22:00:00",
+    "artist": ["Dillstradamus"],
+    "link": "https://www.radius-chicago.com/events/detail/1308725",
+    "date": "2026-05-16T22:00:00",
     "venue": "Radius"
   },
   {
-    "artist": [
-      "Gera MX & Nanpa Basico"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/493025",
-    "date": "2023-11-12T19:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "AKON Super Fan Tour"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/502313",
-    "date": "2023-11-17T18:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Kaskade: Redux"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/501724",
-    "date": "2023-11-17T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Sara Landry"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/504002",
-    "date": "2023-11-18T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Afrojack"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/507795",
-    "date": "2023-11-18T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Konstantinos Argiros"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/502864",
-    "date": "2023-11-22T20:30:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "TroyBoi: Shut It Down Tour"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/502333",
-    "date": "2023-12-01T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "August Burns Red: Rescue & Restore 10 Year Anniversary Tour",
-      "Spite, Brand of Sacrifice, Crystal Lake"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/495859",
-    "date": "2023-12-05T18:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "LSDREAM",
-      "ZINGARA, Chmura"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/489550",
-    "date": "2023-12-08T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Honey Dijon",
-      "TSHA, DJ Heather"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/503621",
-    "date": "2023-12-09T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "elrow"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/500653",
-    "date": "2023-12-16T21:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Tchami x Malaa"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/503213",
-    "date": "2023-12-27T22:00:00",
-    "venue": "Radius"
-  },
-  {
-    "artist": [
-      "Purple Disco Machine"
-    ],
-    "link": "https://www.radius-chicago.com/events/detail/507098",
-    "date": "2023-12-28T22:00:00",
+    "artist": ["MEAT XXL Market Days 2026"],
+    "link": "https://www.radius-chicago.com/events/detail/1099683",
+    "date": "2026-08-07T21:00:00",
     "venue": "Radius"
   }
 ]

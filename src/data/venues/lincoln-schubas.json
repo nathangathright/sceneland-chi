@@ -1,1189 +1,897 @@
 [
   {
-    "artist": [
-      "Be Your Own Pet, Birthday Girl"
-    ],
-    "link": "https://lh-st.com/shows/10-25-2023-be-your-own-pet/",
-    "date": "2023-10-25T19:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Michael Minelli, Tony22, Jrob The Chief"
-    ],
-    "link": "https://lh-st.com/shows/10-25-2023-michael-minelli/",
-    "date": "2023-10-25T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Schtick"
-    ],
+    "artist": ["Rubio, Victor Internet"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/10-25-2023-schtick/",
-    "date": "2023-10-25T20:00:00",
+    "link": "https://lh-st.com/shows/02-23-2026-rubio/",
+    "date": "2026-02-23T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Charlie Cunningham, Ethan Tasch"
-    ],
-    "link": "https://lh-st.com/shows/10-26-2023-charlie-cunningham/",
-    "date": "2023-10-26T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Joey Nebulous, Tenci, Pinksqueeze"
-    ],
-    "link": "https://lh-st.com/shows/10-26-2023-joey-nebulous/",
-    "date": "2023-10-26T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "link": "https://lh-st.com/shows/10-26-2023-schubas-open-mic/",
-    "date": "2023-10-26T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "MILLY, Rocket, Dearly Somber"
-    ],
-    "link": "https://lh-st.com/shows/10-27-2023-milly/",
-    "date": "2023-10-27T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Cosmic Country 5 Year Anniversary Showcase, Kacy & Clayton, Esther Rose"
-    ],
-    "link": "https://lh-st.com/shows/10-27-2023-cosmic-country-kacy-clayton-esther-rose/",
-    "date": "2023-10-27T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Ready For The Floor"
-    ],
-    "link": "https://lh-st.com/shows/10-27-2023-meet-me-upstairs/",
-    "date": "2023-10-27T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "grentperez, Nep"
-    ],
+    "artist": ["Sword II, Total Wife, con"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/10-28-2023-grentperez/",
-    "date": "2023-10-28T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "PVA, Born Days"
-    ],
-    "link": "https://lh-st.com/shows/10-28-2023-pva/",
-    "date": "2023-10-28T21:00:00",
+    "link": "https://lh-st.com/shows/02-24-2026-sword-ii/",
+    "date": "2026-02-24T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Slow Magic, Conrad",
-      "Beacon Bloom, Conrad"
-    ],
-    "link": "https://lh-st.com/shows/10-29-2023-slow-magic-beacon-bloom/",
-    "date": "2023-10-29T19:00:00",
+    "artist": ["Samm Henshaw, Justice Hill"],
+    "link": "https://lh-st.com/shows/02-24-2026-samm-henshaw/",
+    "date": "2026-02-24T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "The Lighthouse and the Whaler, Zorila"
-    ],
-    "link": "https://lh-st.com/shows/10-29-2023-the-lighthouse-and-the-whaler/",
-    "date": "2023-10-29T19:30:00",
+    "artist": ["BJRNCK, Journey Montana"],
+    "link": "https://lh-st.com/shows/02-25-2026-bjrnck/",
+    "date": "2026-02-25T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Charlotte Cardin"
-    ],
-    "link": "https://lh-st.com/shows/10-30-2023-charlotte-cardin/",
-    "date": "2023-10-30T19:00:00",
-    "venue": "Lincoln Hall"
+    "artist": ["Schtick"],
+    "link": "https://lh-st.com/shows/02-25-2026-schtick/",
+    "date": "2026-02-25T20:00:00",
+    "venue": "Schubas (Upstairs)"
   },
   {
-    "artist": [
-      "daarling, Jerry Russo, xyzxyz"
-    ],
-    "link": "https://lh-st.com/shows/10-30-2023-daarling/",
-    "date": "2023-10-30T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Aidan Bissett, Anna Shoemaker"
-    ],
+    "artist": ["Goldie Boutilier, Syd Taylor"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/10-31-2023-aidan-bissett/",
-    "date": "2023-10-31T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "SUSTO, Brother Elsey"
-    ],
-    "link": "https://lh-st.com/shows/10-31-2023-susto/",
-    "date": "2023-10-31T20:00:00",
+    "link": "https://lh-st.com/shows/02-25-2026-goldie-boutilier/",
+    "date": "2026-02-25T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "BOTH SIDES NOW: A CHIRP VINYL LISTENING BAR"
-    ],
-    "link": "https://lh-st.com/shows/11-01-2023-both-sides-now-chirp-vinyl/",
-    "date": "2023-11-01T19:30:00",
+    "artist": ["Zoofunkyou, Desmond Jones, Thompson Springs"],
+    "link": "https://lh-st.com/shows/02-26-2026-zoofunkyou/",
+    "date": "2026-02-26T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "GAYLE"
-    ],
-    "link": "https://lh-st.com/shows/11-02-2023-gayle/",
-    "date": "2023-11-02T19:00:00",
+    "link": "https://lh-st.com/shows/02-26-2026-schubas-open-mic/",
+    "date": "2026-02-26T20:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Modern Nun, Sports Boyfriend, Butthole"],
+    "link": "https://lh-st.com/shows/02-27-2026-modern-nun/",
+    "date": "2026-02-27T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Collectivenergy Crew"],
+    "link": "https://lh-st.com/shows/02-27-2026-meet-me-upstairs/",
+    "date": "2026-02-27T21:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Damager, OK Cool, Disaster Kid"],
+    "link": "https://lh-st.com/shows/02-28-2026-damager/",
+    "date": "2026-02-28T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Garden of x KINFOLK: A Black History Month Bash"],
+    "link": "https://lh-st.com/shows/02-28-2026-garden-of-x-kinfolk-a-black-history-month-bash/",
+    "date": "2026-02-28T21:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Noah Floersch, Edgehill"
-    ],
-    "link": "https://lh-st.com/shows/11-02-2023-noah-floersch/",
-    "date": "2023-11-02T20:00:00",
+    "artist": ["BAUGS", "Prathloons", "Groovy Magic"],
+    "link": "https://lh-st.com/shows/03-01-2026-high-five/",
+    "date": "2026-03-01T19:30:00",
     "venue": "Schubas"
   },
   {
-    "link": "https://lh-st.com/shows/11-02-2023-schubas-open-mic/",
-    "date": "2023-11-02T20:00:00",
+    "artist": ["Bluefront", "Sean Michael Dargan Trio"],
+    "link": "https://lh-st.com/shows/03-02-2026-high-five/",
+    "date": "2026-03-02T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Ax and the Hatchetmen, Post Sex Nachos"
-    ],
-    "link": "https://lh-st.com/shows/11-03-2023-ax-and-the-hatchetmen/",
-    "date": "2023-11-03T20:00:00",
+    "artist": ["Guitarricadelafuente"],
+    "link": "https://lh-st.com/shows/03-03-2026-guitarricadelafuente/",
+    "date": "2026-03-03T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Blank Banshee"
-    ],
-    "link": "https://lh-st.com/shows/11-03-2023-blank-banshee/",
-    "date": "2023-11-03T21:00:00",
+    "artist": ["Bricknasty"],
+    "link": "https://lh-st.com/shows/03-03-2026-bricknasty/",
+    "date": "2026-03-03T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Go Baba! Worldwide"
-    ],
-    "link": "https://lh-st.com/shows/11-03-2023-meet-me-upstairs/",
-    "date": "2023-11-03T21:00:00",
+    "artist": ["BOTH SIDES NOW: A CHIRP VINYL LISTENING BAR"],
+    "link": "https://lh-st.com/shows/03-04-2026-both-sides-now-a-chirp-vinyl-listening-bar/",
+    "date": "2026-03-04T19:30:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Paper Lady, Moontype, Cusp"],
+    "link": "https://lh-st.com/shows/03-04-2026-paper-lady/",
+    "date": "2026-03-04T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Elizabeth Moen, Red Pk, Anaiet"
-    ],
-    "link": "https://lh-st.com/shows/11-04-2023-elizabeth-moen/",
-    "date": "2023-11-04T20:00:00",
+    "artist": ["MAT KEREKES, Shallow Alcove, Beeson"],
+    "link": "https://lh-st.com/shows/03-04-2026-mat-kerekes/",
+    "date": "2026-03-04T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Husbands, Plastic Picnic"
-    ],
-    "link": "https://lh-st.com/shows/11-04-2023-husbands/",
-    "date": "2023-11-04T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Beach Bums, Jumex, Sunday Cruise"
-    ],
-    "link": "https://lh-st.com/shows/11-05-2023-beach-bums/",
-    "date": "2023-11-05T18:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Girl God, Patrick Doran"
-    ],
-    "link": "https://lh-st.com/shows/11-05-2023-girl-god/",
-    "date": "2023-11-05T19:00:00",
+    "artist": ["Lip Sync for Life 2026"],
+    "link": "https://lh-st.com/shows/03-05-2026-lip-sync-for-life-2026/",
+    "date": "2026-03-05T18:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "The Chicago Moth StorySLAM"
-    ],
-    "link": "https://lh-st.com/shows/11-06-2023-the-chicago-moth-storyslam/",
-    "date": "2023-11-06T19:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "julie, Blimp"
-    ],
+    "artist": ["Buffalo Traffic Jam, Mor"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/11-06-2023-julie/",
-    "date": "2023-11-06T20:00:00",
+    "link": "https://lh-st.com/shows/03-05-2026-buffalo-traffic-jam/",
+    "date": "2026-03-05T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "An Evening With Mike Doughty and Ghost of Vroom"
-    ],
-    "link": "https://lh-st.com/shows/11-07-2023-mike-doughty-ghost-of-vroom/",
-    "date": "2023-11-07T20:00:00",
+    "link": "https://lh-st.com/shows/03-05-2026-schubas-open-mic/",
+    "date": "2026-03-05T20:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Clark Street Jams"],
+    "link": "https://lh-st.com/shows/03-06-2026-clark-street-jams/",
+    "date": "2026-03-06T21:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Winston Surfshirt, Smooth Rogers"],
+    "link": "https://lh-st.com/shows/03-06-2026-winston-surfshirt/",
+    "date": "2026-03-06T21:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Acopia, Sex Week"],
+    "link": "https://lh-st.com/shows/03-07-2026-acopia/",
+    "date": "2026-03-07T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["to you, deary", "daarling", "Yours, Mookie", "Laceles"],
+    "link": "https://lh-st.com/shows/03-08-2026-high-five/",
+    "date": "2026-03-08T19:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Spiritual Cramp, GUV, Imploders, Fuerza Bruta"],
+    "link": "https://lh-st.com/shows/03-08-2026-spiritual-cramp/",
+    "date": "2026-03-08T19:30:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Haviah Mighty, Psalm One"
-    ],
-    "link": "https://lh-st.com/shows/11-07-2023-haviah-mighty/",
-    "date": "2023-11-07T20:00:00",
+    "artist": ["SIENNA SPIRO"],
+    "link": "https://lh-st.com/shows/03-09-2026-sienna-spiro/",
+    "date": "2026-03-09T19:30:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Ken Yates, Gabrielle Grace"],
+    "link": "https://lh-st.com/shows/03-10-2026-ken-yates/",
+    "date": "2026-03-10T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "EMEI, Lulu Simon"
-    ],
+    "artist": ["Alexander Stewart, Anna Clendening"],
+    "link": "https://lh-st.com/shows/03-11-2026-alexander-stewart/",
+    "date": "2026-03-11T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Sam Dicke and Friends"],
+    "link": "https://lh-st.com/shows/03-11-2026-sam-dicke-and-friends/",
+    "date": "2026-03-11T20:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Caro Granner", "Andrew Hoyt", "Bella Moss"],
+    "link": "https://lh-st.com/shows/03-11-2026-high-five/",
+    "date": "2026-03-11T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Vendredi Sur Mer, FINGY"],
+    "link": "https://lh-st.com/shows/03-12-2026-vendredi-sur-mer/",
+    "date": "2026-03-12T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Cousin Simple, Violet Crime, Coach House Band"],
+    "link": "https://lh-st.com/shows/03-13-2026-cousin-simple/",
+    "date": "2026-03-13T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Lover's Lounge, Cowboy Picasso, unlimited star power"],
+    "link": "https://lh-st.com/shows/03-13-2026-lovers-lounge/",
+    "date": "2026-03-13T21:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["The Ike Reilly Assassination, Special Guest Brendan O'Shea"],
+    "link": "https://lh-st.com/shows/03-14-2026-the-ike-reilly-assassination/",
+    "date": "2026-03-14T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Ike Reilly Assassination, Special Guest Brendan O'Shea"],
+    "link": "https://lh-st.com/shows/03-15-2026-the-ike-reilly-assassination/",
+    "date": "2026-03-15T18:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["ALEXSUCKS, Dogma Society"],
+    "link": "https://lh-st.com/shows/03-15-2026-alexsucks/",
+    "date": "2026-03-15T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Dream, Ivory, Rew"],
+    "link": "https://lh-st.com/shows/03-16-2026-dream-ivory/",
+    "date": "2026-03-16T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["BJ Barham of American Aquarium"],
+    "link": "https://lh-st.com/shows/03-16-2026-bj-barham-of-american-aquarium/",
+    "date": "2026-03-16T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Ike Reilly Assassination, Special Guest Brendan O'Shea"],
+    "link": "https://lh-st.com/shows/03-17-2026-the-ike-reilly-assassination/",
+    "date": "2026-03-17T19:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Foto Flo"],
+    "link": "https://lh-st.com/shows/03-18-2026-foto-flo/",
+    "date": "2026-03-18T18:30:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Bryant Barnes, Crying City"],
+    "link": "https://lh-st.com/shows/03-18-2026-bryant-barnes/",
+    "date": "2026-03-18T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Rin, Sierra Sikora"],
+    "link": "https://lh-st.com/shows/03-18-2026-rin/",
+    "date": "2026-03-18T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Kaleb Cohen"],
+    "link": "https://lh-st.com/shows/03-19-2026-kaleb-cohen/",
+    "date": "2026-03-19T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "link": "https://lh-st.com/shows/03-19-2026-schubas-open-mic/",
+    "date": "2026-03-19T20:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Twen, Guest, Monsoon"],
+    "link": "https://lh-st.com/shows/03-20-2026-twen/",
+    "date": "2026-03-20T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["DJ MR. DR.", "Limited Hangout", "The Rendezvous", "raraparuja"],
+    "link": "https://lh-st.com/shows/03-20-2026-meet-me-upstairs/",
+    "date": "2026-03-20T21:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Molina, Lipsticism"],
+    "link": "https://lh-st.com/shows/03-22-2026-molina/",
+    "date": "2026-03-22T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Yellow Days"],
+    "link": "https://lh-st.com/shows/03-23-2026-yellow-days/",
+    "date": "2026-03-23T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Tokyo Tea Room, DJ Moonlanding"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/11-08-2023-emei/",
-    "date": "2023-11-08T19:30:00",
+    "link": "https://lh-st.com/shows/03-23-2026-tokyo-tea-room/",
+    "date": "2026-03-23T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "modernlove., Yoste"
-    ],
-    "link": "https://lh-st.com/shows/11-08-2023-modernlove/",
-    "date": "2023-11-08T20:00:00",
+    "artist": ["Fine"],
+    "link": "https://lh-st.com/shows/03-24-2026-fine/",
+    "date": "2026-03-24T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Hannah Cohen, mmeadows"],
+    "link": "https://lh-st.com/shows/03-25-2026-hannah-cohen/",
+    "date": "2026-03-25T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Ajani Jones",
-      "Wic Whitney",
-      "Kweku Collins",
-      "DJ Mochi"
-    ],
-    "link": "https://lh-st.com/shows/11-09-2023-ajani-jones/",
-    "date": "2023-11-09T20:00:00",
+    "artist": ["Jamie Fine, Jenny Scara"],
+    "link": "https://lh-st.com/shows/03-25-2026-jamie-fine/",
+    "date": "2026-03-25T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Vincent Neil Emerson, Special Guest Kade Hoffman"],
+    "link": "https://lh-st.com/shows/03-26-2026-vincent-neil-emerson/",
+    "date": "2026-03-26T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "link": "https://lh-st.com/shows/11-09-2023-schubas-open-mic/",
-    "date": "2023-11-09T20:00:00",
-    "venue": "Schubas"
+    "link": "https://lh-st.com/shows/03-26-2026-schubas-open-mic/",
+    "date": "2026-03-26T20:00:00",
+    "venue": "Schubas (Upstairs)"
   },
   {
-    "artist": [
-      "The Trenchies, Daundry, The Roof Dogs"
-    ],
-    "link": "https://lh-st.com/shows/11-09-2023-the-trenchies/",
-    "date": "2023-11-09T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "S.G. Goodman, Why Bonnie"
-    ],
-    "link": "https://lh-st.com/shows/11-10-2023-s-g-goodman/",
-    "date": "2023-11-10T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Pendejo Time, Max Shanker"
-    ],
-    "link": "https://lh-st.com/shows/11-10-2023-pendejo-time/",
-    "date": "2023-11-10T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "hhunter"
-    ],
-    "link": "https://lh-st.com/shows/11-10-2023-meet-me-upstairs/",
-    "date": "2023-11-10T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Gretel H\u00e4nlyn, Grace Bloom, Natsuma"
-    ],
-    "link": "https://lh-st.com/shows/11-11-2023-gretel-hanlyn/",
-    "date": "2023-11-11T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Ben Kweller"
-    ],
+    "artist": ["LEAP"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/11-11-2023-ben-kweller/",
-    "date": "2023-11-11T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "The Ladybug Transistor, Twin Coast"
-    ],
-    "link": "https://lh-st.com/shows/11-12-2023-the-ladybug-transistor/",
-    "date": "2023-11-12T19:00:00",
+    "link": "https://lh-st.com/shows/03-26-2026-leap/",
+    "date": "2026-03-26T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Gold Panda, Shrimpnose"
-    ],
-    "link": "https://lh-st.com/shows/11-12-2023-gold-panda/",
-    "date": "2023-11-12T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Flyte, Sarah Weddle"
-    ],
-    "link": "https://lh-st.com/shows/11-13-2023-flyte/",
-    "date": "2023-11-13T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Helicopter Leaves",
-      "Screeners",
-      "Clowder"
-    ],
-    "link": "https://lh-st.com/shows/11-13-2023-100-off-bands/",
-    "date": "2023-11-13T20:00:00",
+    "artist": ["Serengeti"],
+    "link": "https://lh-st.com/shows/03-27-2026-serengeti/",
+    "date": "2026-03-27T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Helena Deland, Jana Horn"
-    ],
-    "link": "https://lh-st.com/shows/11-14-2023-helena-deland/",
-    "date": "2023-11-14T20:00:00",
+    "artist": ["Eliza McLamb, OLDSTAR"],
+    "link": "https://lh-st.com/shows/03-27-2026-eliza-mclamb/",
+    "date": "2026-03-27T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Azizi Gibson"
-    ],
-    "link": "https://lh-st.com/shows/11-15-2023-azizi-gibson/",
-    "date": "2023-11-15T20:00:00",
+    "artist": ["Anthony Cruz and Double Dipp Present: Full Circle, Friends"],
+    "link": "https://lh-st.com/shows/03-27-2026-anthony-cruz-double-dipp-present-full-circle/",
+    "date": "2026-03-27T21:00:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Cass McCombs + Band"],
+    "link": "https://lh-st.com/shows/03-28-2026-cass-mccombs/",
+    "date": "2026-03-28T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Divorce, Sun Queen"],
+    "link": "https://lh-st.com/shows/03-28-2026-divorce/",
+    "date": "2026-03-28T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Atarashii Gakko!"
-    ],
+    "artist": ["Pearly Drops, Teather"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/11-15-2023-atarashii-gakko/",
-    "date": "2023-11-15T20:00:00",
+    "link": "https://lh-st.com/shows/03-29-2026-pearly-drops/",
+    "date": "2026-03-29T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["iyla"],
+    "link": "https://lh-st.com/shows/03-30-2026-iyla/",
+    "date": "2026-03-30T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Congress the Band, Common People, Zane Christopher"],
+    "link": "https://lh-st.com/shows/03-31-2026-congress-the-band/",
+    "date": "2026-03-31T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["BOTH SIDES NOW: A CHIRP VINYL LISTENING BAR"],
+    "link": "https://lh-st.com/shows/04-01-2026-both-sides-now-a-chirp-vinyl-listening-bar/",
+    "date": "2026-04-01T19:30:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Charlotte Cornfield, Max Subar"],
+    "link": "https://lh-st.com/shows/04-02-2026-charlotte-cornfield/",
+    "date": "2026-04-02T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Landon Conrath, Abby Holliday"],
+    "link": "https://lh-st.com/shows/04-02-2026-landon-conrath/",
+    "date": "2026-04-02T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Balming Tiger"
-    ],
-    "link": "https://lh-st.com/shows/11-16-2023-balming-tiger/",
-    "date": "2023-11-16T19:00:00",
+    "artist": ["Boys Go To Jupiter, Sunday Cruise"],
+    "link": "https://lh-st.com/shows/04-03-2026-boys-go-to-jupiter/",
+    "date": "2026-04-03T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Miel de Montagne, The Thing"
-    ],
-    "link": "https://lh-st.com/shows/11-16-2023-miel-de-montagne/",
-    "date": "2023-11-16T20:00:00",
+    "artist": ["CalicoLoco, Iris Blue, Charity Work"],
+    "link": "https://lh-st.com/shows/04-03-2026-calicoloco/",
+    "date": "2026-04-03T21:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Pauli The PSM, The Parrisian"
-    ],
-    "link": "https://lh-st.com/shows/11-17-2023-pauli-the-psm/",
-    "date": "2023-11-17T20:00:00",
+    "artist": ["Caiola, Mid America"],
+    "link": "https://lh-st.com/shows/04-04-2026-caiola/",
+    "date": "2026-04-04T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Under the Rug, Social Animals (Solo)"
-    ],
-    "link": "https://lh-st.com/shows/11-17-2023-under-the-rug/",
-    "date": "2023-11-17T20:00:00",
+    "artist": ["Couch Dog, Vatos Tristes"],
+    "link": "https://lh-st.com/shows/04-04-2026-couch-dog/",
+    "date": "2026-04-04T21:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Sian Nevenicola"
-    ],
-    "link": "https://lh-st.com/shows/11-17-2023-meet-me-upstairs/",
-    "date": "2023-11-17T21:00:00",
+    "artist": ["Thair, Rhea the Second, Amira Jazeera"],
+    "link": "https://lh-st.com/shows/04-05-2026-thair/",
+    "date": "2026-04-05T19:30:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "School of Rock Andersonville School-Wide Season Preview"
-    ],
-    "link": "https://lh-st.com/shows/11-18-2023-school-of-rock-andersonville-showcase/",
-    "date": "2023-11-18T11:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Yam Haus",
-      "Sawyer"
-    ],
-    "link": "https://lh-st.com/shows/11-18-2023-yam-haus/",
-    "date": "2023-11-18T20:00:00",
+    "artist": ["Voxtrot"],
+    "link": "https://lh-st.com/shows/04-05-2026-voxtrot/",
+    "date": "2026-04-05T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Khanvict, Lapgan",
-      "Raaginder, Lapgan"
-    ],
-    "link": "https://lh-st.com/shows/11-18-2023-khanvict-raaginder/",
-    "date": "2023-11-18T21:00:00",
+    "artist": ["Kids That Fly, The Braymores"],
+    "link": "https://lh-st.com/shows/04-07-2026-kids-that-fly/",
+    "date": "2026-04-07T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Krooked Kings, Annika Wells"],
+    "link": "https://lh-st.com/shows/04-08-2026-krooked-kings/",
+    "date": "2026-04-08T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Wallice, Fake Dad"],
+    "link": "https://lh-st.com/shows/04-09-2026-wallice/",
+    "date": "2026-04-09T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Cat Clyde, Boy Golden"],
+    "link": "https://lh-st.com/shows/04-09-2026-cat-clyde/",
+    "date": "2026-04-09T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "MICO, Highvyn"
-    ],
+    "artist": ["The Chameleons, The Veldt"],
+    "link": "https://lh-st.com/shows/04-10-2026-the-chameleons/",
+    "date": "2026-04-10T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Mint Field"],
+    "link": "https://lh-st.com/shows/04-10-2026-mint-field/",
+    "date": "2026-04-10T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Getdown Services, PROBLEMS"],
+    "link": "https://lh-st.com/shows/04-11-2026-getdown-services/",
+    "date": "2026-04-11T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Karaoke Storytellers"],
+    "link": "https://lh-st.com/shows/04-12-2026-karaoke-storytellers/",
+    "date": "2026-04-12T19:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Easy Honey"],
+    "link": "https://lh-st.com/shows/04-12-2026-easy-honey/",
+    "date": "2026-04-12T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Schoolgirl Byebye", "Brad Stank"],
+    "link": "https://lh-st.com/shows/04-13-2026-schoolgirl-byebye-brad-stank/",
+    "date": "2026-04-13T19:30:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Antlers, with special guest T\u014dth"],
+    "link": "https://lh-st.com/shows/04-13-2026-the-antlers/",
+    "date": "2026-04-13T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Raynes, The Castros"],
+    "link": "https://lh-st.com/shows/04-14-2026-raynes/",
+    "date": "2026-04-14T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Wedding Present, Mark Robinson sings Unrest"],
+    "link": "https://lh-st.com/shows/04-14-2026-the-wedding-present/",
+    "date": "2026-04-14T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Chris Grey"],
+    "link": "https://lh-st.com/shows/04-15-2026-chris-grey/",
+    "date": "2026-04-15T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["The Free Label"],
+    "link": "https://lh-st.com/shows/04-15-2026-the-free-label/",
+    "date": "2026-04-15T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Astronomers"],
+    "link": "https://lh-st.com/shows/04-16-2026-the-astronomers/",
+    "date": "2026-04-16T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Nude Party, Tobacco City"],
+    "link": "https://lh-st.com/shows/04-16-2026-the-nude-party/",
+    "date": "2026-04-16T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Mortified Chicago"],
+    "link": "https://lh-st.com/shows/04-17-2026-mortified-chicago/",
+    "date": "2026-04-17T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Luna Luna, VALE\u0301"],
+    "link": "https://lh-st.com/shows/04-18-2026-luna-luna/",
+    "date": "2026-04-18T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Breakfield - Formerly Known as Boy Named Banjo, Holy Joke"],
+    "link": "https://lh-st.com/shows/04-18-2026-breakfield/",
+    "date": "2026-04-18T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Oceanic", "Borderline"],
+    "link": "https://lh-st.com/shows/04-19-2026-oceanic-borderline/",
+    "date": "2026-04-19T19:30:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Sports, Chrissy"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/11-19-2023-mico/",
-    "date": "2023-11-19T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Elyanna"
-    ],
-    "link": "https://lh-st.com/shows/11-20-2023-elyanna/",
-    "date": "2023-11-20T19:30:00",
+    "link": "https://lh-st.com/shows/04-19-2026-sports/",
+    "date": "2026-04-19T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Boy Golden"
-    ],
-    "link": "https://lh-st.com/shows/11-20-2023-boy-golden/",
-    "date": "2023-11-20T20:00:00",
+    "artist": ["JayDon"],
+    "link": "https://lh-st.com/shows/04-20-2026-jaydon/",
+    "date": "2026-04-20T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Bront\u00eb Fall, Zach Pietrini"
-    ],
-    "link": "https://lh-st.com/shows/11-21-2023-bronte-fall/",
-    "date": "2023-11-21T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Pardyalone"
-    ],
-    "link": "https://lh-st.com/shows/11-22-2023-pardyalone/",
-    "date": "2023-11-22T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Agua, DJ IGGY, DJ Chava"
-    ],
-    "link": "https://lh-st.com/shows/11-22-2023-agua-chicago/",
-    "date": "2023-11-22T21:00:00",
+    "artist": ["Grace Ives, Guests"],
+    "link": "https://lh-st.com/shows/04-22-2026-grace-ives/",
+    "date": "2026-04-22T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "link": "https://lh-st.com/shows/11-23-2023-schubas-open-mic/",
-    "date": "2023-11-23T20:00:00",
+    "artist": ["Holy Fuck, Gus Englehorn"],
+    "link": "https://lh-st.com/shows/04-22-2026-holy-fuck/",
+    "date": "2026-04-22T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Sydney Sprague, Wheelwright"
-    ],
-    "link": "https://lh-st.com/shows/11-24-2023-sydney-sprague/",
-    "date": "2023-11-24T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Sick Day",
-      "LLO LLO",
-      "Fake English"
-    ],
-    "link": "https://lh-st.com/shows/11-25-2023-100-off-bands/",
-    "date": "2023-11-25T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Lily & Madeiline, Brian Dunne"
-    ],
-    "link": "https://lh-st.com/shows/11-27-2023-lily-madeleine/",
-    "date": "2023-11-27T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Ariana and The Rose"
-    ],
-    "link": "https://lh-st.com/shows/11-28-2023-ariana-and-the-rose/",
-    "date": "2023-11-28T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Girlhouse"
-    ],
-    "link": "https://lh-st.com/shows/11-29-2023-girlhouse/",
-    "date": "2023-11-29T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Ama Lou"
-    ],
-    "link": "https://lh-st.com/shows/11-30-2023-ama-lou/",
-    "date": "2023-11-30T19:00:00",
+    "artist": ["Femtanyl, Bejalvin, takihasdied and friends"],
+    "link": "https://lh-st.com/shows/04-23-2026-femtanyl/",
+    "date": "2026-04-23T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Jay Wood, Khaliyah X, Cassius Tae"
-    ],
-    "link": "https://lh-st.com/shows/11-30-2023-jay-wood/",
-    "date": "2023-11-30T20:00:00",
+    "artist": ["Babes in Canyon, Wide Orbit, Camp Bedford"],
+    "link": "https://lh-st.com/shows/04-23-2026-babes-in-canyon/",
+    "date": "2026-04-23T20:00:00",
     "venue": "Schubas"
   },
   {
-    "link": "https://lh-st.com/shows/11-30-2023-schubas-open-mic/",
-    "date": "2023-11-30T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Maiden King, Astrachan"
-    ],
-    "link": "https://lh-st.com/shows/12-01-2023-maiden-king/",
-    "date": "2023-12-01T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "NEFFEX"
-    ],
-    "link": "https://lh-st.com/shows/12-01-2023-neffex/",
-    "date": "2023-12-01T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Darci"
-    ],
-    "link": "https://lh-st.com/shows/12-02-2023-darci/",
-    "date": "2023-12-02T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Mr. Dave\u2019s 7th Annual Holiday Jamboree"
-    ],
-    "link": "https://lh-st.com/shows/12-31-2022-mr-dave-holiday-jamboree/",
-    "date": "2023-12-03T11:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Strawberry Guy"
-    ],
-    "link": "https://lh-st.com/shows/12-03-2023-strawberry-guy/",
-    "date": "2023-12-03T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Raja Kumari"
-    ],
-    "link": "https://lh-st.com/shows/12-03-2023-raja-kumari/",
-    "date": "2023-12-03T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Eartheater"
-    ],
-    "link": "https://lh-st.com/shows/12-04-2023-eartheater/",
-    "date": "2023-12-04T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Olivia Barton"
-    ],
-    "link": "https://lh-st.com/shows/12-04-2023-olivia-barton/",
-    "date": "2023-12-04T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Confidence Man"
-    ],
-    "link": "https://lh-st.com/shows/12-05-2023-confidence-man/",
-    "date": "2023-12-05T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Dylan Matthew, Rachel Grae"
-    ],
-    "link": "https://lh-st.com/shows/12-06-2023-dylan-matthew/",
-    "date": "2023-12-06T19:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Jensen McRae"
-    ],
+    "artist": ["Femtanyl, Bejalvin, takihasdied and friends"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/12-06-2023-jensen-mcrae/",
-    "date": "2023-12-06T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Haley Joelle, Lily Williams"
-    ],
-    "link": "https://lh-st.com/shows/12-07-2023-haley-joelle/",
-    "date": "2023-12-07T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Xavier Omar",
-      "Elhae"
-    ],
-    "link": "https://lh-st.com/shows/12-07-2023-xavier-omar-elhae/",
-    "date": "2023-12-07T20:00:00",
+    "link": "https://lh-st.com/shows/04-24-2026-femtanyl/",
+    "date": "2026-04-24T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Manwolves, Guests"
-    ],
-    "link": "https://lh-st.com/shows/12-08-2023-manwolves/",
-    "date": "2023-12-08T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Valebol, Santrio (Solo)"
-    ],
-    "link": "https://lh-st.com/shows/12-08-2023-valebol/",
-    "date": "2023-12-08T21:00:00",
+    "artist": ["Rec Hall, Summerdrive"],
+    "link": "https://lh-st.com/shows/04-24-2026-rec-hall/",
+    "date": "2026-04-24T21:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Covers For Cover"
-    ],
-    "link": "https://lh-st.com/shows/12-09-2023-covers-4-cover/",
-    "date": "2023-12-09T18:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Neva Dinova"
-    ],
-    "link": "https://lh-st.com/shows/12-11-2023-neva-dinova/",
-    "date": "2023-12-11T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Anjimile"
-    ],
-    "link": "https://lh-st.com/shows/12-12-2023-anjimile/",
-    "date": "2023-12-12T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Hovvdy"
-    ],
-    "link": "https://lh-st.com/shows/12-12-2023-hovvdy/",
-    "date": "2023-12-12T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Durry, Mega Mango"
-    ],
-    "link": "https://lh-st.com/shows/12-13-2023-durry/",
-    "date": "2023-12-13T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Lisa Leblanc"
-    ],
-    "link": "https://lh-st.com/shows/12-13-2023-lisa-leblanc/",
-    "date": "2023-12-13T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Yvie Oddly"
-    ],
-    "link": "https://lh-st.com/shows/12-14-2023-yvie-oddly-presents-strange-love-tour-2023/",
-    "date": "2023-12-14T19:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Hollyy, Special Guests"
-    ],
-    "link": "https://lh-st.com/shows/12-15-2023-hollyy/",
-    "date": "2023-12-15T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "veggi"
-    ],
-    "link": "https://lh-st.com/shows/12-16-2023-veggi/",
-    "date": "2023-12-16T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "T Star Verse",
-      "Linda Sol",
-      "Sammicee"
-    ],
-    "link": "https://lh-st.com/shows/12-19-2023-100-off-bands/",
-    "date": "2023-12-19T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Six Foot Blonde, Zorila, Emily How"
-    ],
-    "link": "https://lh-st.com/shows/12-21-2023-six-foot-blonde/",
-    "date": "2023-12-21T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "The Ike Reilly Assassination"
-    ],
-    "link": "https://lh-st.com/shows/12-22-2023-the-ike-reilly-assassination/",
-    "date": "2023-12-22T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Joe Hertler and the Rainbow Seekers, Of Good Nature"
-    ],
-    "link": "https://lh-st.com/shows/12-29-2023-joe-hertler-the-rainbow-seekers/",
-    "date": "2023-12-29T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "She's So Quiet, Vandalay, Trickshooter Social Club"
-    ],
-    "link": "https://lh-st.com/shows/01-07-2024-shes-so-quiet/",
-    "date": "2024-01-07T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "TORRES, Aisha Burns"
-    ],
-    "link": "https://lh-st.com/shows/01-18-2024-torres-tnk/",
-    "date": "2024-01-18T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Buggin, Big Laugh, Enervate"
-    ],
-    "link": "https://lh-st.com/shows/01-18-2024-buggin-tnk/",
-    "date": "2024-01-18T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Squirrel Flower"
-    ],
-    "link": "https://lh-st.com/shows/01-19-2024-squirrel-flower-tnk/",
-    "date": "2024-01-19T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "L'Rain"
-    ],
-    "link": "https://lh-st.com/shows/01-19-2024-lrain-tnk/",
-    "date": "2024-01-19T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Lowertown, Soft and Dumb, Ruth in the Bardo"
-    ],
-    "link": "https://lh-st.com/shows/01-20-2024-lowertown-tnk/",
-    "date": "2024-01-20T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Nabihah Iqbal, Rahill"
-    ],
-    "link": "https://lh-st.com/shows/01-20-2024-nabihah-iqbal-tnk/",
-    "date": "2024-01-20T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Los Rolling Ruanas"
-    ],
-    "link": "https://lh-st.com/shows/01-23-2024-los-rolling-ruanas/",
-    "date": "2024-01-23T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Armand Hammer"
-    ],
-    "link": "https://lh-st.com/shows/01-25-2024-armand-hammer/",
-    "date": "2024-01-25T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Juice, The Hails"
-    ],
-    "link": "https://lh-st.com/shows/01-27-2024-juice/",
-    "date": "2024-01-27T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Young Gun Silver Fox"
-    ],
-    "link": "https://lh-st.com/shows/01-31-2024-young-gun-silver-fox/",
-    "date": "2024-01-31T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Jaime Wyatt, Joshua Quimby"
-    ],
-    "link": "https://lh-st.com/shows/02-01-2024-jaime-wyatt/",
-    "date": "2024-02-01T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Christopher"
-    ],
-    "link": "https://lh-st.com/shows/02-02-2024-christopher/",
-    "date": "2024-02-02T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "gum.mp3"
-    ],
-    "link": "https://lh-st.com/shows/02-03-2024-gum-mp3/",
-    "date": "2024-02-03T21:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Ryan Mack"
-    ],
-    "link": "https://lh-st.com/shows/02-05-2024-ryan-mack/",
-    "date": "2024-02-05T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Siena Liggins, Daisha McBride"
-    ],
-    "link": "https://lh-st.com/shows/02-07-2024-siena-liggins/",
-    "date": "2024-02-07T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Wolves of Glendale"
-    ],
-    "link": "https://lh-st.com/shows/02-08-2024-wolves-of-glendale/",
-    "date": "2024-02-08T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "TALK, Zinadelphia"
-    ],
-    "link": "https://lh-st.com/shows/02-10-2024-talk/",
-    "date": "2024-02-10T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Alaina Stacey",
-      "Madeleine Kelson"
-    ],
-    "link": "https://lh-st.com/shows/02-16-2024-alaina-stacey-madeleine-kelson/",
-    "date": "2024-02-16T19:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Mir Fontane",
-      "Caleborate"
-    ],
-    "link": "https://lh-st.com/shows/02-18-2024-mir-fontane-caleborate/",
-    "date": "2024-02-18T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Ron Pope"
-    ],
-    "link": "https://lh-st.com/shows/02-20-2024-ron-pope/",
-    "date": "2024-02-20T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Barry Can\u2019t Swim - When Will We Land?"
-    ],
-    "link": "https://lh-st.com/shows/02-23-2024-barry-cant-swim/",
-    "date": "2024-02-23T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "The Prize Fighter Inferno"
-    ],
+    "artist": ["Gelli Haha, BIG SIS"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/02-24-2024-the-prize-fighter-inferno/",
-    "date": "2024-02-24T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Shay Lia"
-    ],
-    "link": "https://lh-st.com/shows/02-28-2024-shay-lia/",
-    "date": "2024-02-28T20:00:00",
+    "link": "https://lh-st.com/shows/04-25-2026-gelli-haha/",
+    "date": "2026-04-25T19:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Karina Rykman"
-    ],
-    "link": "https://lh-st.com/shows/03-01-2024-karina-rykman/",
-    "date": "2024-03-01T20:00:00",
+    "artist": ["Drugdealer"],
+    "link": "https://lh-st.com/shows/04-25-2026-drugdealer/",
+    "date": "2026-04-25T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Gelli Haha, BIG SIS"],
+    "link": "https://lh-st.com/shows/04-25-2026-gelli-haha-late/",
+    "date": "2026-04-25T22:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Em Beihold"
-    ],
-    "link": "https://lh-st.com/shows/03-02-2024-em-beihold/",
-    "date": "2024-03-02T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Katy Kirby, Allegra Krieger"
-    ],
-    "link": "https://lh-st.com/shows/03-03-2024-katy-kirby/",
-    "date": "2024-03-03T18:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Sid Sriram"
-    ],
-    "link": "https://lh-st.com/shows/03-04-2024-sid-sriram/",
-    "date": "2024-03-04T19:30:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Beach Weather, Phoneboy, Rec Hall"
-    ],
-    "link": "https://lh-st.com/shows/03-05-2024-beach-weather/",
-    "date": "2024-03-05T19:30:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "TopHouse"
-    ],
-    "link": "https://lh-st.com/shows/03-07-2024-tophouse/",
-    "date": "2024-03-07T20:00:00",
+    "artist": ["Abby Powledge"],
+    "link": "https://lh-st.com/shows/04-26-2026-abby-powledge/",
+    "date": "2026-04-26T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Cherry Glazerr, Wombo"
-    ],
-    "link": "https://lh-st.com/shows/03-09-2024-cherry-glazerr/",
-    "date": "2024-03-09T20:00:00",
+    "artist": ["Zinadelphia"],
+    "link": "https://lh-st.com/shows/04-30-2026-zinadelphia/",
+    "date": "2026-04-30T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Gengahr, Ginger Taylor"
-    ],
-    "link": "https://lh-st.com/shows/03-10-2024-gengahr/",
-    "date": "2024-03-10T20:00:00",
+    "artist": ["Katelyn Tarver, ROSIE"],
+    "link": "https://lh-st.com/shows/04-30-2026-katelyn-tarver/",
+    "date": "2026-04-30T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Sleepytime Gorilla Museum, Dead Rider, Cheer-Accident"
-    ],
-    "link": "https://lh-st.com/shows/03-13-2024-sleepytime-gorilla-museum/",
-    "date": "2024-03-13T18:30:00",
+    "artist": ["The Back Alley, Six Foot Blonde"],
+    "link": "https://lh-st.com/shows/05-01-2026-the-back-alley/",
+    "date": "2026-05-01T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Luna"
-    ],
-    "link": "https://lh-st.com/shows/03-15-2024-luna/",
-    "date": "2024-03-15T20:00:00",
+    "artist": ["Wu Lyf"],
+    "link": "https://lh-st.com/shows/05-02-2026-wu-lyf/",
+    "date": "2026-05-02T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Video Age"
-    ],
-    "link": "https://lh-st.com/shows/03-15-2024-video-age/",
-    "date": "2024-03-15T20:00:00",
+    "artist": ["Wes Parker"],
+    "link": "https://lh-st.com/shows/05-02-2026-wes-parker/",
+    "date": "2026-05-02T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Luna"
-    ],
-    "link": "https://lh-st.com/shows/03-16-2024-luna/",
-    "date": "2024-03-16T20:00:00",
+    "artist": ["Keli Holiday"],
+    "link": "https://lh-st.com/shows/05-03-2026-keli-holiday/",
+    "date": "2026-05-03T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "Josiah and the Bonnevilles, Mon Rovia"
-    ],
+    "artist": ["Any Young Mechanic"],
+    "link": "https://lh-st.com/shows/05-04-2026-any-young-mechanic/",
+    "date": "2026-05-04T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["BOTH SIDES NOW: A CHIRP VINYL LISTENING BAR"],
+    "link": "https://lh-st.com/shows/05-06-2026-both-sides-now-a-chirp-vinyl-listening-bar/",
+    "date": "2026-05-06T19:30:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Cece Coakley"],
+    "link": "https://lh-st.com/shows/05-06-2026-cece-coakley/",
+    "date": "2026-05-06T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Sluice, Hiding Places"],
+    "link": "https://lh-st.com/shows/05-08-2026-sluice/",
+    "date": "2026-05-08T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Foxtide, Hallpass"],
+    "link": "https://lh-st.com/shows/05-09-2026-foxtide/",
+    "date": "2026-05-09T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Cut Worms, Tchotchke"],
+    "link": "https://lh-st.com/shows/05-09-2026-cut-worms/",
+    "date": "2026-05-09T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["John-Robert"],
+    "link": "https://lh-st.com/shows/05-11-2026-john-robert/",
+    "date": "2026-05-11T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Theo Kandel"],
+    "link": "https://lh-st.com/shows/05-12-2026-theo-kandel/",
+    "date": "2026-05-12T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Lucy Bedroque, 9lives, kuru"],
     "sold_out": true,
-    "link": "https://lh-st.com/shows/03-20-2024-josiah-and-the-bonnevilles/",
-    "date": "2024-03-20T20:00:00",
+    "link": "https://lh-st.com/shows/05-12-2026-lucy-bedroque/",
+    "date": "2026-05-12T20:00:00",
     "venue": "Lincoln Hall"
   },
   {
-    "artist": [
-      "This Will Destroy You, Christopher Tignor"
-    ],
-    "link": "https://lh-st.com/shows/03-23-2024-this-will-destroy-you/",
-    "date": "2024-03-23T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "The Rural Alberta Advantage, Julianna Riolino"
-    ],
-    "link": "https://lh-st.com/shows/03-24-2024-the-rural-alberta-advantage/",
-    "date": "2024-03-24T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "San Fermin"
-    ],
-    "link": "https://lh-st.com/shows/03-27-2024-san-fermin/",
-    "date": "2024-03-27T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Kid Francescoli"
-    ],
-    "link": "https://lh-st.com/shows/03-30-2024-kid-francescoli/",
-    "date": "2024-03-30T21:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Destroyer (solo), Lightning Dust"
-    ],
-    "link": "https://lh-st.com/shows/04-11-2024-destroyer/",
-    "date": "2024-04-11T20:00:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Big Something, The Ries Brothers"
-    ],
-    "link": "https://lh-st.com/shows/04-20-2024-big-something/",
-    "date": "2024-04-20T20:30:00",
-    "venue": "Lincoln Hall"
-  },
-  {
-    "artist": [
-      "Jordan Mackampa"
-    ],
-    "link": "https://lh-st.com/shows/04-24-2024-jordan-mackampa/",
-    "date": "2024-04-24T20:00:00",
+    "artist": ["Robber Robber"],
+    "link": "https://lh-st.com/shows/05-13-2026-robber-robber/",
+    "date": "2026-05-13T20:00:00",
     "venue": "Schubas"
   },
   {
-    "artist": [
-      "Lola Kirke"
-    ],
-    "link": "https://lh-st.com/shows/05-09-2024-lola-kirke/",
-    "date": "2024-05-09T20:00:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Jeffrey Martin"
-    ],
-    "link": "https://lh-st.com/shows/05-12-2024-jeffrey-martin/",
-    "date": "2024-05-12T19:30:00",
-    "venue": "Schubas"
-  },
-  {
-    "artist": [
-      "Buck Meek"
-    ],
-    "link": "https://lh-st.com/shows/05-24-2024-buck-meek/",
-    "date": "2024-05-24T20:00:00",
+    "artist": ["King Tuff, Mod Lang"],
+    "link": "https://lh-st.com/shows/05-13-2026-king-tuff/",
+    "date": "2026-05-13T20:00:00",
     "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["J. Roddy Walston, The Saint Cecilia"],
+    "link": "https://lh-st.com/shows/05-14-2026-j-roddy-walston/",
+    "date": "2026-05-14T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Flyte, Ken Pomeroy"],
+    "link": "https://lh-st.com/shows/05-15-2026-flyte/",
+    "date": "2026-05-15T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Ray Bull"],
+    "link": "https://lh-st.com/shows/05-16-2026-ray-bull/",
+    "date": "2026-05-16T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Armlock, Guests"],
+    "link": "https://lh-st.com/shows/05-17-2026-armlock/",
+    "date": "2026-05-17T19:30:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Anna Vaus"],
+    "link": "https://lh-st.com/shows/05-17-2026-anna-vaus/",
+    "date": "2026-05-17T19:30:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Sleaford Mods"],
+    "link": "https://lh-st.com/shows/05-19-2026-sleaford-mods/",
+    "date": "2026-05-19T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["IKE DWECK"],
+    "link": "https://lh-st.com/shows/05-27-2026-ike-dweck/",
+    "date": "2026-05-27T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Joshua Ray Walker"],
+    "link": "https://lh-st.com/shows/05-28-2026-joshua-ray-walker/",
+    "date": "2026-05-28T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Jaguar Sun", "Kurt Travis"],
+    "link": "https://lh-st.com/shows/05-28-2026-jaguar-sun/",
+    "date": "2026-05-28T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Glom, Snowmen"],
+    "link": "https://lh-st.com/shows/05-29-2026-glom/",
+    "date": "2026-05-29T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Prince Daddy & the Hyena, Remo Drive, Rat Tally"],
+    "link": "https://lh-st.com/shows/05-29-2026-prince-daddy-and-the-hyena/",
+    "date": "2026-05-29T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Hrishikesh Hirway, Special Guest"],
+    "link": "https://lh-st.com/shows/05-30-2026-hrishikesh-hirway/",
+    "date": "2026-05-30T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Old Mervs"],
+    "link": "https://lh-st.com/shows/05-30-2026-old-mervs/",
+    "date": "2026-05-30T22:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["Avery Lynch"],
+    "link": "https://lh-st.com/shows/06-01-2026-avery-lynch/",
+    "date": "2026-06-01T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["BOTH SIDES NOW: A CHIRP VINYL LISTENING BAR"],
+    "link": "https://lh-st.com/shows/06-03-2026-both-sides-now-a-chirp-vinyl-listening-bar/",
+    "date": "2026-06-03T19:30:00",
+    "venue": "Schubas (Upstairs)"
+  },
+  {
+    "artist": ["Arts Fishing Club"],
+    "link": "https://lh-st.com/shows/06-04-2026-arts-fishing-club/",
+    "date": "2026-06-04T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Choker"],
+    "link": "https://lh-st.com/shows/06-05-2026-choker/",
+    "date": "2026-06-05T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Leah Kate"],
+    "link": "https://lh-st.com/shows/06-06-2026-leah-kate/",
+    "date": "2026-06-06T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Augustana", "Phantom Planet"],
+    "link": "https://lh-st.com/shows/06-07-2026-augustana-phantom-planet/",
+    "date": "2026-06-07T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Seedhe Maut"],
+    "link": "https://lh-st.com/shows/06-09-2026-seedhe-maut/",
+    "date": "2026-06-09T20:00:00",
+    "venue": "Schubas"
+  },
+  {
+    "artist": ["The Hotelier"],
+    "link": "https://lh-st.com/shows/06-18-2026-the-hotelier/",
+    "date": "2026-06-18T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["Fulton Lee"],
+    "link": "https://lh-st.com/shows/06-26-2026-fulton-lee/",
+    "date": "2026-06-26T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["When Chai Met Toast"],
+    "link": "https://lh-st.com/shows/09-23-2026-when-chai-met-toast/",
+    "date": "2026-09-23T20:00:00",
+    "venue": "Lincoln Hall"
+  },
+  {
+    "artist": ["MARO"],
+    "link": "https://lh-st.com/shows/10-01-2026-maro/",
+    "date": "2026-10-01T20:00:00",
+    "venue": "Schubas"
   }
 ]

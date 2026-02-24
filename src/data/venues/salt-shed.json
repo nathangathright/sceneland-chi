@@ -1,207 +1,401 @@
 [
   {
-    "artist": [
-      "LP: Love Lines Tour"
-    ],
-    "link": "https://www.ticketmaster.com/lp-love-lines-tour-chicago-illinois-11-03-2023/event/04005EA509F35BDA",
-    "date": "2023-11-03T19:00:00",
+    "artist": ["Crankdat"],
+    "link": "https://www.ticketmaster.com/crankdat-chicago-illinois-02-27-2026/event/040063814394EC61",
+    "date": "2026-02-27T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Rainbow Kitten Surprise: bones North American Tour"],
+    "link": "https://www.ticketmaster.com/rainbow-kitten-surprise-bones-north-american-chicago-illinois-02-28-2026/event/04006354CC225A29",
+    "date": "2026-02-28T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Rainbow Kitten Surprise: bones North American Tour"],
+    "link": "https://www.ticketmaster.com/rainbow-kitten-surprise-bones-north-american-chicago-illinois-03-01-2026/event/04006354CB6259ED",
+    "date": "2026-03-01T18:30:00",
     "venue": "Salt Shed"
   },
   {
     "artist": [
-      "We Are Here Concert"
+      "DROPKICK MURPHYS:For The People In the Pit St. Patrick's Day 2026 Tour"
     ],
-    "link": "https://www.ticketmaster.com/we-are-here-concert-chicago-illinois-11-06-2023/event/04005F1CD277259A",
-    "date": "2023-11-06T18:30:00",
+    "link": "https://www.ticketmaster.com/dropkick-murphysfor-the-people-in-the-chicago-illinois-03-03-2026/event/0400634BEFEB4BB9",
+    "date": "2026-03-03T18:00:00",
     "venue": "Salt Shed"
   },
   {
-    "artist": [
-      "OLD CROW MEDICINE SHOW"
-    ],
-    "link": "https://www.ticketmaster.com/old-crow-medicine-show-chicago-illinois-11-16-2023/event/04005F12951C180F",
-    "date": "2023-11-16T19:00:00",
+    "artist": ["Artemas: LOVERCORE Tour with Henry Morris and Ella Boh"],
+    "link": "https://www.ticketmaster.com/artemas-lovercore-tour-with-henry-morris-chicago-illinois-03-05-2026/event/04006356AC0B51A7",
+    "date": "2026-03-05T19:00:00",
     "venue": "Salt Shed"
   },
   {
-    "artist": [
-      "Shakey Graves: Movie Of The Week Tour 2023"
-    ],
-    "link": "https://www.ticketmaster.com/shakey-graves-movie-of-the-week-chicago-illinois-11-17-2023/event/04005ED4E50B32D3",
-    "date": "2023-11-17T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "alt-J: 10th Anniversary of An Awesome Wave with Meagre Martin"
-    ],
-    "link": "https://www.ticketmaster.com/altj-10th-anniversary-of-an-awesome-chicago-illinois-11-18-2023/event/04005EEEB29630E5",
-    "date": "2023-11-18T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "alt-J: 10th Anniversary of An Awesome Wave with Meagre Martin"
-    ],
-    "link": "https://www.ticketmaster.com/altj-10th-anniversary-of-an-awesome-chicago-illinois-11-19-2023/event/04005EF3EFF3478D",
-    "date": "2023-11-19T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Galantis"
-    ],
-    "link": "https://www.ticketmaster.com/galantis-chicago-illinois-11-22-2023/event/04005F28F3195728",
-    "date": "2023-11-22T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Galantis"
-    ],
-    "link": "https://www.ticketmaster.com/galantis-chicago-illinois-11-24-2023/event/04005F519D130D1B",
-    "date": "2023-11-24T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Riot Fest Presents: The Menzingers"
-    ],
-    "link": "https://www.ticketmaster.com/riot-fest-presents-the-menzingers-chicago-illinois-11-25-2023/event/04005EEED33E3C5B",
-    "date": "2023-11-25T18:30:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Zeds Dead"
-    ],
-    "link": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-14-2023/event/04005F2CC1B53720",
-    "date": "2023-12-14T20:30:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Zeds Dead"
-    ],
-    "link": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-15-2023/event/04005F2CC264375B",
-    "date": "2023-12-15T20:30:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Zeds Dead"
-    ],
-    "link": "https://www.ticketmaster.com/zeds-dead-chicago-illinois-12-16-2023/event/04005F2CC2ED376E",
-    "date": "2023-12-16T20:30:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Duke Dumont"
-    ],
-    "link": "https://www.ticketmaster.com/duke-dumont-chicago-illinois-12-22-2023/event/04005F22CCD73021",
-    "date": "2023-12-22T20:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "Patti Smith and Her Band"
-    ],
-    "link": "https://www.ticketmaster.com/patti-smith-and-her-band-chicago-illinois-12-27-2023/event/04005F310082356F",
-    "date": "2023-12-27T19:00:00",
-    "venue": "Salt Shed"
-  },
-  {
-    "artist": [
-      "93XRT Holiday Jam with Mt. Joy"
-    ],
-    "link": "https://www.ticketmaster.com/93xrt-holiday-jam-with-mt-joy-chicago-illinois-12-28-2023/event/04005F2F9F3A22D8",
-    "date": "2023-12-28T19:00:00",
+    "artist": ["Jason Isbell and the 400 Unit"],
+    "link": "https://www.ticketmaster.com/jason-isbell-and-the-400-unit-chicago-illinois-03-06-2026/event/0400635805338F6B",
+    "date": "2026-03-06T19:00:00",
     "venue": "Salt Shed"
   },
   {
     "sold_out": true,
-    "artist": [
-      "Mt. Joy"
-    ],
-    "link": "https://www.ticketmaster.com/sold-out-mt-joy-chicago-illinois-12-29-2023/event/04005F07910E1177",
-    "date": "2023-12-29T19:00:00",
+    "artist": ["Jason Isbell and the 400 Unit"],
+    "link": "https://www.ticketmaster.com/sold-out-jason-isbell-and-the-chicago-illinois-03-07-2026/event/0400635805528F6E",
+    "date": "2026-03-07T19:00:00",
     "venue": "Salt Shed"
   },
   {
-    "sold_out": true,
-    "artist": [
-      "Mt. Joy"
-    ],
-    "link": "https://www.ticketmaster.com/sold-out-mt-joy-chicago-illinois-12-30-2023/event/04005F0791AE118B",
-    "date": "2023-12-30T19:00:00",
+    "artist": ["LEVEL UP X ZINGARA: Parallel Spirits 2026 North America Tour"],
+    "link": "https://www.ticketmaster.com/level-up-x-zingara-parallel-spirits-chicago-illinois-03-13-2026/event/0400633208955374",
+    "date": "2026-03-13T19:00:00",
     "venue": "Salt Shed"
   },
   {
-    "sold_out": true,
-    "artist": [
-      "Mt. Joy"
-    ],
-    "link": "https://www.ticketmaster.com/sold-out-mt-joy-chicago-illinois-12-31-2023/event/04005F0792411193",
-    "date": "2023-12-31T20:30:00",
+    "artist": ["Humbe"],
+    "link": "https://www.ticketmaster.com/humbe-chicago-illinois-03-14-2026/event/04006385FB32A7F2",
+    "date": "2026-03-14T19:00:00",
     "venue": "Salt Shed"
   },
   {
-    "artist": [
-      "Black Pumas with The Dip"
-    ],
-    "link": "https://www.ticketmaster.com/black-pumas-with-the-dip-chicago-illinois-01-25-2024/event/04005F57996B0CD7",
-    "date": "2024-01-25T19:00:00",
+    "artist": ["Descendents & Frank Turner & The Sleeping Souls"],
+    "link": "https://www.ticketmaster.com/descendents-frank-turner-the-sleeping-souls-chicago-illinois-03-15-2026/event/0400636116C87175",
+    "date": "2026-03-15T17:00:00",
     "venue": "Salt Shed"
   },
   {
-    "sold_out": true,
-    "artist": [
-      "Black Pumas with The Dip"
-    ],
-    "link": "https://www.ticketmaster.com/sold-out-black-pumas-with-the-chicago-illinois-01-26-2024/event/04005F3DD0A425C4",
-    "date": "2024-01-26T19:00:00",
+    "artist": ["bbno$: The Internet Explorer Tour"],
+    "link": "https://www.ticketmaster.com/bbno-the-internet-explorer-tour-chicago-illinois-03-17-2026/event/04006315F91B3FC1",
+    "date": "2026-03-17T18:30:00",
     "venue": "Salt Shed"
   },
   {
-    "sold_out": true,
-    "artist": [
-      "Black Pumas with The Dip"
-    ],
-    "link": "https://www.ticketmaster.com/sold-out-black-pumas-with-the-chicago-illinois-01-27-2024/event/04005F397C420B73",
-    "date": "2024-01-27T19:00:00",
+    "artist": ["Maddox Batson: Live Worldwide Tour"],
+    "link": "https://www.ticketmaster.com/maddox-batson-live-worldwide-tour-chicago-illinois-03-20-2026/event/04006365EEAD83EC",
+    "date": "2026-03-20T19:00:00",
     "venue": "Salt Shed"
   },
   {
-    "artist": [
-      "Cold War Kids: 20 Years Tour"
-    ],
-    "link": "https://www.ticketmaster.com/cold-war-kids-20-years-tour-chicago-illinois-02-23-2024/event/04005F2BA3001327",
-    "date": "2024-02-23T19:00:00",
+    "artist": ["The Hives with The Chats"],
+    "link": "https://www.ticketmaster.com/the-hives-with-the-chats-chicago-illinois-03-26-2026/event/040063491CFB5FAA",
+    "date": "2026-03-26T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Joyce Manor, Militarie Gun, Teen Mortgage, & Combat"],
+    "link": "https://www.ticketmaster.com/joyce-manor-militarie-gun-teen-mortgage-chicago-illinois-03-28-2026/event/04006345E302479B",
+    "date": "2026-03-28T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The Format"],
+    "link": "https://www.ticketmaster.com/the-format-chicago-illinois-04-02-2026/event/0400634A92272802",
+    "date": "2026-04-02T17:30:00",
     "venue": "Salt Shed"
   },
   {
     "artist": [
-      "Neck Deep"
+      "Machine Girl: PsychoWarrior Tour with Sextile and Casper McFadden"
     ],
-    "link": "https://www.ticketmaster.com/neck-deep-chicago-illinois-02-25-2024/event/04005F3DDB0B293C",
-    "date": "2024-02-25T17:00:00",
+    "link": "https://www.ticketmaster.com/machine-girl-psychowarrior-tour-with-sextile-chicago-illinois-04-03-2026/event/0400634FC1F74940",
+    "date": "2026-04-03T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The Last Dinner Party: From The Pyre Tour"],
+    "link": "https://www.ticketmaster.com/the-last-dinner-party-from-the-chicago-illinois-04-04-2026/event/0400634ED273581C",
+    "date": "2026-04-04T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Riot Fest Presents: Microwave"],
+    "link": "https://www.ticketmaster.com/riot-fest-presents-microwave-chicago-illinois-04-09-2026/event/04006385EDCA9C63",
+    "date": "2026-04-09T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["I LOVE YOU BUT... I CHOSE THE MAINE"],
+    "link": "https://www.ticketmaster.com/i-love-you-but-i-chose-chicago-illinois-04-10-2026/event/04006384E04B994D",
+    "date": "2026-04-10T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Riot Fest Presents: HEALTH x Carpenter Brut"],
+    "link": "https://www.ticketmaster.com/riot-fest-presents-health-x-carpenter-chicago-illinois-04-11-2026/event/0400633625D5544D",
+    "date": "2026-04-11T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Sunn O )))"],
+    "link": "https://www.ticketmaster.com/sunn-o-chicago-illinois-04-16-2026/event/0400642DB74F5AE8",
+    "date": "2026-04-16T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["CAMELPHAT: EXPERIENCE"],
+    "link": "https://www.ticketmaster.com/camelphat-experience-chicago-illinois-04-17-2026/event/0400643EA2927369",
+    "date": "2026-04-17T21:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["DAVE"],
+    "link": "https://www.ticketmaster.com/dave-chicago-illinois-04-20-2026/event/04006382F3AB9DDE",
+    "date": "2026-04-20T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Bob Moses & Cannons: Afterglow Tour"],
+    "link": "https://www.ticketmaster.com/bob-moses-cannons-afterglow-tour-chicago-illinois-04-22-2026/event/0400635DECB195FD",
+    "date": "2026-04-22T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["BUNT."],
+    "link": "https://www.ticketmaster.com/bunt-chicago-illinois-04-23-2026/event/04006390D0F0828B",
+    "date": "2026-04-23T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["BUNT."],
+    "link": "https://www.ticketmaster.com/bunt-chicago-illinois-04-24-2026/event/04006389B7C48FC1",
+    "date": "2026-04-24T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Stephen Wilson Jr.: Gary The Torch Tour"],
+    "link": "https://www.ticketmaster.com/stephen-wilson-jr-gary-the-torch-chicago-illinois-04-25-2026/event/04006367F85E8A54",
+    "date": "2026-04-25T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["XRT Presents: St. Paul & The Broken Bones"],
+    "link": "https://www.ticketmaster.com/xrt-presents-st-paul-the-broken-chicago-illinois-05-01-2026/event/04006348ED3C5286",
+    "date": "2026-05-01T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The Midnight: Time Machines"],
+    "link": "https://www.ticketmaster.com/the-midnight-time-machines-chicago-illinois-05-02-2026/event/04006341CAFD461F",
+    "date": "2026-05-02T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Joost Klein: World Tour"],
+    "link": "https://www.ticketmaster.com/joost-klein-world-tour-chicago-illinois-05-05-2026/event/0400643BDF0B9CA7",
+    "date": "2026-05-05T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Alter Bridge: What Lies Within Tour"],
+    "link": "https://www.ticketmaster.com/alter-bridge-what-lies-within-tour-chicago-illinois-05-06-2026/event/0400631CD8ED45E0",
+    "date": "2026-05-06T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Mac DeMarco with Mock Media"],
+    "link": "https://www.ticketmaster.com/mac-demarco-with-mock-media-chicago-illinois-05-07-2026/event/040062D3E88237BD",
+    "date": "2026-05-07T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Disclosure Live"],
+    "link": "https://www.ticketmaster.com/disclosure-live-chicago-illinois-05-08-2026/event/0400642693722DC8",
+    "date": "2026-05-08T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Disclosure Live"],
+    "link": "https://www.ticketmaster.com/disclosure-live-chicago-illinois-05-09-2026/event/04006426941A2E61",
+    "date": "2026-05-09T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Disclosure Live"],
+    "link": "https://www.ticketmaster.com/disclosure-live-chicago-illinois-05-10-2026/event/04006435F408DA2F",
+    "date": "2026-05-10T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Timmy Trumpet"],
+    "link": "https://www.ticketmaster.com/timmy-trumpet-chicago-illinois-05-15-2026/event/0400638CE5C4BB5A",
+    "date": "2026-05-15T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Yellowcard: The Up Up Down Down Tour"],
+    "link": "https://www.ticketmaster.com/yellowcard-the-up-up-down-down-chicago-illinois-05-16-2026/event/04006384A7676CBC",
+    "date": "2026-05-16T16:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The KidLAROI: A Perfect World Tour"],
+    "link": "https://www.ticketmaster.com/the-kidlaroi-a-perfect-world-tour-chicago-illinois-05-22-2026/event/0400644AC7AB94BA",
+    "date": "2026-05-22T18:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Warm Love Cool Dreams: 2 DAY PASS"],
+    "link": "https://www.ticketmaster.com/warm-love-cool-dreams-2-day-chicago-illinois-05-23-2026/event/0400643EA77F78FB",
+    "date": "2026-05-23T12:30:00",
     "venue": "Salt Shed"
   },
   {
     "artist": [
-      "LANY: a beautiful blur: the world tour 2024"
+      "Warm Love Cool Dreams- The Jesus and Mary Chain, Tortoise, Smerz +More"
     ],
-    "link": "https://www.ticketmaster.com/lany-a-beautiful-blur-the-world-chicago-illinois-03-29-2024/event/04005F43CB432277",
-    "date": "2024-03-29T19:00:00",
+    "link": "https://www.ticketmaster.com/warm-love-cool-dreams-the-jesus-chicago-illinois-05-23-2026/event/0400643EA76B78E2",
+    "date": "2026-05-23T13:00:00",
     "venue": "Salt Shed"
   },
   {
     "artist": [
-      "LANY: a beautiful blur: the world tour 2024"
+      "Warm Love Cool Dreams: Courtney Barnett, Toro y Moi, Whitney +More"
     ],
-    "link": "https://www.ticketmaster.com/lany-a-beautiful-blur-the-world-chicago-illinois-03-30-2024/event/04005F4CD0DD230E",
-    "date": "2024-03-30T19:00:00",
+    "link": "https://www.ticketmaster.com/warm-love-cool-dreams-courtney-barnett-chicago-illinois-05-24-2026/event/0400643EA77578E7",
+    "date": "2026-05-24T13:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["BELLE & SEBASTIAN: TIGERMILK + CLASSIC SONGS"],
+    "link": "https://www.ticketmaster.com/belle-sebastian-tigermilk-classic-songs-chicago-illinois-05-28-2026/event/0400630CDE912859",
+    "date": "2026-05-28T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": [
+      "SOLD OUT-BELLE & SEBASTIAN: IF YOU'RE FEELING SINISTER + CLASSIC SONGS"
+    ],
+    "link": "https://www.ticketmaster.com/sold-outbelle-sebastian-if-youre-feeling-chicago-illinois-05-29-2026/event/0400630CDF1F28A0",
+    "date": "2026-05-29T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": [
+      "Belle & Sebastian: 2 Day General Admission Pass (VALID 5/28-5/29)"
+    ],
+    "link": "https://www.ticketmaster.com/belle-sebastian-2-day-general-admission-chicago-illinois-05-29-2026/event/0400630CDF3928A3",
+    "date": "2026-05-29T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Of The Trees: Park Service"],
+    "link": "https://www.ticketmaster.com/of-the-trees-park-service-chicago-illinois-05-30-2026/event/040064522DF667F4",
+    "date": "2026-05-30T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": [
+      "Claypool Gold feat: Primus, Les Claypool's Frog Brigade & The Claypool"
+    ],
+    "link": "https://www.ticketmaster.com/claypool-gold-feat-primus-les-claypools-chicago-illinois-06-03-2026/event/04006430AB0D78B9",
+    "date": "2026-06-03T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["James Blake: Trying Times Tour"],
+    "link": "https://www.ticketmaster.com/james-blake-trying-times-tour-chicago-illinois-06-08-2026/event/0400644BCCCF8D40",
+    "date": "2026-06-08T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Sierra Ferrell presented by Heineken"],
+    "link": "https://www.ticketmaster.com/sierra-ferrell-presented-by-heineken-chicago-illinois-06-10-2026/event/04006443EE938CF7",
+    "date": "2026-06-10T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Lupe Fiasco: Food & Liquor 20th Anniversary Tour"],
+    "link": "https://www.ticketmaster.com/lupe-fiasco-food-liquor-20th-anniversary-chicago-illinois-06-11-2026/event/04006445E8CAAABF",
+    "date": "2026-06-11T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Boys and Girls in America 20: The Hold Steady"],
+    "link": "https://www.ticketmaster.com/boys-and-girls-in-america-20-chicago-illinois-06-13-2026/event/04006444A29F5836",
+    "date": "2026-06-13T15:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Amyl and the Sniffers with Party Dozen"],
+    "link": "https://www.ticketmaster.com/amyl-and-the-sniffers-with-party-chicago-illinois-06-14-2026/event/04006382E24A9246",
+    "date": "2026-06-14T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The Dead South with Amigo The Devil"],
+    "link": "https://www.ticketmaster.com/the-dead-south-with-amigo-the-chicago-illinois-06-25-2026/event/0400637AB054622C",
+    "date": "2026-06-25T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Wale & Smino: Everything Is A Lot? The Tour"],
+    "link": "https://www.ticketmaster.com/wale-smino-everything-is-a-lot-chicago-illinois-07-01-2026/event/0400644AAF48664F",
+    "date": "2026-07-01T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["93XRT PRESENTS: Royel Otis"],
+    "link": "https://www.ticketmaster.com/93xrt-presents-royel-otis-chicago-illinois-07-13-2026/event/0400638BE1BAD2D6",
+    "date": "2026-07-13T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["93XRT PRESENTS: Royel Otis"],
+    "link": "https://www.ticketmaster.com/93xrt-presents-royel-otis-chicago-illinois-07-14-2026/event/0400638CF4AECB98",
+    "date": "2026-07-14T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["The Black Keys: PEACHES 'N KREAM"],
+    "link": "https://www.ticketmaster.com/the-black-keys-peaches-n-kream-chicago-illinois-07-16-2026/event/04006445CFF39894",
+    "date": "2026-07-16T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["KALEO with Dawes: Way Down We Go Tour"],
+    "link": "https://www.ticketmaster.com/kaleo-with-dawes-way-down-we-chicago-illinois-07-21-2026/event/04006430D5F09AFB",
+    "date": "2026-07-21T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Pavement with Nap Eyes"],
+    "link": "https://www.ticketmaster.com/pavement-with-nap-eyes-chicago-illinois-07-22-2026/event/04006428CBBD6301",
+    "date": "2026-07-22T17:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["American Football With Afternoon Bike Ride"],
+    "link": "https://www.ticketmaster.com/american-football-with-afternoon-bike-ride-chicago-illinois-08-14-2026/event/0400643CD62AB394",
+    "date": "2026-08-14T19:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Billy Currington & Kip Moore"],
+    "link": "https://www.ticketmaster.com/billy-currington-kip-moore-chicago-illinois-08-21-2026/event/0400644DE3B8B2A8",
+    "date": "2026-08-21T16:30:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Yacht Rock Revue: Primetime"],
+    "link": "https://www.ticketmaster.com/yacht-rock-revue-primetime-chicago-illinois-09-11-2026/event/0400643BF736AC2E",
+    "date": "2026-09-11T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Bikini Kill"],
+    "link": "https://www.ticketmaster.com/bikini-kill-chicago-illinois-09-14-2026/event/04006436D3182D94",
+    "date": "2026-09-14T18:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Thee Sacred Souls x LA LOM: The Constellation Tour"],
+    "link": "https://www.ticketmaster.com/thee-sacred-souls-x-la-lom-chicago-illinois-09-26-2026/event/0400644DCB9A9F9B",
+    "date": "2026-09-26T17:00:00",
+    "venue": "Salt Shed"
+  },
+  {
+    "artist": ["Cavetown: Running With Scissors Tour"],
+    "link": "https://www.ticketmaster.com/cavetown-running-with-scissors-tour-chicago-illinois-09-27-2026/event/0400642CE2B17663",
+    "date": "2026-09-27T19:00:00",
     "venue": "Salt Shed"
   }
 ]

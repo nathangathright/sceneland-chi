@@ -1,298 +1,248 @@
 [
   {
-    "artist": [
-      "Halloweensteen, Featuring Michael McDermott"
-    ],
-    "link": "https://www.jamusa.com/events/detail/halloweensteen-501027",
-    "date": "2023-10-27T20:00:00",
+    "artist": ["Jamie MacDonald, Taylor Hill"],
+    "link": "https://www.jamusa.com/events/detail/jamie-macdonald-1241100",
+    "date": "2026-02-27T19:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Think Floyd USA"],
+    "link": "https://www.jamusa.com/events/detail/think-floyd-1258371",
+    "date": "2026-02-28T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Mary Beth Barone: GALAXY BRAIN TOUR"],
+    "link": "https://www.jamusa.com/events/detail/mary-beth-barone-galaxy-brain-tour-1221535",
+    "date": "2026-03-01T17:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Mary Beth Barone: GALAXY BRAIN TOUR"],
+    "link": "https://www.jamusa.com/events/detail/mary-beth-barone-galaxy-brain-tour-1213700",
+    "date": "2026-03-01T19:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Altan"],
+    "link": "https://www.jamusa.com/events/detail/altan-1290023",
+    "date": "2026-03-05T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Frankie Qui\u00f1ones"],
+    "link": "https://www.jamusa.com/events/detail/frankie-quinones-1175517",
+    "date": "2026-03-06T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Railroad Earth, with Armchair Boogie"],
+    "link": "https://www.jamusa.com/events/detail/railroad-earth-1219917",
+    "date": "2026-03-13T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Hieroglyphics"],
+    "link": "https://www.jamusa.com/events/detail/hieroglyphics-1286697",
+    "date": "2026-03-14T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Matt Berninger, with Ronboy"],
+    "link": "https://www.jamusa.com/events/detail/matt-berninger-1221437",
+    "date": "2026-03-17T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Sons of Legion \u2013 Soul to S\u00d8L Tour"],
+    "link": "https://www.jamusa.com/events/detail/sons-of-legion-soul-to-sl-tour-1213646",
+    "date": "2026-03-20T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Two Feet: The Next Steps Tour, Sub Urban and Brothel"],
+    "link": "https://www.jamusa.com/events/detail/two-feet-1215499",
+    "date": "2026-03-21T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Shrek Rave"],
+    "link": "https://www.jamusa.com/events/detail/shrek-rave-1329863",
+    "date": "2026-03-27T21:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Heated Rivalry Night"],
+    "link": "https://www.jamusa.com/events/detail/heated-rivalry-night-1329917",
+    "date": "2026-03-28T21:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Samantha Fish + Tab Benoit"],
+    "link": "https://www.jamusa.com/events/detail/tab-benoit-samantha-fish-1304788",
+    "date": "2026-03-31T19:30:00",
     "venue": "Park West"
   },
   {
     "artist": [
-      "Jessica Kirson"
+      "Steely Dead - A Sonic Fusion of The Grateful Dead and Steely Dan"
     ],
-    "link": "https://www.jamusa.com/events/detail/jessica-kirson-480812",
-    "date": "2023-10-28T19:30:00",
+    "link": "https://www.jamusa.com/events/detail/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-1285577",
+    "date": "2026-04-03T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["JOMBRIEL"],
+    "link": "https://www.jamusa.com/events/detail/jombriel-1313101",
+    "date": "2026-04-08T20:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["RUSLAN KD \"GODLY AMBITION TOUR\""],
+    "link": "https://www.jamusa.com/events/detail/ruslan-kd-godly-ambition-tour-1222550",
+    "date": "2026-04-10T19:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["GoldFord: Space of the Heart Tour, Rett Madison"],
+    "link": "https://www.jamusa.com/events/detail/goldford-space-of-the-heart-tour-1141568",
+    "date": "2026-04-11T20:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Rhys Darby"],
+    "link": "https://www.jamusa.com/events/detail/rhys-darby-1297735",
+    "date": "2026-04-14T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Asim Azhar"],
+    "link": "https://www.jamusa.com/events/detail/asim-azhar-1242067",
+    "date": "2026-04-15T20:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Monet X Change"],
+    "link": "https://www.jamusa.com/events/detail/monet-x-change-1289186",
+    "date": "2026-04-16T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Melvin Seals & JGB"],
+    "link": "https://www.jamusa.com/events/detail/melvin-seals-jgb-1299567",
+    "date": "2026-04-17T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["WITCHZ presents ENTER AFTERLIFE World Tour 2026"],
+    "link": "https://www.jamusa.com/events/detail/witchz-presents-enter-afterlife-world-tour-2026-1189435",
+    "date": "2026-04-18T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Joy Crookes"],
+    "link": "https://www.jamusa.com/events/detail/joy-crookes-1313991",
+    "date": "2026-04-24T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["The Downside Podcast"],
+    "link": "https://www.jamusa.com/events/detail/the-downside-podcast-1308055",
+    "date": "2026-04-26T19:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Anuv Jain"],
+    "link": "https://www.jamusa.com/events/detail/anuv-jain-1294831",
+    "date": "2026-05-01T20:00:00",
     "venue": "Park West"
   },
   {
     "artist": [
-      "Jessica Kirson"
+      "DEPRESI\u00d3N SONORA, with Blood Club, Dark Chisme, and TRUST"
     ],
-    "link": "https://www.jamusa.com/events/detail/jessica-kirson-500534",
-    "date": "2023-10-28T22:00:00",
+    "link": "https://www.jamusa.com/events/detail/depresion-sonora-1240833",
+    "date": "2026-05-02T20:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Garrison Keillor Tonight"],
+    "link": "https://www.jamusa.com/events/detail/garrison-keillor-tonight-1314006",
+    "date": "2026-05-04T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Phoneboy with Heart Attack Man, Pony"],
+    "link": "https://www.jamusa.com/events/detail/phoneboy-with-heart-attack-man-1308102",
+    "date": "2026-05-05T18:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Harland Williams"],
+    "link": "https://www.jamusa.com/events/detail/harland-williams-1137168",
+    "date": "2026-05-08T20:00:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Radhika Das"],
+    "link": "https://www.jamusa.com/events/detail/radhika-das-1316456",
+    "date": "2026-05-12T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Ivy"],
+    "link": "https://www.jamusa.com/events/detail/ivy-1202143",
+    "date": "2026-05-14T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Joe Jackson"],
+    "link": "https://www.jamusa.com/events/detail/joe-jackson-1215514",
+    "date": "2026-05-19T19:30:00",
+    "venue": "Park West"
+  },
+  {
+    "artist": ["Joe Jackson"],
+    "link": "https://www.jamusa.com/events/detail/joe-jackson-1216461",
+    "date": "2026-05-20T19:30:00",
     "venue": "Park West"
   },
   {
     "artist": [
-      "Pedro Cap\u00f3"
+      "Oteil & Friends, featuring Steve Kimock, Jason Crosby, Johnny Kimock, Tom Guarna, & Lamar Williams Jr."
     ],
-    "link": "https://www.jamusa.com/events/detail/pedro-capo-487744",
-    "date": "2023-10-29T19:30:00",
+    "link": "https://www.jamusa.com/events/detail/oteil-friends-1326581",
+    "date": "2026-05-30T20:00:00",
     "venue": "Park West"
   },
   {
-    "artist": [
-      "An Evening with Jeff Ross"
-    ],
-    "link": "https://www.jamusa.com/events/detail/jeff-ross-492576",
-    "date": "2023-11-01T19:00:00",
+    "artist": ["Chris Mitchell"],
+    "link": "https://www.jamusa.com/events/detail/chris-mitchell-jazz-1268155",
+    "date": "2026-06-06T20:00:00",
     "venue": "Park West"
   },
   {
-    "artist": [
-      "Gals On The Go Live"
-    ],
-    "link": "https://www.jamusa.com/events/detail/gals-on-the-go-live-497841",
-    "date": "2023-11-03T20:00:00",
+    "artist": ["The Church"],
+    "link": "https://www.jamusa.com/events/detail/the-church-893555",
+    "date": "2026-07-07T20:00:00",
     "venue": "Park West"
   },
   {
-    "artist": [
-      "Craig Robinson & The Nasty Delicious"
-    ],
-    "link": "https://www.jamusa.com/events/detail/craig-robinson-the-nasty-delicious-492261",
-    "date": "2023-11-04T19:00:00",
+    "artist": ["DoKnow and Da Hawmies Comedy Tour"],
+    "link": "https://www.jamusa.com/events/detail/doknow-1330914",
+    "date": "2026-08-15T20:00:00",
     "venue": "Park West"
   },
   {
-    "artist": [
-      "That's Messed Up Live"
-    ],
-    "link": "https://www.jamusa.com/events/detail/that-s-messed-up-live-492338",
-    "date": "2023-11-05T19:00:00",
+    "artist": ["A Twink and a Redhead: A Musical Comedy"],
+    "link": "https://www.jamusa.com/events/detail/a-twink-and-a-redhead-a-musical-comedy-1300827",
+    "date": "2026-09-03T19:30:00",
     "venue": "Park West"
   },
   {
-    "artist": [
-      "Santiago Cruz"
-    ],
-    "link": "https://www.jamusa.com/events/detail/santiago-cruz-484026",
-    "date": "2023-11-07T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Chris Renzema, with special guest Jess Ray"
-    ],
-    "link": "https://www.jamusa.com/events/detail/chris-renzema-479956",
-    "date": "2023-11-09T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "The Motet, Yam Yam"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-motet-494923",
-    "date": "2023-11-10T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Papadosio, Duffrey, Mindex, Orbiix"
-    ],
-    "link": "https://www.jamusa.com/events/detail/papadosio-493853",
-    "date": "2023-11-11T21:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "BoomBox, Tep No"
-    ],
-    "link": "https://www.jamusa.com/events/detail/boombox-498453",
-    "date": "2023-11-17T21:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Le Youth, Ocula"
-    ],
-    "link": "https://www.jamusa.com/events/detail/le-youth-494285",
-    "date": "2023-11-18T21:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Depresion Sonora, French Police"
-    ],
-    "link": "https://www.jamusa.com/events/detail/depresion-sonora-497639",
-    "date": "2023-11-21T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Henhouse Prowlers, Pert Near Sandstone, Miles Over Mountains and with special guest The Sullivan Sisters"
-    ],
-    "link": "https://www.jamusa.com/events/detail/henhouse-prowlers-501690",
-    "date": "2023-11-24T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Noah Reid, Wyatt C Louis"
-    ],
-    "link": "https://www.jamusa.com/events/detail/noah-reid-482105",
-    "date": "2023-11-25T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Omega X"
-    ],
-    "link": "https://www.jamusa.com/events/detail/omegax-502107",
-    "date": "2023-11-26T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "The Landlord's Cats"
-    ],
-    "link": "https://www.jamusa.com/events/detail/landlord-s-cat-501440",
-    "date": "2023-11-28T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Countess Luann"
-    ],
-    "link": "https://www.jamusa.com/events/detail/countess-luann-493850",
-    "date": "2023-11-30T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Countess Luann"
-    ],
-    "link": "https://www.jamusa.com/events/detail/countess-luann-493857",
-    "date": "2023-12-01T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Countess Luann"
-    ],
-    "link": "https://www.jamusa.com/events/detail/countess-luann-493860",
-    "date": "2023-12-02T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Terrible, Thanks For Asking"
-    ],
-    "link": "https://www.jamusa.com/events/detail/terrible-thanks-for-asking-501066",
-    "date": "2023-12-05T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Pigeons Playing Ping Pong, The North 41"
-    ],
-    "link": "https://www.jamusa.com/events/detail/pigeons-playing-ping-pong-496250",
-    "date": "2023-12-08T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Kiki & Herb"
-    ],
-    "link": "https://www.jamusa.com/events/detail/kiki-herb-502793",
-    "date": "2023-12-10T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "PINK TALKING FISH"
-    ],
-    "link": "https://www.jamusa.com/events/detail/pink-talking-fish-500647",
-    "date": "2023-12-16T20:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Lab Group"
-    ],
-    "link": "https://www.jamusa.com/events/detail/lab-group-507447",
-    "date": "2023-12-29T21:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Freddy Jones Band"
-    ],
-    "link": "https://www.jamusa.com/events/detail/freddy-jones-band-502355",
-    "date": "2023-12-30T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "VAV"
-    ],
-    "link": "https://www.jamusa.com/events/detail/vav-506886",
-    "date": "2024-01-07T19:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "G. Love & Special Sauce, with Special Guest Jakobs Castle"
-    ],
-    "link": "https://www.jamusa.com/events/detail/g-love-special-sauce-508104",
-    "date": "2024-01-12T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Couch, Alisa Amador"
-    ],
-    "link": "https://www.jamusa.com/events/detail/couch-493713",
-    "date": "2024-01-26T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Mayer Hawthorne"
-    ],
-    "link": "https://www.jamusa.com/events/detail/mayer-hawthorne-502765",
-    "date": "2024-02-03T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "The Record Company, With Jesse Ahern"
-    ],
-    "link": "https://www.jamusa.com/events/detail/the-record-company-507504",
-    "date": "2024-02-09T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Max Barskih"
-    ],
-    "link": "https://www.jamusa.com/events/detail/max-barskih-492596",
-    "date": "2024-02-23T20:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Ryan Hamilton"
-    ],
-    "link": "https://www.jamusa.com/events/detail/ryan-hamilton-502066",
-    "date": "2024-02-24T19:00:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Augustana"
-    ],
-    "link": "https://www.jamusa.com/events/detail/augustana-506555",
-    "date": "2024-04-26T19:30:00",
-    "venue": "Park West"
-  },
-  {
-    "artist": [
-      "Willow Pill presents God's Child"
-    ],
-    "link": "https://www.jamusa.com/events/detail/willow-pill-presents-god-s-child-507206",
-    "date": "2024-10-05T20:00:00",
+    "artist": ["Kanan Gill: Not This Again"],
+    "link": "https://www.jamusa.com/events/detail/kanan-gill-1317677",
+    "date": "2026-10-11T19:00:00",
     "venue": "Park West"
   }
 ]
