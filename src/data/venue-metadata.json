@@ -1,0 +1,176 @@
+{
+  "Agora": [
+    {
+      "geo": "eastside",
+      "capacity": "large"
+    }
+  ],
+  "Beachland": [
+    {
+      "geo": "eastside",
+      "capacity": "medium"
+    }
+  ],
+  "Beachland Ballroom": [
+    {
+      "geo": "eastside",
+      "capacity": "medium"
+    }
+  ],
+  "Beachland Tavern": [
+    {
+      "geo": "eastside",
+      "capacity": "tiny"
+    }
+  ],
+  "Blossom": [
+    {
+      "geo": "akron",
+      "capacity": "huge"
+    }
+  ],
+  "Foundry": [
+    {
+      "geo": "westside",
+      "capacity": "small"
+    }
+  ],
+  "Grog Shop": [
+    {
+      "geo": "eastside",
+      "capacity": "small"
+    }
+  ],
+  "Happy Dog": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "House of Blues": [
+    {
+      "geo": "downtown",
+      "capacity": "large"
+    }
+  ],
+  "Jacobs Pavilion at Nautica": [
+    {
+      "geo": "downtown",
+      "capacity": "large"
+    }
+  ],
+  "Jacobs Pavilion": [
+    {
+      "geo": "downtown",
+      "capacity": "large"
+    }
+  ],
+  "Little Rose Tavern": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "Mahall’s Apartment": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "Mahall’s": [
+    {
+      "geo": "westside",
+      "capacity": "medium"
+    }
+  ],
+  "TempleLive Cleveland Masonic": [
+    {
+      "geo": "eastside",
+      "capacity": "large"
+    }
+  ],
+  "Masonic Temple": [
+    {
+      "geo": "eastside",
+      "capacity": "large"
+    }
+  ],
+  "No Class": [
+    {
+      "geo": "westside",
+      "capacity": "small"
+    }
+  ],
+  "Playhouse Square": [
+    {
+      "geo": "downtown",
+      "capacity": "huge"
+    }
+  ],
+  "Rocket Arena": [
+    {
+      "geo": "downtown",
+      "capacity": "huge"
+    }
+  ],
+  "The Roxy at Mahall’s": [
+    {
+      "geo": "westside",
+      "capacity": "large"
+    }
+  ],
+  "Winchester Tavern": [
+    {
+      "geo": "westside",
+      "capacity": "medium"
+    }
+  ],
+  "Covelli Centre": [
+    {
+      "geo": "youngstown",
+      "capacity": "huge"
+    }
+  ],
+  "Crobar": [
+    {
+      "geo": "eastside",
+      "capacity": "tiny"
+    }
+  ],
+  "Dunlap’s Corner Bar": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "Globe Iron": [
+    {
+      "geo": "downtown",
+      "capacity": "large"
+    }
+  ],
+  "Mercury Music Lounge": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "Mercury Lounge": [
+    {
+      "geo": "westside",
+      "capacity": "tiny"
+    }
+  ],
+  "Westside Bowl": [
+    {
+      "geo": "youngstown",
+      "capacity": "medium"
+    }
+  ],
+  "Wolstein Center": [
+    {
+      "geo": "downtown",
+      "capacity": "huge"
+    }
+  ]
+}
