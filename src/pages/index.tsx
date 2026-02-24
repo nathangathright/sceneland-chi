@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { GetStaticProps } from 'next'
 import { ShowProps } from '~/utils/types'
-
-import { allShows } from '~/data/allShows'
+import { getVenueData, getVenueFiles } from '~/utils/get-venues'
 
 import { SiteMeta } from '~/components/meta'
 import { VenueFilter } from '~/components/venue-filter'
@@ -22,6 +21,12 @@ type PageProps = {
 }
 
 export const getStaticProps: GetStaticProps<PageProps> = async () => {
+  const venueFiles = getVenueFiles()
+  const allShows = venueFiles.reduce<ShowProps[]>((acc, venueFile) => {
+    const venueData = getVenueData(venueFile)
+    return [...acc, ...venueData]
+  }, [])
+
   return {
     props: {
       shows: allShows,
